@@ -1,0 +1,19 @@
+{
+  "id": "interleave-text",
+  "category": "text",
+  "title": "دمج نصين بالتناوب",
+  "description": "اخلط نصين سطرًا بسطر أو كلمة بكلمة، بالتناوب بينهما بالترتيب الذي تختاره.",
+  "keywords": [
+    "دمج",
+    "تناوب",
+    "نصين",
+    "خلط",
+    "interleave",
+    "merge",
+    "alternate"
+  ],
+  "icon": "merge",
+  "order": 1130,
+  "ready": true,
+  "style": null
+}

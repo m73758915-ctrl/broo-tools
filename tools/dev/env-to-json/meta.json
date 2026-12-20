@@ -1,0 +1,10 @@
+{
+  "id": "env-to-json",
+  "category": "dev",
+  "title": "محوّل ملفات البيئة .env",
+  "description": "حوّل ملف .env إلى JSON أو العكس، مع التعامل مع التعليقات والاقتباسات والمتغيّرات المتعددة الأسطر.",
+  "keywords": ["env", "dotenv", "json", "إعدادات", "متغيرات", "تحويل", "config", "environment"],
+  "icon": "code",
+  "order": 1120,
+  "ready": true
+}

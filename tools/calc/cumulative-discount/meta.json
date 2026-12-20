@@ -1,0 +1,10 @@
+{
+  "id": "cumulative-discount",
+  "category": "calc",
+  "title": "الخصم التراكمي",
+  "description": "احسب السعر النهائي بعد خصومات متتالية، مثل ٢٠٪ ثم ١٠٪، واعرف نسبة الخصم الحقيقية.",
+  "keywords": ["خصم تراكمي", "خصومات متتالية", "تخفيضات", "سعر نهائي", "stacked discount", "successive discount"],
+  "icon": "calc",
+  "order": 1130,
+  "ready": true
+}

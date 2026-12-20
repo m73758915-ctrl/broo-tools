@@ -1,0 +1,138 @@
+[
+  {
+    "id": "gradient-generator",
+    "title": "مولّد التدرّج",
+    "description": "أنشئ تدرّجًا لونيًا وانسخ كود CSS جاهزًا.",
+    "keywords": [
+      "تدرج",
+      "لون",
+      "gradient"
+    ],
+    "icon": "palette",
+    "order": 10,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "palette-generator",
+    "title": "لوحة ألوان",
+    "description": "ولّد لوحة متناسقة من لون واحد: متكاملة، متجاورة، ودرجات.",
+    "keywords": [
+      "لوحة",
+      "ألوان",
+      "palette"
+    ],
+    "icon": "palette",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "box-shadow",
+    "title": "ظل الصندوق",
+    "description": "اضبط الظل بصريًا وانسخ خاصية box-shadow.",
+    "keywords": [
+      "ظل",
+      "box-shadow"
+    ],
+    "icon": "palette",
+    "order": 30,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "border-radius",
+    "title": "استدارة الحواف",
+    "description": "اضبط استدارة كل زاوية وانسخ الكود.",
+    "keywords": [
+      "استدارة",
+      "radius"
+    ],
+    "icon": "palette",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-grid",
+    "title": "شبكة CSS",
+    "description": "ابنِ شبكة أعمدة وصفوف وشاهد النتيجة فورًا.",
+    "keywords": [
+      "شبكة",
+      "grid"
+    ],
+    "icon": "palette",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-icon",
+    "title": "مولّد أيقونة نصية",
+    "description": "اصنع أيقونة بحرف أو رمز ونزّلها صورة PNG.",
+    "keywords": [
+      "أيقونة",
+      "حرف",
+      "icon"
+    ],
+    "icon": "palette",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-units",
+    "title": "محوّل وحدات CSS",
+    "description": "حوّل بين px وrem وem وpt ونسبة مئوية.",
+    "keywords": [
+      "وحدات",
+      "px",
+      "rem"
+    ],
+    "icon": "palette",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "font-stack",
+    "title": "مولّد خطوط",
+    "description": "ركّب قائمة خطوط عربية ولاتينية وانسخ font-family.",
+    "keywords": [
+      "خط",
+      "font"
+    ],
+    "icon": "palette",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "glass-morphism",
+    "title": "مولّد زجاجي",
+    "description": "أنشئ نمط الزجاج الشفاف: ضبابية وحدود وشفافية.",
+    "keywords": [
+      "زجاج",
+      "glass",
+      "blur"
+    ],
+    "icon": "palette",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "color-picker",
+    "title": "منتقي ألوان",
+    "description": "اختر لونًا واقرأ قيمه HEX وRGB وHSL ودرجاته.",
+    "keywords": [
+      "لون",
+      "منتقي",
+      "color"
+    ],
+    "icon": "palette",
+    "order": 100,
+    "ready": true,
+    "style": null
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "palette-generator",
+  "category": "design",
+  "title": "لوحة ألوان",
+  "description": "ولّد لوحة متناسقة من لون واحد: متكاملة، متجاورة، ودرجات.",
+  "keywords": [
+    "لوحة",
+    "ألوان",
+    "palette"
+  ],
+  "icon": "palette",
+  "order": 20,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "breach-check",
+  "category": "security",
+  "title": "فحص كلمة المرور",
+  "description": "افحص كلمة المرور محليًا مقابل قائمة الكلمات الشائعة، بدون شبكة.",
+  "keywords": [
+    "فحص",
+    "تسريب",
+    "breach",
+    "leak"
+  ],
+  "icon": "shield",
+  "order": 70,
+  "ready": true
+}

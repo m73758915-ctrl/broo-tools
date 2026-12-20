@@ -1,0 +1,14 @@
+{
+  "id": "text-sign",
+  "category": "security",
+  "title": "توقيع نص",
+  "description": "وقّع نصًا بمفتاح سري (HMAC-SHA256) وتحقّق من التوقيع.",
+  "keywords": [
+    "توقيع",
+    "hmac",
+    "sign"
+  ],
+  "icon": "shield",
+  "order": 100,
+  "ready": true
+}

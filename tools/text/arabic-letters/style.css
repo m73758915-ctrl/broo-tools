@@ -1,0 +1,9 @@
+/* جدول أداة عدّ الحروف العربية */
+.al-wrap{max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18)}
+.al-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.al-table th{position:sticky;top:0;background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+.al-table td{padding:7px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text)}
+.al-table td.num{color:#a9f4e4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.al-table td.al-ch{font-size:17px;font-weight:600;width:60px;color:#c7f7ec}
+.al-table tr:last-child td{border-bottom:none}
+.al-bar{height:6px;border-radius:99px;background:linear-gradient(90deg,#35e6c4,#e9c98b);min-width:4px}

@@ -1,0 +1,20 @@
+{
+  "id": "normalize-arabic-letters",
+  "category": "text",
+  "title": "توحيد الحروف العربية",
+  "description": "وحّد أشكال الألف والياء والتاء المربوطة والهمزات في نص واحد، لتصبح الكتابة متسقة.",
+  "keywords": [
+    "توحيد",
+    "همزات",
+    "ألف",
+    "ياء",
+    "تاء مربوطة",
+    "normalize",
+    "arabic",
+    "alef"
+  ],
+  "icon": "text",
+  "order": 1150,
+  "ready": true,
+  "style": null
+}

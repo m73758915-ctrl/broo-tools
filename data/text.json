@@ -447,5 +447,457 @@
     "order": 240,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "remove-repeated-words",
+    "title": "حذف الكلمات المكررة المتتالية",
+    "description": "احذف الكلمة التي تتكرر مباشرة بعد نفسها، مثل «كتاب كتاب»، ليبقى النص سليمًا بلا تكرار.",
+    "keywords": [
+      "كلمات مكررة",
+      "تكرار",
+      "متتالية",
+      "حذف",
+      "repeated",
+      "duplicate words",
+      "consecutive"
+    ],
+    "icon": "layers",
+    "order": 1000,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-to-table",
+    "title": "تحويل النص إلى جدول",
+    "description": "حوّل نصًا أو قائمة مفصولة بمسافات أو فواصل إلى جدول مرتّب، مع نسخه كـ Markdown أو CSV أو HTML.",
+    "keywords": [
+      "جدول",
+      "تحويل",
+      "جدول من نص",
+      "csv",
+      "markdown",
+      "table",
+      "columns"
+    ],
+    "icon": "layers",
+    "order": 1010,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "extract-numbers",
+    "title": "استخراج الأرقام من النص",
+    "description": "اسحب كل الأرقام من نص طويل في قائمة واحدة، مع المجموع والمتوسط والأصغر والأكبر.",
+    "keywords": [
+      "أرقام",
+      "استخراج",
+      "أعداد",
+      "مجموع",
+      "متوسط",
+      "numbers",
+      "extract",
+      "digits"
+    ],
+    "icon": "calc",
+    "order": 1020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-emoji",
+    "title": "حذف الرموز التعبيرية",
+    "description": "أزل الإيموجي والرموز الزخرفية من النص، ليبقى نصًا نظيفًا صالحًا للطباعة أو التحليل.",
+    "keywords": [
+      "إيموجي",
+      "رموز تعبيرية",
+      "حذف",
+      "وجوه",
+      "emoji",
+      "remove",
+      "symbols"
+    ],
+    "icon": "sparkle",
+    "order": 1030,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-hashtags",
+    "title": "استخراج الهاشتاغات والمنشن",
+    "description": "اسحب كل الهاشتاغات وحسابات المنشن من منشور أو تعليقات، مرتّبة حسب التكرار.",
+    "keywords": [
+      "هاشتاغ",
+      "منشن",
+      "استخراج",
+      "وسم",
+      "hashtag",
+      "mention",
+      "extract"
+    ],
+    "icon": "search",
+    "order": 1040,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "arabic-letters",
+    "title": "عدّ الحروف العربية",
+    "description": "اعرف كم مرة تكرر كل حرف عربي في النص، مع نسبة كل حرف من مجموع الحروف.",
+    "keywords": [
+      "حروف عربية",
+      "عد",
+      "تكرار الحروف",
+      "إحصاء",
+      "arabic letters",
+      "frequency",
+      "count"
+    ],
+    "icon": "text",
+    "order": 1050,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "reading-time",
+    "title": "حساب وقت القراءة والإلقاء",
+    "description": "اعرف كم دقيقة تحتاج لقراءة النص أو لإلقائه أمام جمهور، بأربع سرعات وعدد شرائح مقترح.",
+    "keywords": [
+      "وقت القراءة",
+      "دقائق",
+      "إلقاء",
+      "عرض تقديمي",
+      "reading time",
+      "speech",
+      "minutes"
+    ],
+    "icon": "calc",
+    "order": 1060,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "whatsapp-format",
+    "title": "تنسيق نص واتساب",
+    "description": "حوّل تنسيق Markdown إلى تنسيق واتساب (نجمة للغامق، شرطة سفلية للمائل) أو العكس.",
+    "keywords": [
+      "واتساب",
+      "تنسيق",
+      "غامق",
+      "مائل",
+      "markdown",
+      "whatsapp",
+      "bold",
+      "italic"
+    ],
+    "icon": "text",
+    "order": 1070,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "add-affix",
+    "title": "إضافة بادئة أو لاحقة لكل سطر",
+    "description": "أضف نصًا ثابتًا في بداية كل سطر أو نهايته، مع ترقيم تلقائي عبر {n}.",
+    "keywords": [
+      "بادئة",
+      "لاحقة",
+      "كل سطر",
+      "إضافة",
+      "prefix",
+      "suffix",
+      "lines"
+    ],
+    "icon": "layers",
+    "order": 1080,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "wrap-lines",
+    "title": "لفّ الأسطر عند طول محدد",
+    "description": "اقسم الأسطر الطويلة عند طول تحدده، دون كسر الكلمات، لتناسب بريدًا أو منشورًا أو ملفًا.",
+    "keywords": [
+      "لف",
+      "أسطر",
+      "طول",
+      "تقسيم",
+      "wrap",
+      "line width",
+      "columns"
+    ],
+    "icon": "text",
+    "order": 1090,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "spaces-to-lines",
+    "title": "تحويل المسافات إلى أسطر",
+    "description": "حوّل قائمة مكتوبة على سطر واحد ومفصولة بمسافات إلى سطر لكل عنصر.",
+    "keywords": [
+      "مسافات",
+      "أسطر",
+      "تحويل",
+      "قائمة",
+      "split",
+      "spaces",
+      "lines"
+    ],
+    "icon": "layers",
+    "order": 1100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "keep-lines",
+    "title": "استخراج الأسطر التي تحتوي كلمة",
+    "description": "احتفظ بالأسطر التي فيها كلمة أو عبارة معينة فقط، واحذف الباقي من الناتج.",
+    "keywords": [
+      "استخراج",
+      "أسطر",
+      "كلمة",
+      "بحث",
+      "فلترة",
+      "grep",
+      "keep lines",
+      "filter"
+    ],
+    "icon": "search",
+    "order": 1110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "drop-lines",
+    "title": "حذف الأسطر التي تحتوي كلمة",
+    "description": "احذف من النص كل سطر فيه كلمة أو عبارة معينة، وأبقِ ما تبقّى.",
+    "keywords": [
+      "حذف",
+      "أسطر",
+      "كلمة",
+      "استبعاد",
+      "تنقية",
+      "remove lines",
+      "exclude"
+    ],
+    "icon": "trash",
+    "order": 1120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "interleave-text",
+    "title": "دمج نصين بالتناوب",
+    "description": "اخلط نصين سطرًا بسطر أو كلمة بكلمة، بالتناوب بينهما بالترتيب الذي تختاره.",
+    "keywords": [
+      "دمج",
+      "تناوب",
+      "نصين",
+      "خلط",
+      "interleave",
+      "merge",
+      "alternate"
+    ],
+    "icon": "merge",
+    "order": 1130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sort-words",
+    "title": "ترتيب الكلمات أبجديًا",
+    "description": "رتّب كلمات النص أبجديًا أو حسب طولها، تصاعديًا أو تنازليًا، مع حذف المكرر.",
+    "keywords": [
+      "ترتيب",
+      "كلمات",
+      "أبجدي",
+      "فرز",
+      "sort",
+      "words",
+      "alphabetical"
+    ],
+    "icon": "layers",
+    "order": 1140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "normalize-arabic-letters",
+    "title": "توحيد الحروف العربية",
+    "description": "وحّد أشكال الألف والياء والتاء المربوطة والهمزات في نص واحد، لتصبح الكتابة متسقة.",
+    "keywords": [
+      "توحيد",
+      "همزات",
+      "ألف",
+      "ياء",
+      "تاء مربوطة",
+      "normalize",
+      "arabic",
+      "alef"
+    ],
+    "icon": "text",
+    "order": 1150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-to-markdown",
+    "title": "تحويل النص إلى Markdown",
+    "description": "حوّل نصًا عاديًا إلى Markdown: عناوين للأسطر القصيرة، وقوائم للنقاط، واقتباسات للأسطر المقتبسة.",
+    "keywords": [
+      "markdown",
+      "تحويل",
+      "نص",
+      "عناوين",
+      "قوائم",
+      "md",
+      "convert"
+    ],
+    "icon": "code",
+    "order": 1160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-headings",
+    "title": "توليد عناوين من نص",
+    "description": "استخرج العناوين المحتملة من نص طويل: الأسطر القصيرة التي لا تنتهي بعلامة ترقيم.",
+    "keywords": [
+      "عناوين",
+      "استخراج",
+      "فهرس",
+      "headings",
+      "outline",
+      "extract"
+    ],
+    "icon": "text",
+    "order": 1170,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "split-paragraphs",
+    "title": "تفكيك النص إلى فقرات",
+    "description": "اقسم النص إلى فقرات مرقّمة، واعرف عدد كلمات كل فقرة وأطولها، مع إمكانية تجاهل الفقرات القصيرة.",
+    "keywords": [
+      "فقرات",
+      "تفكيك",
+      "تقسيم",
+      "تحليل",
+      "paragraphs",
+      "split",
+      "words"
+    ],
+    "icon": "layers",
+    "order": 1180,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "remove-punctuation",
+    "title": "حذف علامات الترقيم",
+    "description": "أزل الفواصل والنقاط وعلامات الاستفهام والأقواس من النص، عربيًا أو لاتينيًا أو كليهما.",
+    "keywords": [
+      "ترقيم",
+      "حذف",
+      "فواصل",
+      "نقاط",
+      "علامات",
+      "punctuation",
+      "remove",
+      "strip"
+    ],
+    "icon": "text",
+    "order": 1190,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "numbers-to-english-words",
+    "title": "تحويل الأرقام إلى كلمات إنجليزية",
+    "description": "اكتب كل رقم في النص بالكلمات الإنجليزية، مثل 25 ← twenty-five، مع دعم الكسور والأعداد الكبيرة.",
+    "keywords": [
+      "أرقام",
+      "كلمات إنجليزية",
+      "تحويل",
+      "number to words",
+      "english",
+      "spell numbers"
+    ],
+    "icon": "text",
+    "order": 1200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "compress-indent",
+    "title": "ضغط المسافات البادئة",
+    "description": "احذف المسافات البادئة المشتركة من كل الأسطر، أو استبدل Tab بمسافات، ليبقى الشيفرة نظيفة.",
+    "keywords": [
+      "بادئة",
+      "مسافات",
+      "إزاحة",
+      "indent",
+      "dedent",
+      "tabs",
+      "code"
+    ],
+    "icon": "code",
+    "order": 1210,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-quotes",
+    "title": "استخراج الاقتباسات",
+    "description": "اسحب كل ما بين علامات التنصيص أو الأقواس من النص في قائمة، أو احذفه من النص نفسه.",
+    "keywords": [
+      "اقتباس",
+      "تنصيص",
+      "أقواس",
+      "استخراج",
+      "quotes",
+      "extract",
+      "brackets"
+    ],
+    "icon": "search",
+    "order": 1220,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "shuffle-text",
+    "title": "خلط الأسطر والكلمات",
+    "description": "اخلط ترتيب الأسطر أو الكلمات عشوائيًا، لصناعة اختبار أو كسر الترتيب المتوقع.",
+    "keywords": [
+      "خلط",
+      "عشوائي",
+      "ترتيب",
+      "shuffle",
+      "random",
+      "mix"
+    ],
+    "icon": "sparkle",
+    "order": 1230,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "align-columns",
+    "title": "محاذاة الأعمدة بمسافات",
+    "description": "رتّب نصًا مفصولًا بمسافات أو فواصل في أعمدة مصطفّة، ليبقى مقروءًا في أي محرّر نصوص.",
+    "keywords": [
+      "محاذاة",
+      "أعمدة",
+      "مسافات",
+      "جدول نصي",
+      "align",
+      "columns",
+      "monospace"
+    ],
+    "icon": "layers",
+    "order": 1240,
+    "ready": true,
+    "style": null
   }
 ]

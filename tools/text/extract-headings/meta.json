@@ -1,0 +1,18 @@
+{
+  "id": "extract-headings",
+  "category": "text",
+  "title": "توليد عناوين من نص",
+  "description": "استخرج العناوين المحتملة من نص طويل: الأسطر القصيرة التي لا تنتهي بعلامة ترقيم.",
+  "keywords": [
+    "عناوين",
+    "استخراج",
+    "فهرس",
+    "headings",
+    "outline",
+    "extract"
+  ],
+  "icon": "text",
+  "order": 1170,
+  "ready": true,
+  "style": "style.css"
+}

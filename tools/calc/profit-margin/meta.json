@@ -1,0 +1,10 @@
+{
+  "id": "profit-margin",
+  "category": "calc",
+  "title": "هامش الربح والتكلفة",
+  "description": "احسب ربحك ونسبة هامش الربح من التكلفة وسعر البيع، أو اعرف السعر الذي يحقق هامشًا تريده.",
+  "keywords": ["هامش الربح", "ربح", "تكلفة", "سعر البيع", "ماركب", "profit margin", "markup", "cost"],
+  "icon": "calc",
+  "order": 1160,
+  "ready": true
+}

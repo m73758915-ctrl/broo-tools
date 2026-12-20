@@ -1,0 +1,18 @@
+{
+  "id": "shuffle-text",
+  "category": "text",
+  "title": "خلط الأسطر والكلمات",
+  "description": "اخلط ترتيب الأسطر أو الكلمات عشوائيًا، لصناعة اختبار أو كسر الترتيب المتوقع.",
+  "keywords": [
+    "خلط",
+    "عشوائي",
+    "ترتيب",
+    "shuffle",
+    "random",
+    "mix"
+  ],
+  "icon": "sparkle",
+  "order": 1230,
+  "ready": true,
+  "style": null
+}

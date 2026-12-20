@@ -1,0 +1,15 @@
+{
+  "id": "recovery-phrase",
+  "category": "security",
+  "title": "عبارة استرداد",
+  "description": "ولّد عبارة من ١٢ أو ٢٤ كلمة عشوائية للاسترداد.",
+  "keywords": [
+    "عبارة",
+    "استرداد",
+    "seed",
+    "phrase"
+  ],
+  "icon": "shield",
+  "order": 60,
+  "ready": true
+}

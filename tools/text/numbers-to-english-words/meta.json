@@ -1,0 +1,18 @@
+{
+  "id": "numbers-to-english-words",
+  "category": "text",
+  "title": "تحويل الأرقام إلى كلمات إنجليزية",
+  "description": "اكتب كل رقم في النص بالكلمات الإنجليزية، مثل 25 ← twenty-five، مع دعم الكسور والأعداد الكبيرة.",
+  "keywords": [
+    "أرقام",
+    "كلمات إنجليزية",
+    "تحويل",
+    "number to words",
+    "english",
+    "spell numbers"
+  ],
+  "icon": "text",
+  "order": 1200,
+  "ready": true,
+  "style": null
+}

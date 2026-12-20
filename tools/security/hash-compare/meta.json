@@ -1,0 +1,14 @@
+{
+  "id": "hash-compare",
+  "category": "security",
+  "title": "مقارنة تجزئتين",
+  "description": "قارن تجزئتين وتأكّد هل تخصّان النص نفسه.",
+  "keywords": [
+    "مقارنة",
+    "تجزئة",
+    "compare"
+  ],
+  "icon": "shield",
+  "order": 50,
+  "ready": true
+}

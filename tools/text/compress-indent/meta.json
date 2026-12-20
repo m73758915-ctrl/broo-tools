@@ -1,0 +1,19 @@
+{
+  "id": "compress-indent",
+  "category": "text",
+  "title": "ضغط المسافات البادئة",
+  "description": "احذف المسافات البادئة المشتركة من كل الأسطر، أو استبدل Tab بمسافات، ليبقى الشيفرة نظيفة.",
+  "keywords": [
+    "بادئة",
+    "مسافات",
+    "إزاحة",
+    "indent",
+    "dedent",
+    "tabs",
+    "code"
+  ],
+  "icon": "code",
+  "order": 1210,
+  "ready": true,
+  "style": null
+}

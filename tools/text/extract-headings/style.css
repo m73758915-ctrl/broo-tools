@@ -1,0 +1,8 @@
+/* جدول أداة العناوين */
+.eh-wrap{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);margin-bottom:12px}
+.eh-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.eh-table th{position:sticky;top:0;background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+.eh-table td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text);word-break:break-word}
+.eh-table td.num{color:#a9f4e4;font-variant-numeric:tabular-nums;white-space:nowrap;width:70px}
+.eh-table td.eh-t{color:#c7f7ec;font-weight:500}
+.eh-table tr:last-child td{border-bottom:none}

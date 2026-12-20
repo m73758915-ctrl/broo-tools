@@ -1,0 +1,18 @@
+{
+  "id": "password-strength",
+  "category": "security",
+  "title": "فاحص قوة كلمة المرور",
+  "description": "اعرف قوة كلمة المرور: العشوائية التقديرية، الأنماط الشائعة، ووقت التخمين، مع نصائح للتحسين.",
+  "keywords": [
+    "كلمة مرور",
+    "قوة",
+    "أمان",
+    "password",
+    "strength",
+    "entropy",
+    "فحص"
+  ],
+  "icon": "lock",
+  "order": 10,
+  "ready": true
+}

@@ -23,6 +23,7 @@ npm install          # يثبّت puppeteer-core (اختبارات فقط)
 npm run dev &        # الخادم المحلي على 4173
 npm test             # اختبارات وظيفية لأدوات PDF على ملفات حقيقية
 npm run test:smoke   # يفتح كل أداة جاهزة ويتأكد أنها تعمل بلا أخطاء
+npm run test:security # تشفير/فك تشفير، رفض كلمة سر خاطئة، وبصمة شهادة
 ```
 
 ملفات الاختبار في `tests/fixtures/` (PDF وصور صغيرة مرفوعة مع المستودع)، ولقطات الشاشة في `tests/out/` و`tests/smoke-shots/`.

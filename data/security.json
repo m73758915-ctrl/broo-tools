@@ -1,0 +1,155 @@
+[
+  {
+    "id": "password-strength",
+    "title": "فاحص قوة كلمة المرور",
+    "description": "اعرف قوة كلمة المرور: العشوائية التقديرية، الأنماط الشائعة، ووقت التخمين، مع نصائح للتحسين.",
+    "keywords": [
+      "كلمة مرور",
+      "قوة",
+      "أمان",
+      "password",
+      "strength",
+      "entropy",
+      "فحص"
+    ],
+    "icon": "lock",
+    "order": 10,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "pin-generator",
+    "title": "مولّد رموز PIN",
+    "description": "ولّد رموزًا رقمية عشوائية للأقفال وشرائح الاتصال، بطول تختاره.",
+    "keywords": [
+      "pin",
+      "رمز",
+      "أرقام",
+      "قفل",
+      "sim",
+      "otp"
+    ],
+    "icon": "lock",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-encrypt",
+    "title": "تشفير نص وفكّه",
+    "description": "شفّر نصًا بكلمة سر باستخدام AES-GCM داخل المتصفح.",
+    "keywords": [
+      "تشفير",
+      "فك",
+      "encrypt",
+      "aes"
+    ],
+    "icon": "shield",
+    "order": 30,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-hash",
+    "title": "تجزئة نص",
+    "description": "احسب SHA-1 أو SHA-256 أو SHA-384 أو SHA-512 لأي نص.",
+    "keywords": [
+      "تجزئة",
+      "هاش",
+      "hash",
+      "sha"
+    ],
+    "icon": "shield",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "hash-compare",
+    "title": "مقارنة تجزئتين",
+    "description": "قارن تجزئتين وتأكّد هل تخصّان النص نفسه.",
+    "keywords": [
+      "مقارنة",
+      "تجزئة",
+      "compare"
+    ],
+    "icon": "shield",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "recovery-phrase",
+    "title": "عبارة استرداد",
+    "description": "ولّد عبارة من ١٢ أو ٢٤ كلمة عشوائية للاسترداد.",
+    "keywords": [
+      "عبارة",
+      "استرداد",
+      "seed",
+      "phrase"
+    ],
+    "icon": "shield",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "breach-check",
+    "title": "فحص كلمة المرور",
+    "description": "افحص كلمة المرور محليًا مقابل قائمة الكلمات الشائعة، بدون شبكة.",
+    "keywords": [
+      "فحص",
+      "تسريب",
+      "breach",
+      "leak"
+    ],
+    "icon": "shield",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "key-generator",
+    "title": "مولّد مفاتيح عشوائية",
+    "description": "ولّد مفاتيح عشوائية آمنة بصيغ Hex أو Base64.",
+    "keywords": [
+      "مفتاح",
+      "عشوائي",
+      "key",
+      "token"
+    ],
+    "icon": "shield",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "cert-base64",
+    "title": "شهادة Base64",
+    "description": "حوّل الشهادات بين صيغة PEM وBase64 الخام واعرض بصمتها.",
+    "keywords": [
+      "شهادة",
+      "pem",
+      "certificate",
+      "ssl"
+    ],
+    "icon": "shield",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-sign",
+    "title": "توقيع نص",
+    "description": "وقّع نصًا بمفتاح سري (HMAC-SHA256) وتحقّق من التوقيع.",
+    "keywords": [
+      "توقيع",
+      "hmac",
+      "sign"
+    ],
+    "icon": "shield",
+    "order": 100,
+    "ready": true,
+    "style": null
+  }
+]

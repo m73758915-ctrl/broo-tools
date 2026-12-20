@@ -1,0 +1,20 @@
+{
+  "id": "mime-types",
+  "category": "dev",
+  "title": "مرجع أنواع MIME",
+  "description": "ابحث عن نوع MIME المناسب لأي امتداد ملف، أو اعرف امتدادات أي نوع، مع وصف عربي.",
+  "keywords": [
+    "mime",
+    "content-type",
+    "امتداد",
+    "ملفات",
+    "نوع",
+    "reference",
+    "api",
+    "headers"
+  ],
+  "icon": "file",
+  "order": 1100,
+  "ready": true,
+  "style": "style.css"
+}

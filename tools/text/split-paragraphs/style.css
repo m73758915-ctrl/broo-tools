@@ -1,0 +1,8 @@
+/* جدول أداة الفقرات */
+.sp-wrap{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);margin-bottom:12px}
+.sp-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.sp-table th{position:sticky;top:0;background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+.sp-table td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text)}
+.sp-table td.num{color:#a9f4e4;font-variant-numeric:tabular-nums;white-space:nowrap;width:80px}
+.sp-table td.sp-t{color:var(--muted);line-height:1.6}
+.sp-table tr:last-child td{border-bottom:none}

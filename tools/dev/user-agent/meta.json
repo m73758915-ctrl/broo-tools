@@ -1,0 +1,10 @@
+{
+  "id": "user-agent",
+  "category": "dev",
+  "title": "محلّل تعريف المتصفح",
+  "description": "اعرف المتصفح والنظام ونوع الجهاز من نص تعريف المتصفح (User-Agent)، أو حلّل نص أي زائر.",
+  "keywords": ["user-agent", "متصفح", "تعريف", "جهاز", "نظام", "browser", "parse", "ua"],
+  "icon": "search",
+  "order": 1110,
+  "ready": true
+}

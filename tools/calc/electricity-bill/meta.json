@@ -1,0 +1,10 @@
+{
+  "id": "electricity-bill",
+  "category": "calc",
+  "title": "حاسبة فاتورة الكهرباء",
+  "description": "احسب قيمة فاتورة الكهرباء بشرائح استهلاك متعددة، مع الرسوم الثابتة والضريبة.",
+  "keywords": ["كهرباء", "فاتورة", "شرائح", "كيلوواط", "استهلاك", "electricity", "bill", "kwh"],
+  "icon": "bolt",
+  "order": 1090,
+  "ready": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "gpa-to-percent",
+  "category": "calc",
+  "title": "تحويل GPA إلى نسبة مئوية",
+  "description": "حوّل معدلك التراكمي إلى نسبة مئوية تقديرية، واعرف التقدير الحرفي المقابل له.",
+  "keywords": ["تحويل GPA", "نسبة مئوية", "معدل", "تقدير", "gpa to percentage", "grade conversion"],
+  "icon": "calc",
+  "order": 1140,
+  "ready": true
+}

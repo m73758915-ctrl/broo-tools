@@ -1,0 +1,15 @@
+{
+  "id": "cert-base64",
+  "category": "security",
+  "title": "شهادة Base64",
+  "description": "حوّل الشهادات بين صيغة PEM وBase64 الخام واعرض بصمتها.",
+  "keywords": [
+    "شهادة",
+    "pem",
+    "certificate",
+    "ssl"
+  ],
+  "icon": "shield",
+  "order": 90,
+  "ready": true
+}

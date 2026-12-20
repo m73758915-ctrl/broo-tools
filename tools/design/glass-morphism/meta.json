@@ -1,0 +1,14 @@
+{
+  "id": "glass-morphism",
+  "category": "design",
+  "title": "مولّد زجاجي",
+  "description": "أنشئ نمط الزجاج الشفاف: ضبابية وحدود وشفافية.",
+  "keywords": [
+    "زجاج",
+    "glass",
+    "blur"
+  ],
+  "icon": "palette",
+  "order": 90,
+  "ready": true
+}

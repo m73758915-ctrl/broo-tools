@@ -1,0 +1,8 @@
+/* جدول أداة وقت القراءة */
+.rt-wrap{border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);overflow:hidden}
+.rt-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.rt-table th{background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+.rt-table td{padding:9px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text)}
+.rt-table td.num{color:#a9f4e4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rt-table tr.on td{background:rgba(53,230,196,.08);color:#c7f7ec;font-weight:600}
+.rt-table tr:last-child td{border-bottom:none}

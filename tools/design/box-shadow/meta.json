@@ -1,0 +1,13 @@
+{
+  "id": "box-shadow",
+  "category": "design",
+  "title": "ظل الصندوق",
+  "description": "اضبط الظل بصريًا وانسخ خاصية box-shadow.",
+  "keywords": [
+    "ظل",
+    "box-shadow"
+  ],
+  "icon": "palette",
+  "order": 30,
+  "ready": true
+}

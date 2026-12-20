@@ -1,0 +1,19 @@
+{
+  "id": "sort-words",
+  "category": "text",
+  "title": "ترتيب الكلمات أبجديًا",
+  "description": "رتّب كلمات النص أبجديًا أو حسب طولها، تصاعديًا أو تنازليًا، مع حذف المكرر.",
+  "keywords": [
+    "ترتيب",
+    "كلمات",
+    "أبجدي",
+    "فرز",
+    "sort",
+    "words",
+    "alphabetical"
+  ],
+  "icon": "layers",
+  "order": 1140,
+  "ready": true,
+  "style": null
+}

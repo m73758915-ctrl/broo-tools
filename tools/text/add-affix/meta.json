@@ -1,0 +1,19 @@
+{
+  "id": "add-affix",
+  "category": "text",
+  "title": "إضافة بادئة أو لاحقة لكل سطر",
+  "description": "أضف نصًا ثابتًا في بداية كل سطر أو نهايته، مع ترقيم تلقائي عبر {n}.",
+  "keywords": [
+    "بادئة",
+    "لاحقة",
+    "كل سطر",
+    "إضافة",
+    "prefix",
+    "suffix",
+    "lines"
+  ],
+  "icon": "layers",
+  "order": 1080,
+  "ready": true,
+  "style": null
+}

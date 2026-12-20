@@ -1,0 +1,10 @@
+{
+  "id": "markdown-table",
+  "category": "dev",
+  "title": "مولّد جدول Markdown",
+  "description": "حوّل بيانات CSV أو TSV إلى جدول Markdown منسّق، مع محاذاة الأعمدة وتنظيف الرموز داخل الخلايا.",
+  "keywords": ["markdown", "جدول", "table", "csv", "tsv", "توثيق", "docs", "مولّد"],
+  "icon": "text",
+  "order": 1170,
+  "ready": true
+}

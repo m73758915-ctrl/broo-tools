@@ -205,7 +205,7 @@
     "icon": "file",
     "order": 130,
     "ready": true,
-    "style": "style.css"
+    "style": null
   },
   {
     "id": "add-blank-pages",

@@ -496,3 +496,27 @@ select{appearance:none;cursor:pointer;padding-inline-start:36px;
   .reveal{opacity:1;transform:none}
 }
 :focus-visible{outline:2px solid rgba(53,230,196,.7);outline-offset:2px;border-radius:8px}
+
+/* ---------- أدوات الأمان والتصميم ---------- */
+.preview-box{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.03);min-height:110px;overflow:hidden;margin-top:16px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.swatch{width:66px;height:50px;border-radius:10px;border:1px solid rgba(255,255,255,.15);cursor:pointer;position:relative;overflow:hidden;padding:0;transition:transform .15s var(--ease)}
+.swatch:hover{transform:translateY(-2px)}
+.swatch span{position:absolute;inset-inline:0;bottom:0;font-size:9px;color:#04110e;background:rgba(255,255,255,.78);padding:1px 2px;font-family:ui-monospace,monospace}
+.grid-cell{background:rgba(53,230,196,.14);border:1px solid rgba(53,230,196,.35);border-radius:8px;display:grid;place-items:center;color:#c7f7ec;font-size:13px;min-height:40px}
+.pw-meter{height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:6px}
+.pw-meter i{display:block;height:100%;width:0;border-radius:99px;transition:width .3s var(--ease),background .3s}
+.pw-verdict{font-weight:600;margin-top:10px;font-size:15px;color:var(--muted)}
+.check-list{display:grid;gap:6px;margin-top:14px}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim)}
+.chk.on{color:#a9f4e4}
+.chk svg{flex:0 0 auto}
+.phrase-list{display:grid;gap:10px}
+.phrase{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+.word{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:9px;background:rgba(53,230,196,.1);border:1px solid rgba(53,230,196,.25);font-size:13.5px}
+.word i{font-style:normal;font-size:10.5px;color:var(--dim)}
+.info-table{display:grid;gap:2px}
+.info-row{display:flex;justify-content:space-between;gap:16px;padding:9px 4px;border-bottom:1px solid rgba(255,255,255,.06);font-size:13.5px}
+.info-row:last-child{border-bottom:0}
+.info-row span{color:var(--muted)}
+.info-row b{font-weight:600;text-align:end;word-break:break-word}

@@ -1,0 +1,19 @@
+{
+  "id": "spaces-to-lines",
+  "category": "text",
+  "title": "تحويل المسافات إلى أسطر",
+  "description": "حوّل قائمة مكتوبة على سطر واحد ومفصولة بمسافات إلى سطر لكل عنصر.",
+  "keywords": [
+    "مسافات",
+    "أسطر",
+    "تحويل",
+    "قائمة",
+    "split",
+    "spaces",
+    "lines"
+  ],
+  "icon": "layers",
+  "order": 1100,
+  "ready": true,
+  "style": null
+}

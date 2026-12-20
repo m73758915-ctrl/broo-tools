@@ -1,0 +1,20 @@
+{
+  "id": "whatsapp-format",
+  "category": "text",
+  "title": "تنسيق نص واتساب",
+  "description": "حوّل تنسيق Markdown إلى تنسيق واتساب (نجمة للغامق، شرطة سفلية للمائل) أو العكس.",
+  "keywords": [
+    "واتساب",
+    "تنسيق",
+    "غامق",
+    "مائل",
+    "markdown",
+    "whatsapp",
+    "bold",
+    "italic"
+  ],
+  "icon": "text",
+  "order": 1070,
+  "ready": true,
+  "style": null
+}

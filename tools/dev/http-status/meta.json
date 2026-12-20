@@ -1,0 +1,21 @@
+{
+  "id": "http-status",
+  "category": "dev",
+  "title": "مرجع أكواد HTTP",
+  "description": "ابحث في أكواد حالة HTTP مع معناها بالعربية وسبب استخدامها، مرتّبة حسب الفئة.",
+  "keywords": [
+    "http",
+    "أكواد",
+    "حالة",
+    "status",
+    "code",
+    "404",
+    "500",
+    "api",
+    "مرجع"
+  ],
+  "icon": "search",
+  "order": 1090,
+  "ready": true,
+  "style": "style.css"
+}

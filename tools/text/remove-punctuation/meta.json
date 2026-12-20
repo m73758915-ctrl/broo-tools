@@ -1,0 +1,20 @@
+{
+  "id": "remove-punctuation",
+  "category": "text",
+  "title": "حذف علامات الترقيم",
+  "description": "أزل الفواصل والنقاط وعلامات الاستفهام والأقواس من النص، عربيًا أو لاتينيًا أو كليهما.",
+  "keywords": [
+    "ترقيم",
+    "حذف",
+    "فواصل",
+    "نقاط",
+    "علامات",
+    "punctuation",
+    "remove",
+    "strip"
+  ],
+  "icon": "text",
+  "order": 1190,
+  "ready": true,
+  "style": null
+}

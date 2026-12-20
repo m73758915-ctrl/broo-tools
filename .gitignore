@@ -1,7 +1,7 @@
 node_modules/
 tests/node_modules/
 tests/out/
+tests/fixtures/
 tests/smoke-shots/
 .DS_Store
 testfiles/
-tests/fixtures/

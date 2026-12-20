@@ -1,0 +1,19 @@
+{
+  "id": "text-to-table",
+  "category": "text",
+  "title": "تحويل النص إلى جدول",
+  "description": "حوّل نصًا أو قائمة مفصولة بمسافات أو فواصل إلى جدول مرتّب، مع نسخه كـ Markdown أو CSV أو HTML.",
+  "keywords": [
+    "جدول",
+    "تحويل",
+    "جدول من نص",
+    "csv",
+    "markdown",
+    "table",
+    "columns"
+  ],
+  "icon": "layers",
+  "order": 1010,
+  "ready": true,
+  "style": "style.css"
+}

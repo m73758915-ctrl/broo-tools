@@ -1,0 +1,20 @@
+{
+  "id": "ip-cidr",
+  "category": "dev",
+  "title": "حاسبة IP و CIDR",
+  "description": "احسب عنوان الشبكة والبث والقناع ومدى المضيفين من عنوان IPv4 مع بادئة CIDR، مع تقسيم إلى شبكات فرعية.",
+  "keywords": [
+    "ip",
+    "cidr",
+    "شبكة",
+    "subnet",
+    "قناع",
+    "ipv4",
+    "network",
+    "broadcast",
+    "حاسبة"
+  ],
+  "icon": "calc",
+  "order": 1160,
+  "ready": true
+}

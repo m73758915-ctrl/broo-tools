@@ -1,0 +1,10 @@
+{
+  "id": "water-intake",
+  "category": "calc",
+  "title": "الماء اليومي",
+  "description": "احسب كمية الماء التي تحتاجها يوميًا حسب وزنك ونشاطك وحرارة الجو، باللتر والأكواب.",
+  "keywords": ["ماء", "شرب الماء", "كم لتر", "ترطيب", "water", "hydration", "daily water"],
+  "icon": "shield",
+  "order": 1100,
+  "ready": true
+}

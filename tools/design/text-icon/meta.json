@@ -1,0 +1,14 @@
+{
+  "id": "text-icon",
+  "category": "design",
+  "title": "مولّد أيقونة نصية",
+  "description": "اصنع أيقونة بحرف أو رمز ونزّلها صورة PNG.",
+  "keywords": [
+    "أيقونة",
+    "حرف",
+    "icon"
+  ],
+  "icon": "palette",
+  "order": 60,
+  "ready": true
+}

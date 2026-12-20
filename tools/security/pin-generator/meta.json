@@ -1,0 +1,17 @@
+{
+  "id": "pin-generator",
+  "category": "security",
+  "title": "مولّد رموز PIN",
+  "description": "ولّد رموزًا رقمية عشوائية للأقفال وشرائح الاتصال، بطول تختاره.",
+  "keywords": [
+    "pin",
+    "رمز",
+    "أرقام",
+    "قفل",
+    "sim",
+    "otp"
+  ],
+  "icon": "lock",
+  "order": 20,
+  "ready": true
+}

@@ -422,5 +422,368 @@
     "order": 250,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "net-salary",
+    "title": "الراتب الصافي بعد الخصومات",
+    "description": "احسب راتبك الصافي بعد التأمين وضريبة الدخل وأي خصومات أخرى، من الراتب الإجمالي.",
+    "keywords": [
+      "راتب صافي",
+      "راتب إجمالي",
+      "خصومات",
+      "تأمين",
+      "ضريبة الدخل",
+      "net salary",
+      "gross",
+      "payroll"
+    ],
+    "icon": "calc",
+    "order": 1000,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "zakat",
+    "title": "حاسبة الزكاة",
+    "description": "احسب زكاة المال ٢٫٥٪ على نقودك وذهبك وأسهمك بعد خصم الديون، مع فحص بلوغ النصاب.",
+    "keywords": [
+      "زكاة",
+      "زكاة المال",
+      "نصاب",
+      "٢.٥٪",
+      "ذهب",
+      "فضة",
+      "zakat",
+      "nisab"
+    ],
+    "icon": "sparkle",
+    "order": 1010,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "retirement",
+    "title": "حاسبة التقاعد",
+    "description": "اعرف كم سيصير معك عند التقاعد من مدخراتك وإيداعك الشهري والعائد المتوقع.",
+    "keywords": [
+      "تقاعد",
+      "مدخرات",
+      "صندوق تقاعد",
+      "إيداع شهري",
+      "عائد",
+      "retirement",
+      "pension"
+    ],
+    "icon": "calc",
+    "order": 1020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "simple-interest",
+    "title": "الفائدة البسيطة",
+    "description": "احسب فائدة مبلغ بسيطة على مدة محددة، والمجموع النهائي، دون رسملة.",
+    "keywords": [
+      "فائدة بسيطة",
+      "فائدة",
+      "مبلغ",
+      "قرض",
+      "simple interest",
+      "interest"
+    ],
+    "icon": "calc",
+    "order": 1030,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "solid-volume",
+    "title": "حجم المجسمات",
+    "description": "احسب حجم ومساحة سطح المكعب ومتوازي المستطيلات والكرة والأسطوانة والمخروط والهرم.",
+    "keywords": [
+      "حجم",
+      "مساحة سطح",
+      "مجسم",
+      "كرة",
+      "أسطوانة",
+      "مخروط",
+      "هرم",
+      "volume",
+      "surface area"
+    ],
+    "icon": "layers",
+    "order": 1040,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "timezone-diff",
+    "title": "الفرق بين منطقتين زمنيتين",
+    "description": "اعرف فارق الوقت بين مدينتين، والساعة الآن في كل منهما، وحوّل وقتًا من منطقة إلى أخرى.",
+    "keywords": [
+      "فرق التوقيت",
+      "منطقة زمنية",
+      "توقيت",
+      "ساعة",
+      "غرينتش",
+      "timezone",
+      "time difference"
+    ],
+    "icon": "bolt",
+    "order": 1050,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "workdays",
+    "title": "أيام العمل بين تاريخين",
+    "description": "احسب عدد أيام العمل بين تاريخين بعد استثناء أيام الراحة والعطل، مع اختيار أي الأيام تعمل فيها.",
+    "keywords": [
+      "أيام العمل",
+      "أيام الدوام",
+      "تاريخين",
+      "عطل",
+      "weekdays",
+      "business days",
+      "working days"
+    ],
+    "icon": "calc",
+    "order": 1060,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "weighted-grade",
+    "title": "تحويل الدرجة الموزونة",
+    "description": "اجمع درجاتك بأوزانها لتحصل على الدرجة الموزونة النهائية، واعرف كم بقي من الوزن.",
+    "keywords": [
+      "درجة موزونة",
+      "وزن",
+      "معدل موزون",
+      "توجيهي",
+      "علامات",
+      "weighted grade",
+      "weighted average"
+    ],
+    "icon": "calc",
+    "order": 1070,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "pass-grade",
+    "title": "الدرجة المطلوبة للنجاح",
+    "description": "اعرف الدرجة التي تحتاجها في الامتحان النهائي لتنجح أو لتصل إلى علامة تريدها، من وزن أعمالك السابقة.",
+    "keywords": [
+      "درجة النجاح",
+      "الامتحان النهائي",
+      "كم احتاج",
+      "علامة",
+      "راسب",
+      "final exam",
+      "required grade",
+      "pass"
+    ],
+    "icon": "calc",
+    "order": 1080,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "electricity-bill",
+    "title": "حاسبة فاتورة الكهرباء",
+    "description": "احسب قيمة فاتورة الكهرباء بشرائح استهلاك متعددة، مع الرسوم الثابتة والضريبة.",
+    "keywords": [
+      "كهرباء",
+      "فاتورة",
+      "شرائح",
+      "كيلوواط",
+      "استهلاك",
+      "electricity",
+      "bill",
+      "kwh"
+    ],
+    "icon": "bolt",
+    "order": 1090,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "water-intake",
+    "title": "الماء اليومي",
+    "description": "احسب كمية الماء التي تحتاجها يوميًا حسب وزنك ونشاطك وحرارة الجو، باللتر والأكواب.",
+    "keywords": [
+      "ماء",
+      "شرب الماء",
+      "كم لتر",
+      "ترطيب",
+      "water",
+      "hydration",
+      "daily water"
+    ],
+    "icon": "shield",
+    "order": 1100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "protein-intake",
+    "title": "البروتين اليومي للرياضيين",
+    "description": "احسب كمية البروتين التي تحتاجها يوميًا حسب وزنك ومستوى تدريبك، وكم سعرًا تضيفه.",
+    "keywords": [
+      "بروتين",
+      "عضلات",
+      "رياضة",
+      "تغذية",
+      "protein",
+      "athlete",
+      "muscle"
+    ],
+    "icon": "bolt",
+    "order": 1110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "lean-mass",
+    "title": "كتلة العضلات الصافية",
+    "description": "قدّر كتلة جسمك الصافية ونسبة الدهون من وزنك وطولك، لتعرف كم من وزنك عضلات وهيكل.",
+    "keywords": [
+      "كتلة العضلات",
+      "كتلة صافية",
+      "دهون",
+      "نسبة الدهون",
+      "lean mass",
+      "body fat"
+    ],
+    "icon": "shield",
+    "order": 1120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "cumulative-discount",
+    "title": "الخصم التراكمي",
+    "description": "احسب السعر النهائي بعد خصومات متتالية، مثل ٢٠٪ ثم ١٠٪، واعرف نسبة الخصم الحقيقية.",
+    "keywords": [
+      "خصم تراكمي",
+      "خصومات متتالية",
+      "تخفيضات",
+      "سعر نهائي",
+      "stacked discount",
+      "successive discount"
+    ],
+    "icon": "calc",
+    "order": 1130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "gpa-to-percent",
+    "title": "تحويل GPA إلى نسبة مئوية",
+    "description": "حوّل معدلك التراكمي إلى نسبة مئوية تقديرية، واعرف التقدير الحرفي المقابل له.",
+    "keywords": [
+      "تحويل GPA",
+      "نسبة مئوية",
+      "معدل",
+      "تقدير",
+      "gpa to percentage",
+      "grade conversion"
+    ],
+    "icon": "calc",
+    "order": 1140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "overtime-pay",
+    "title": "أجر العمل الإضافي",
+    "description": "احسب أجر ساعاتك الإضافية بمعامل الزيادة، وإجمالي راتبك مع الساعات العادية.",
+    "keywords": [
+      "عمل إضافي",
+      "ساعات إضافية",
+      "أوفر تايم",
+      "أجر",
+      "راتب",
+      "overtime",
+      "extra hours"
+    ],
+    "icon": "calc",
+    "order": 1150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "profit-margin",
+    "title": "هامش الربح والتكلفة",
+    "description": "احسب ربحك ونسبة هامش الربح من التكلفة وسعر البيع، أو اعرف السعر الذي يحقق هامشًا تريده.",
+    "keywords": [
+      "هامش الربح",
+      "ربح",
+      "تكلفة",
+      "سعر البيع",
+      "ماركب",
+      "profit margin",
+      "markup",
+      "cost"
+    ],
+    "icon": "calc",
+    "order": 1160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sleep-cycle",
+    "title": "حاسبة دورات النوم",
+    "description": "اعرف أفضل وقت للنوم أو للاستيقاظ حسب دورات النوم الكاملة، حتى تصحى بين دورتين لا في منتصفهما.",
+    "keywords": [
+      "نوم",
+      "دورات النوم",
+      "وقت النوم",
+      "استيقاظ",
+      "منبه",
+      "sleep cycle",
+      "bedtime"
+    ],
+    "icon": "bolt",
+    "order": 1170,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "depreciation",
+    "title": "إهلاك الأصول",
+    "description": "احسب إهلاك أصل كالسيارة أو المعدات بالقسط الثابت أو بالتناقص، مع جدول لكل سنة.",
+    "keywords": [
+      "إهلاك",
+      "استهلاك",
+      "قسط ثابت",
+      "تناقص",
+      "أصل",
+      "depreciation",
+      "asset"
+    ],
+    "icon": "calc",
+    "order": 1180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "rent-vs-buy",
+    "title": "الإيجار مقابل التملّك",
+    "description": "قارن ما ستدفعه إيجارًا خلال سنوات بما سيكلّفك شراء عقار بقرض، مع قيمة العقار في النهاية.",
+    "keywords": [
+      "إيجار",
+      "تملك",
+      "شراء بيت",
+      "قرض سكن",
+      "مقارنة",
+      "rent vs buy",
+      "mortgage"
+    ],
+    "icon": "calc",
+    "order": 1190,
+    "ready": true,
+    "style": null
   }
 ]

@@ -1,0 +1,10 @@
+{
+  "id": "depreciation",
+  "category": "calc",
+  "title": "إهلاك الأصول",
+  "description": "احسب إهلاك أصل كالسيارة أو المعدات بالقسط الثابت أو بالتناقص، مع جدول لكل سنة.",
+  "keywords": ["إهلاك", "استهلاك", "قسط ثابت", "تناقص", "أصل", "depreciation", "asset"],
+  "icon": "calc",
+  "order": 1180,
+  "ready": true
+}

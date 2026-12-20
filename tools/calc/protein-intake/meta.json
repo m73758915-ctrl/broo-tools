@@ -1,0 +1,10 @@
+{
+  "id": "protein-intake",
+  "category": "calc",
+  "title": "البروتين اليومي للرياضيين",
+  "description": "احسب كمية البروتين التي تحتاجها يوميًا حسب وزنك ومستوى تدريبك، وكم سعرًا تضيفه.",
+  "keywords": ["بروتين", "عضلات", "رياضة", "تغذية", "protein", "athlete", "muscle"],
+  "icon": "bolt",
+  "order": 1110,
+  "ready": true
+}

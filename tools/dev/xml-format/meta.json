@@ -1,0 +1,10 @@
+{
+  "id": "xml-format",
+  "category": "dev",
+  "title": "تنسيق XML",
+  "description": "رتّب مستند XML بمسافات بادئة واضحة أو صغّره في سطر واحد، مع التحقق من صحته قبل التنسيق.",
+  "keywords": ["xml", "تنسيق", "ترتيب", "تصغير", "تحقق", "format", "minify", "beautify"],
+  "icon": "code",
+  "order": 1140,
+  "ready": true
+}

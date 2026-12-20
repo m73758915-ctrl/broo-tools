@@ -1,0 +1,19 @@
+{
+  "id": "align-columns",
+  "category": "text",
+  "title": "محاذاة الأعمدة بمسافات",
+  "description": "رتّب نصًا مفصولًا بمسافات أو فواصل في أعمدة مصطفّة، ليبقى مقروءًا في أي محرّر نصوص.",
+  "keywords": [
+    "محاذاة",
+    "أعمدة",
+    "مسافات",
+    "جدول نصي",
+    "align",
+    "columns",
+    "monospace"
+  ],
+  "icon": "layers",
+  "order": 1240,
+  "ready": true,
+  "style": null
+}

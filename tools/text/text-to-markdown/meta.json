@@ -1,0 +1,19 @@
+{
+  "id": "text-to-markdown",
+  "category": "text",
+  "title": "تحويل النص إلى Markdown",
+  "description": "حوّل نصًا عاديًا إلى Markdown: عناوين للأسطر القصيرة، وقوائم للنقاط، واقتباسات للأسطر المقتبسة.",
+  "keywords": [
+    "markdown",
+    "تحويل",
+    "نص",
+    "عناوين",
+    "قوائم",
+    "md",
+    "convert"
+  ],
+  "icon": "code",
+  "order": 1160,
+  "ready": true,
+  "style": null
+}

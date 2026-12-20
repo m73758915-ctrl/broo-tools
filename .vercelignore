@@ -1,0 +1,7 @@
+tests/
+scripts/
+CONVENTION.md
+README.md
+dev-server.js
+package.json
+package-lock.json

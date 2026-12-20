@@ -1,0 +1,20 @@
+{
+  "id": "keep-lines",
+  "category": "text",
+  "title": "استخراج الأسطر التي تحتوي كلمة",
+  "description": "احتفظ بالأسطر التي فيها كلمة أو عبارة معينة فقط، واحذف الباقي من الناتج.",
+  "keywords": [
+    "استخراج",
+    "أسطر",
+    "كلمة",
+    "بحث",
+    "فلترة",
+    "grep",
+    "keep lines",
+    "filter"
+  ],
+  "icon": "search",
+  "order": 1110,
+  "ready": true,
+  "style": null
+}

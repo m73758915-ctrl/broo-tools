@@ -1,0 +1,10 @@
+{
+  "id": "workdays",
+  "category": "calc",
+  "title": "أيام العمل بين تاريخين",
+  "description": "احسب عدد أيام العمل بين تاريخين بعد استثناء أيام الراحة والعطل، مع اختيار أي الأيام تعمل فيها.",
+  "keywords": ["أيام العمل", "أيام الدوام", "تاريخين", "عطل", "weekdays", "business days", "working days"],
+  "icon": "calc",
+  "order": 1060,
+  "ready": true
+}

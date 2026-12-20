@@ -1,0 +1,10 @@
+{
+  "id": "json-schema",
+  "category": "dev",
+  "title": "مولّد JSON Schema",
+  "description": "أنشئ مخطط JSON Schema من نموذج بيانات، مع استنتاج الأنواع والصيغ والحقول المطلوبة.",
+  "keywords": ["json", "schema", "مخطط", "تحقق", "types", "api", "مولّد", "validation"],
+  "icon": "shield",
+  "order": 1150,
+  "ready": true
+}

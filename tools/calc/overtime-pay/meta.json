@@ -1,0 +1,10 @@
+{
+  "id": "overtime-pay",
+  "category": "calc",
+  "title": "أجر العمل الإضافي",
+  "description": "احسب أجر ساعاتك الإضافية بمعامل الزيادة، وإجمالي راتبك مع الساعات العادية.",
+  "keywords": ["عمل إضافي", "ساعات إضافية", "أوفر تايم", "أجر", "راتب", "overtime", "extra hours"],
+  "icon": "calc",
+  "order": 1150,
+  "ready": true
+}

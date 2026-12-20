@@ -1,0 +1,14 @@
+{
+  "id": "gradient-generator",
+  "category": "design",
+  "title": "مولّد التدرّج",
+  "description": "أنشئ تدرّجًا لونيًا وانسخ كود CSS جاهزًا.",
+  "keywords": [
+    "تدرج",
+    "لون",
+    "gradient"
+  ],
+  "icon": "palette",
+  "order": 10,
+  "ready": true
+}

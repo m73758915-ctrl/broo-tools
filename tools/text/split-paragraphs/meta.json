@@ -1,0 +1,19 @@
+{
+  "id": "split-paragraphs",
+  "category": "text",
+  "title": "تفكيك النص إلى فقرات",
+  "description": "اقسم النص إلى فقرات مرقّمة، واعرف عدد كلمات كل فقرة وأطولها، مع إمكانية تجاهل الفقرات القصيرة.",
+  "keywords": [
+    "فقرات",
+    "تفكيك",
+    "تقسيم",
+    "تحليل",
+    "paragraphs",
+    "split",
+    "words"
+  ],
+  "icon": "layers",
+  "order": 1180,
+  "ready": true,
+  "style": "style.css"
+}

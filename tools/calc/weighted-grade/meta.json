@@ -1,0 +1,10 @@
+{
+  "id": "weighted-grade",
+  "category": "calc",
+  "title": "تحويل الدرجة الموزونة",
+  "description": "اجمع درجاتك بأوزانها لتحصل على الدرجة الموزونة النهائية، واعرف كم بقي من الوزن.",
+  "keywords": ["درجة موزونة", "وزن", "معدل موزون", "توجيهي", "علامات", "weighted grade", "weighted average"],
+  "icon": "calc",
+  "order": 1070,
+  "ready": true
+}

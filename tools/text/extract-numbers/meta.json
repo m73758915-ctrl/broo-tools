@@ -1,0 +1,20 @@
+{
+  "id": "extract-numbers",
+  "category": "text",
+  "title": "استخراج الأرقام من النص",
+  "description": "اسحب كل الأرقام من نص طويل في قائمة واحدة، مع المجموع والمتوسط والأصغر والأكبر.",
+  "keywords": [
+    "أرقام",
+    "استخراج",
+    "أعداد",
+    "مجموع",
+    "متوسط",
+    "numbers",
+    "extract",
+    "digits"
+  ],
+  "icon": "calc",
+  "order": 1020,
+  "ready": true,
+  "style": null
+}

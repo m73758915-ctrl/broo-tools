@@ -1,0 +1,13 @@
+{
+  "id": "font-stack",
+  "category": "design",
+  "title": "مولّد خطوط",
+  "description": "ركّب قائمة خطوط عربية ولاتينية وانسخ font-family.",
+  "keywords": [
+    "خط",
+    "font"
+  ],
+  "icon": "palette",
+  "order": 80,
+  "ready": true
+}

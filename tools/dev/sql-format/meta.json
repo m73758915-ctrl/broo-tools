@@ -1,0 +1,10 @@
+{
+  "id": "sql-format",
+  "category": "dev",
+  "title": "تنسيق SQL",
+  "description": "رتّب استعلامات SQL: كلمات مفتاحية كبيرة، جمل في أسطر مستقلة، ومسافات بادئة واضحة، دون تغيير منطق الاستعلام.",
+  "keywords": ["sql", "تنسيق", "ترتيب", "قاعدة بيانات", "استعلام", "format", "query", "mysql", "postgres"],
+  "icon": "code",
+  "order": 1020,
+  "ready": true
+}

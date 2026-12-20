@@ -20,7 +20,7 @@ tools/<category>/<tool-id>/
 └── style.css     ← اختياري، تنسيقات خاصة بالأداة
 ```
 
-الأقسام المتاحة حاليًا: `pdf`, `images`, `text`, `dev`, `calc` (من `data/categories.json`).
+الأقسام المتاحة حاليًا: `pdf`, `images`, `text`, `dev`, `calc`, `security`, `design` (من `data/categories.json`).
 لإضافة قسم جديد: أضفه إلى `data/categories.json` ثم `data/<id>.json` سيُبنى تلقائيًا.
 
 ## meta.json

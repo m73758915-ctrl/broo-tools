@@ -1,0 +1,19 @@
+{
+  "id": "extract-hashtags",
+  "category": "text",
+  "title": "استخراج الهاشتاغات والمنشن",
+  "description": "اسحب كل الهاشتاغات وحسابات المنشن من منشور أو تعليقات، مرتّبة حسب التكرار.",
+  "keywords": [
+    "هاشتاغ",
+    "منشن",
+    "استخراج",
+    "وسم",
+    "hashtag",
+    "mention",
+    "extract"
+  ],
+  "icon": "search",
+  "order": 1040,
+  "ready": true,
+  "style": "style.css"
+}

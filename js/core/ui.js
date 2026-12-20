@@ -26,6 +26,7 @@ const PATHS = {
   x: '<path d="M6 6l12 12"/><path d="M18 6 6 18"/>',
   arrowLeft: '<path d="M19 12H5"/><path d="m11 18-6-6 6-6"/>',
   imgStack: '<rect x="8" y="3" width="13" height="13" rx="2"/><path d="M16 20H6a2 2 0 0 1-2-2V7"/><path d="m11 10 1.6 1.6L15.5 8"/>',
+  palette: '<circle cx="12" cy="12" r="9"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9.5" cy="15" r="1.2" fill="currentColor"/><path d="M15 15h3.5a2 2 0 0 1 0 4H15"/>',
   calc: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/><path d="M8 16h.01"/><path d="M12 16h.01"/><path d="M16 16h.01"/>',
   sparkle: '<path d="M12 3v4"/><path d="M12 17v4"/><path d="M3 12h4"/><path d="M17 12h4"/><path d="m6.5 6.5 2.5 2.5"/><path d="m15 15 2.5 2.5"/><path d="m17.5 6.5-2.5 2.5"/><path d="m9 15-2.5 2.5"/>',
 };
@@ -77,6 +78,17 @@ export function toast(msg, type = '') {
     t.style.transition = 'opacity .2s, transform .2s';
     setTimeout(() => t.remove(), 220);
   }, 3800);
+}
+
+export async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    toast('تم النسخ.', 'ok');
+    return true;
+  } catch (_) {
+    toast('تعذّر النسخ — حدّد النص وانسخه يدويًا.', 'err');
+    return false;
+  }
 }
 
 export function setBusy(btn, busy, label) {

@@ -1,0 +1,19 @@
+{
+  "id": "wrap-lines",
+  "category": "text",
+  "title": "لفّ الأسطر عند طول محدد",
+  "description": "اقسم الأسطر الطويلة عند طول تحدده، دون كسر الكلمات، لتناسب بريدًا أو منشورًا أو ملفًا.",
+  "keywords": [
+    "لف",
+    "أسطر",
+    "طول",
+    "تقسيم",
+    "wrap",
+    "line width",
+    "columns"
+  ],
+  "icon": "text",
+  "order": 1090,
+  "ready": true,
+  "style": null
+}

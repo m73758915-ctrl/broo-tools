@@ -1,0 +1,10 @@
+{
+  "id": "json-to-typescript",
+  "category": "dev",
+  "title": "JSON إلى أنواع TypeScript",
+  "description": "أنشئ واجهات TypeScript من أي JSON: الأنواع المتداخلة، الحقول الاختيارية، والمصفوفات، جاهزة للنسخ.",
+  "keywords": ["json", "typescript", "types", "واجهات", "أنواع", "كود", "interface", "type"],
+  "icon": "code",
+  "order": 1010,
+  "ready": true
+}

@@ -8,6 +8,7 @@ const { execFileSync } = require('child_process');
 const BASE = process.env.BASE || 'http://localhost:4173';
 const OUT = path.join(__dirname, 'out');
 const T = path.join(__dirname, 'fixtures');
+const { ensureFixtures } = require('./make-fixtures');
 const SHOTS = path.join(OUT, 'shots');
 const DATA = path.join(__dirname, '..', 'data');
 const CATS = JSON.parse(fs.readFileSync(path.join(DATA, 'categories.json'), 'utf8'));
@@ -24,6 +25,19 @@ let failures = 0;
 
 function ok(name, detail) { results.push({ name, pass: true, detail }); console.log('  ✓ ' + name + (detail ? ' — ' + detail : '')); }
 function bad(name, detail) { failures++; results.push({ name, pass: false, detail }); console.log('  ✗ ' + name + ' — ' + detail); }
+
+
+/** لقطة كاملة لكن بسقف آمن: Chrome يفشل فوق ~16384px، والصفحة تطول مع كل أداة جديدة. */
+async function shot(page, file, full) {
+  if (!full) { await page.screenshot({ path: file }); return; }
+  const h = await page.evaluate(() => Math.max(document.body.scrollHeight, document.documentElement.scrollHeight));
+  const w = page.viewport().width;
+  if (h > 12000) {
+    await page.screenshot({ path: file, clip: { x: 0, y: 0, width: w, height: 12000 } });
+  } else {
+    await page.screenshot({ path: file, fullPage: true });
+  }
+}
 
 function w0(boxes) {
   const nums = boxes[0].match(/-?\d+(\.\d+)?/g).map(Number);
@@ -68,6 +82,12 @@ async function openPage(browser, dir) {
   return { page, errors };
 }
 
+
+async function shrink(page) {
+  // لقطات الصفحات الطويلة (الكتالوج/الرئيسية) بمعامل 1: الصفحة أطول من حد Chrome عند 2x
+  await page.setViewport({ width: 1280, height: 900, deviceScaleFactor: 1 });
+}
+
 async function settle(page) {
   await page.evaluate(async () => {
     const step = Math.max(200, window.innerHeight * 0.8);
@@ -87,6 +107,7 @@ async function upload(page, files) {
 }
 
 (async () => {
+  await ensureFixtures();
   const browser = await puppeteer.launch({
     executablePath: '/usr/bin/google-chrome',
     headless: 'new',
@@ -107,11 +128,13 @@ async function upload(page, files) {
       const cards = await page.$$eval('a.tool-card', (n) => n.length);
       cards === READY ? ok(READY + ' بطاقة أداة جاهزة في الرئيسية') : bad('عدد البطاقات', cards + ' بدل ' + READY);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'home.png'), fullPage: true });
+      await shrink(page);
+      await shot(page, path.join(SHOTS, 'home.png'), true);
       await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2 });
       await sleep(500);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'home-mobile.png'), fullPage: true });
+      // على الجوال تصير الصفحة أطول من حد Chrome، فنلتقط الشاشة الأولى فقط
+      await page.screenshot({ path: path.join(SHOTS, 'home-mobile.png') });
       errors.length ? bad('أخطاء console في الرئيسية', errors.join(' | ')) : ok('لا أخطاء console في الرئيسية');
       await page.close();
     }
@@ -125,7 +148,8 @@ async function upload(page, files) {
       await page.waitForSelector('.tool-card');
       await sleep(800);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'catalogue.png'), fullPage: true });
+      await shrink(page);
+      await shot(page, path.join(SHOTS, 'catalogue.png'), true);
       // بحث
       await page.type('#tool-search', 'ضغط');
       await sleep(400);
@@ -261,7 +285,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       const dir = path.join(OUT, 'images-to-pdf'); fs.mkdirSync(dir, { recursive: true });
       const { page, errors } = await openPage(browser, dir);
       await page.goto(BASE + '/t/images-to-pdf', { waitUntil: 'networkidle2' });
-      await upload(page, [path.join(T, 'image1.png'), path.join(T, 'image2.jpg')]);
+      await upload(page, [path.join(T, 'image1.png'), path.join(T, 'image2.png')]);
       await page.waitForSelector('#go:not([disabled])', { timeout: 30000 });
       await sleep(300);
       await settle(page);

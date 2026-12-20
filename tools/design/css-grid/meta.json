@@ -1,0 +1,13 @@
+{
+  "id": "css-grid",
+  "category": "design",
+  "title": "شبكة CSS",
+  "description": "ابنِ شبكة أعمدة وصفوف وشاهد النتيجة فورًا.",
+  "keywords": [
+    "شبكة",
+    "grid"
+  ],
+  "icon": "palette",
+  "order": 50,
+  "ready": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "color-picker",
+  "category": "design",
+  "title": "منتقي ألوان",
+  "description": "اختر لونًا واقرأ قيمه HEX وRGB وHSL ودرجاته.",
+  "keywords": [
+    "لون",
+    "منتقي",
+    "color"
+  ],
+  "icon": "palette",
+  "order": 100,
+  "ready": true
+}

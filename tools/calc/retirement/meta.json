@@ -1,0 +1,10 @@
+{
+  "id": "retirement",
+  "category": "calc",
+  "title": "حاسبة التقاعد",
+  "description": "اعرف كم سيصير معك عند التقاعد من مدخراتك وإيداعك الشهري والعائد المتوقع.",
+  "keywords": ["تقاعد", "مدخرات", "صندوق تقاعد", "إيداع شهري", "عائد", "retirement", "pension"],
+  "icon": "calc",
+  "order": 1020,
+  "ready": true
+}

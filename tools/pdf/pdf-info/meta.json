@@ -13,6 +13,6 @@
   ],
   "icon": "file",
   "order": 130,
-  "style": "style.css",
+  "style": null,
   "ready": true
 }

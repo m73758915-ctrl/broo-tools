@@ -1,0 +1,19 @@
+{
+  "id": "remove-emoji",
+  "category": "text",
+  "title": "حذف الرموز التعبيرية",
+  "description": "أزل الإيموجي والرموز الزخرفية من النص، ليبقى نصًا نظيفًا صالحًا للطباعة أو التحليل.",
+  "keywords": [
+    "إيموجي",
+    "رموز تعبيرية",
+    "حذف",
+    "وجوه",
+    "emoji",
+    "remove",
+    "symbols"
+  ],
+  "icon": "sparkle",
+  "order": 1030,
+  "ready": true,
+  "style": null
+}

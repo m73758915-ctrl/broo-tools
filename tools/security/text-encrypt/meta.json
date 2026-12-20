@@ -1,0 +1,15 @@
+{
+  "id": "text-encrypt",
+  "category": "security",
+  "title": "تشفير نص وفكّه",
+  "description": "شفّر نصًا بكلمة سر باستخدام AES-GCM داخل المتصفح.",
+  "keywords": [
+    "تشفير",
+    "فك",
+    "encrypt",
+    "aes"
+  ],
+  "icon": "shield",
+  "order": 30,
+  "ready": true
+}

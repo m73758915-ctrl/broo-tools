@@ -369,5 +369,275 @@
     "order": 220,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "json-yaml",
+    "title": "JSON إلى YAML والعكس",
+    "description": "حوّل JSON إلى YAML أو YAML إلى JSON، بالاتجاهين، مع رسائل خطأ واضحة عند وجود خلل في البنية.",
+    "keywords": [
+      "json",
+      "yaml",
+      "yml",
+      "تحويل",
+      "بيانات",
+      "إعدادات",
+      "convert",
+      "config"
+    ],
+    "icon": "layers",
+    "order": 1000,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-to-typescript",
+    "title": "JSON إلى أنواع TypeScript",
+    "description": "أنشئ واجهات TypeScript من أي JSON: الأنواع المتداخلة، الحقول الاختيارية، والمصفوفات، جاهزة للنسخ.",
+    "keywords": [
+      "json",
+      "typescript",
+      "types",
+      "واجهات",
+      "أنواع",
+      "كود",
+      "interface",
+      "type"
+    ],
+    "icon": "code",
+    "order": 1010,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sql-format",
+    "title": "تنسيق SQL",
+    "description": "رتّب استعلامات SQL: كلمات مفتاحية كبيرة، جمل في أسطر مستقلة، ومسافات بادئة واضحة، دون تغيير منطق الاستعلام.",
+    "keywords": [
+      "sql",
+      "تنسيق",
+      "ترتيب",
+      "قاعدة بيانات",
+      "استعلام",
+      "format",
+      "query",
+      "mysql",
+      "postgres"
+    ],
+    "icon": "code",
+    "order": 1020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "http-status",
+    "title": "مرجع أكواد HTTP",
+    "description": "ابحث في أكواد حالة HTTP مع معناها بالعربية وسبب استخدامها، مرتّبة حسب الفئة.",
+    "keywords": [
+      "http",
+      "أكواد",
+      "حالة",
+      "status",
+      "code",
+      "404",
+      "500",
+      "api",
+      "مرجع"
+    ],
+    "icon": "search",
+    "order": 1090,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "mime-types",
+    "title": "مرجع أنواع MIME",
+    "description": "ابحث عن نوع MIME المناسب لأي امتداد ملف، أو اعرف امتدادات أي نوع، مع وصف عربي.",
+    "keywords": [
+      "mime",
+      "content-type",
+      "امتداد",
+      "ملفات",
+      "نوع",
+      "reference",
+      "api",
+      "headers"
+    ],
+    "icon": "file",
+    "order": 1100,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "user-agent",
+    "title": "محلّل تعريف المتصفح",
+    "description": "اعرف المتصفح والنظام ونوع الجهاز من نص تعريف المتصفح (User-Agent)، أو حلّل نص أي زائر.",
+    "keywords": [
+      "user-agent",
+      "متصفح",
+      "تعريف",
+      "جهاز",
+      "نظام",
+      "browser",
+      "parse",
+      "ua"
+    ],
+    "icon": "search",
+    "order": 1110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "env-to-json",
+    "title": "محوّل ملفات البيئة .env",
+    "description": "حوّل ملف .env إلى JSON أو العكس، مع التعامل مع التعليقات والاقتباسات والمتغيّرات المتعددة الأسطر.",
+    "keywords": [
+      "env",
+      "dotenv",
+      "json",
+      "إعدادات",
+      "متغيرات",
+      "تحويل",
+      "config",
+      "environment"
+    ],
+    "icon": "code",
+    "order": 1120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "csv-to-sql",
+    "title": "تحويل CSV إلى SQL",
+    "description": "حوّل جدول CSV أو TSV إلى أوامر إنشاء وإدخال SQL، مع استنتاج أنواع الأعمدة واختيار نوع قاعدة البيانات.",
+    "keywords": [
+      "csv",
+      "sql",
+      "تحويل",
+      "قاعدة بيانات",
+      "insert",
+      "create table",
+      "mysql",
+      "postgres"
+    ],
+    "icon": "layers",
+    "order": 1130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "xml-format",
+    "title": "تنسيق XML",
+    "description": "رتّب مستند XML بمسافات بادئة واضحة أو صغّره في سطر واحد، مع التحقق من صحته قبل التنسيق.",
+    "keywords": [
+      "xml",
+      "تنسيق",
+      "ترتيب",
+      "تصغير",
+      "تحقق",
+      "format",
+      "minify",
+      "beautify"
+    ],
+    "icon": "code",
+    "order": 1140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-schema",
+    "title": "مولّد JSON Schema",
+    "description": "أنشئ مخطط JSON Schema من نموذج بيانات، مع استنتاج الأنواع والصيغ والحقول المطلوبة.",
+    "keywords": [
+      "json",
+      "schema",
+      "مخطط",
+      "تحقق",
+      "types",
+      "api",
+      "مولّد",
+      "validation"
+    ],
+    "icon": "shield",
+    "order": 1150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "ip-cidr",
+    "title": "حاسبة IP و CIDR",
+    "description": "احسب عنوان الشبكة والبث والقناع ومدى المضيفين من عنوان IPv4 مع بادئة CIDR، مع تقسيم إلى شبكات فرعية.",
+    "keywords": [
+      "ip",
+      "cidr",
+      "شبكة",
+      "subnet",
+      "قناع",
+      "ipv4",
+      "network",
+      "broadcast",
+      "حاسبة"
+    ],
+    "icon": "calc",
+    "order": 1160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "markdown-table",
+    "title": "مولّد جدول Markdown",
+    "description": "حوّل بيانات CSV أو TSV إلى جدول Markdown منسّق، مع محاذاة الأعمدة وتنظيف الرموز داخل الخلايا.",
+    "keywords": [
+      "markdown",
+      "جدول",
+      "table",
+      "csv",
+      "tsv",
+      "توثيق",
+      "docs",
+      "مولّد"
+    ],
+    "icon": "text",
+    "order": 1170,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "roman-numerals",
+    "title": "محوّل الأرقام الرومانية",
+    "description": "حوّل بين الأرقام العربية والرومانية في الاتجاهين، مع تفصيل الرموز وكشف الصيغ غير القياسية.",
+    "keywords": [
+      "روماني",
+      "roman",
+      "أرقام",
+      "تحويل",
+      "numerals",
+      "i ii iii",
+      "محوّل"
+    ],
+    "icon": "calc",
+    "order": 1180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "bit-byte",
+    "title": "محوّل البت والبايت",
+    "description": "حوّل أحجام البيانات بين البت والبايت والكيلو والميغا والغيغا، بنظامي العشري (SI) والثنائي (IEC).",
+    "keywords": [
+      "bit",
+      "byte",
+      "بت",
+      "بايت",
+      "كيلو",
+      "ميغا",
+      "حجم",
+      "converter",
+      "kb",
+      "mib"
+    ],
+    "icon": "calc",
+    "order": 1190,
+    "ready": true,
+    "style": null
   }
 ]

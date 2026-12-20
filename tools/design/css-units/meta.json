@@ -1,0 +1,14 @@
+{
+  "id": "css-units",
+  "category": "design",
+  "title": "محوّل وحدات CSS",
+  "description": "حوّل بين px وrem وem وpt ونسبة مئوية.",
+  "keywords": [
+    "وحدات",
+    "px",
+    "rem"
+  ],
+  "icon": "palette",
+  "order": 70,
+  "ready": true
+}

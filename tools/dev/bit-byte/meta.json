@@ -1,0 +1,10 @@
+{
+  "id": "bit-byte",
+  "category": "dev",
+  "title": "محوّل البت والبايت",
+  "description": "حوّل أحجام البيانات بين البت والبايت والكيلو والميغا والغيغا، بنظامي العشري (SI) والثنائي (IEC).",
+  "keywords": ["bit", "byte", "بت", "بايت", "كيلو", "ميغا", "حجم", "converter", "kb", "mib"],
+  "icon": "calc",
+  "order": 1190,
+  "ready": true
+}

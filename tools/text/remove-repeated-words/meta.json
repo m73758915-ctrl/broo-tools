@@ -1,0 +1,19 @@
+{
+  "id": "remove-repeated-words",
+  "category": "text",
+  "title": "حذف الكلمات المكررة المتتالية",
+  "description": "احذف الكلمة التي تتكرر مباشرة بعد نفسها، مثل «كتاب كتاب»، ليبقى النص سليمًا بلا تكرار.",
+  "keywords": [
+    "كلمات مكررة",
+    "تكرار",
+    "متتالية",
+    "حذف",
+    "repeated",
+    "duplicate words",
+    "consecutive"
+  ],
+  "icon": "layers",
+  "order": 1000,
+  "ready": true,
+  "style": null
+}

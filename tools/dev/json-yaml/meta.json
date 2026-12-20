@@ -1,0 +1,10 @@
+{
+  "id": "json-yaml",
+  "category": "dev",
+  "title": "JSON إلى YAML والعكس",
+  "description": "حوّل JSON إلى YAML أو YAML إلى JSON، بالاتجاهين، مع رسائل خطأ واضحة عند وجود خلل في البنية.",
+  "keywords": ["json", "yaml", "yml", "تحويل", "بيانات", "إعدادات", "convert", "config"],
+  "icon": "layers",
+  "order": 1000,
+  "ready": true
+}

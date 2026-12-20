@@ -1,0 +1,19 @@
+{
+  "id": "arabic-letters",
+  "category": "text",
+  "title": "عدّ الحروف العربية",
+  "description": "اعرف كم مرة تكرر كل حرف عربي في النص، مع نسبة كل حرف من مجموع الحروف.",
+  "keywords": [
+    "حروف عربية",
+    "عد",
+    "تكرار الحروف",
+    "إحصاء",
+    "arabic letters",
+    "frequency",
+    "count"
+  ],
+  "icon": "text",
+  "order": 1050,
+  "ready": true,
+  "style": "style.css"
+}

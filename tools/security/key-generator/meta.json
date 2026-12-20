@@ -1,0 +1,15 @@
+{
+  "id": "key-generator",
+  "category": "security",
+  "title": "مولّد مفاتيح عشوائية",
+  "description": "ولّد مفاتيح عشوائية آمنة بصيغ Hex أو Base64.",
+  "keywords": [
+    "مفتاح",
+    "عشوائي",
+    "key",
+    "token"
+  ],
+  "icon": "shield",
+  "order": 80,
+  "ready": true
+}

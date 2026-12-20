@@ -1,0 +1,7 @@
+/* جدول أداة تحويل النص إلى جدول */
+.tt-wrap{max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18);margin-bottom:12px}
+.tt-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.tt-table th{position:sticky;top:0;background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tt-table td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text);word-break:break-word}
+.tt-table tr:last-child td{border-bottom:none}
+.tt-note{color:var(--dim);font-size:12.5px;margin:0 0 12px}

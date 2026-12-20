@@ -1,0 +1,10 @@
+{
+  "id": "csv-to-sql",
+  "category": "dev",
+  "title": "تحويل CSV إلى SQL",
+  "description": "حوّل جدول CSV أو TSV إلى أوامر إنشاء وإدخال SQL، مع استنتاج أنواع الأعمدة واختيار نوع قاعدة البيانات.",
+  "keywords": ["csv", "sql", "تحويل", "قاعدة بيانات", "insert", "create table", "mysql", "postgres"],
+  "icon": "layers",
+  "order": 1130,
+  "ready": true
+}

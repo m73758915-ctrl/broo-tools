@@ -1,0 +1,10 @@
+{
+  "id": "simple-interest",
+  "category": "calc",
+  "title": "الفائدة البسيطة",
+  "description": "احسب فائدة مبلغ بسيطة على مدة محددة، والمجموع النهائي، دون رسملة.",
+  "keywords": ["فائدة بسيطة", "فائدة", "مبلغ", "قرض", "simple interest", "interest"],
+  "icon": "calc",
+  "order": 1030,
+  "ready": true
+}

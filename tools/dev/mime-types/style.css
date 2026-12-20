@@ -1,0 +1,6 @@
+/* منع تمدّد الصفحة أفقيًا على الجوال بسبب أنواع MIME الطويلة. */
+.workspace{min-width:0}
+.frow{min-width:0}
+.frow .f-main{min-width:0}
+.frow .f-name{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.frow .f-meta span{overflow-wrap:anywhere}

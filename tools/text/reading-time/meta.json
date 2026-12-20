@@ -1,0 +1,19 @@
+{
+  "id": "reading-time",
+  "category": "text",
+  "title": "حساب وقت القراءة والإلقاء",
+  "description": "اعرف كم دقيقة تحتاج لقراءة النص أو لإلقائه أمام جمهور، بأربع سرعات وعدد شرائح مقترح.",
+  "keywords": [
+    "وقت القراءة",
+    "دقائق",
+    "إلقاء",
+    "عرض تقديمي",
+    "reading time",
+    "speech",
+    "minutes"
+  ],
+  "icon": "calc",
+  "order": 1060,
+  "ready": true,
+  "style": "style.css"
+}

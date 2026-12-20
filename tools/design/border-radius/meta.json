@@ -1,0 +1,13 @@
+{
+  "id": "border-radius",
+  "category": "design",
+  "title": "استدارة الحواف",
+  "description": "اضبط استدارة كل زاوية وانسخ الكود.",
+  "keywords": [
+    "استدارة",
+    "radius"
+  ],
+  "icon": "palette",
+  "order": 40,
+  "ready": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "drop-lines",
+  "category": "text",
+  "title": "حذف الأسطر التي تحتوي كلمة",
+  "description": "احذف من النص كل سطر فيه كلمة أو عبارة معينة، وأبقِ ما تبقّى.",
+  "keywords": [
+    "حذف",
+    "أسطر",
+    "كلمة",
+    "استبعاد",
+    "تنقية",
+    "remove lines",
+    "exclude"
+  ],
+  "icon": "trash",
+  "order": 1120,
+  "ready": true,
+  "style": null
+}

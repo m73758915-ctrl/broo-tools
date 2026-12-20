@@ -1,0 +1,19 @@
+{
+  "id": "extract-quotes",
+  "category": "text",
+  "title": "استخراج الاقتباسات",
+  "description": "اسحب كل ما بين علامات التنصيص أو الأقواس من النص في قائمة، أو احذفه من النص نفسه.",
+  "keywords": [
+    "اقتباس",
+    "تنصيص",
+    "أقواس",
+    "استخراج",
+    "quotes",
+    "extract",
+    "brackets"
+  ],
+  "icon": "search",
+  "order": 1220,
+  "ready": true,
+  "style": null
+}
