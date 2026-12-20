@@ -1,0 +1,17 @@
+{
+  "id": "sign-pdf",
+  "category": "pdf",
+  "title": "توقيع PDF",
+  "description": "ارسم توقيعك أو ارفع صورته وضعه على الصفحة أين تريد.",
+  "keywords": [
+    "توقيع",
+    "امضاء",
+    "إمضاء",
+    "sign",
+    "signature"
+  ],
+  "icon": "check",
+  "order": 110,
+  "ready": true,
+  "style": "style.css"
+}

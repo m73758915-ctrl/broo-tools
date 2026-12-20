@@ -1,0 +1,20 @@
+{
+  "id": "extract-contacts",
+  "category": "text",
+  "title": "استخراج الإيميلات والروابط",
+  "description": "اسحب كل عناوين البريد الإلكتروني والروابط من نص طويل، بلا تكرار وبترتيب واضح.",
+  "keywords": [
+    "استخراج",
+    "إيميل",
+    "بريد",
+    "روابط",
+    "url",
+    "email",
+    "extract",
+    "links"
+  ],
+  "icon": "search",
+  "order": 150,
+  "ready": true,
+  "style": null
+}

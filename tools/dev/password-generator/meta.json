@@ -1,0 +1,10 @@
+{
+  "id": "password-generator",
+  "category": "dev",
+  "title": "مولّد كلمة مرور",
+  "description": "ولّد كلمات مرور قوية عشوائيًا داخل متصفحك، مع قياس القوة وخيار استبعاد الحروف المتشابهة.",
+  "keywords": ["password", "كلمة مرور", "توليد", "أمان", "عشوائي", "generator", "strong"],
+  "icon": "lock",
+  "order": 180,
+  "ready": true
+}

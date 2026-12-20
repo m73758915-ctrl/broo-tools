@@ -1,0 +1,24 @@
+{
+  "id": "case-convert",
+  "category": "text",
+  "title": "تحويل حالة الأحرف",
+  "description": "حوّل النص إلى أحرف كبيرة أو صغيرة أو أول كل كلمة أو صيغة برمجية مثل camelCase وsnake_case.",
+  "keywords": [
+    "حالة",
+    "أحرف",
+    "كبيرة",
+    "صغيرة",
+    "عنوان",
+    "camel",
+    "snake",
+    "kebab",
+    "case",
+    "upper",
+    "lower",
+    "title"
+  ],
+  "icon": "text",
+  "order": 30,
+  "ready": true,
+  "style": null
+}

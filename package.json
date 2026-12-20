@@ -6,6 +6,10 @@
   "scripts": {
     "dev": "node dev-server.js",
     "test": "node tests/run.js",
-    "registry": "node scripts/build-registry.js"
+    "registry": "node scripts/build-registry.js",
+    "test:smoke": "node tests/smoke.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1"
   }
 }

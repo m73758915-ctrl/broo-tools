@@ -1,0 +1,10 @@
+{
+  "id": "hash",
+  "category": "dev",
+  "title": "تجزئة النصوص والملفات",
+  "description": "احسب بصمة MD5 وSHA-1 وSHA-256 وSHA-384 وSHA-512 لأي نص أو ملف، داخل المتصفح.",
+  "keywords": ["hash", "md5", "sha1", "sha256", "تجزئة", "بصمة", "تحقق", "checksum"],
+  "icon": "shield",
+  "order": 80,
+  "ready": true
+}

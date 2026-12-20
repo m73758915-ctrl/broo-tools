@@ -1,0 +1,10 @@
+{
+  "id": "jwt-decode",
+  "category": "dev",
+  "title": "فك JWT",
+  "description": "اعرض محتوى رمز JWT: الترويسة والبيانات وتواريخ الانتهاء، دون إرسال الرمز لأي مكان.",
+  "keywords": ["jwt", "token", "رمز", "فك", "claims", "decode", "auth", "توكن"],
+  "icon": "lock",
+  "order": 140,
+  "ready": true
+}

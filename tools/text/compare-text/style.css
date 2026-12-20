@@ -1,0 +1,11 @@
+/* تنسيقات أداة مقارنة النصين */
+.diff-list{display:flex;flex-direction:column;gap:2px;max-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px;background:rgba(0,0,0,.18)}
+.diff-line{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.9;padding:3px 8px;border-radius:7px;word-break:break-word}
+.diff-line .d-sign{flex:0 0 18px;text-align:center;font-weight:700;opacity:.9}
+.diff-line .d-text{flex:1;white-space:pre-wrap}
+.diff-add{background:rgba(53,230,196,.11);color:#bff8ec}
+.diff-add .d-sign{color:#35e6c4}
+.diff-del{background:rgba(255,122,122,.11);color:#ffd0d0}
+.diff-del .d-sign{color:#ff8f8f}
+.diff-same{color:var(--muted)}
+.diff-empty{color:var(--dim);font-size:13px;padding:10px}

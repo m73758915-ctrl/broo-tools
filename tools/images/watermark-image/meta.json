@@ -1,0 +1,10 @@
+{
+  "id": "watermark-image",
+  "category": "images",
+  "title": "إضافة علامة مائية نصية",
+  "description": "اكتب اسمك أو اسم موقعك على الصورة، واختر الحجم واللون والموضع والشفافية.",
+  "keywords": ["علامة مائية", "نص على الصورة", "watermark", "copyright", "اسم على الصورة"],
+  "icon": "text",
+  "order": 60,
+  "ready": true
+}

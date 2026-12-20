@@ -1,0 +1,19 @@
+{
+  "id": "fix-punctuation",
+  "category": "text",
+  "title": "تصحيح المسافات حول الترقيم",
+  "description": "رتّب المسافات حول الفواصل والنقاط وعلامات الاستفهام، وحوّل الترقيم اللاتيني إلى عربي.",
+  "keywords": [
+    "ترقيم",
+    "فواصل",
+    "مسافات",
+    "نقطة",
+    "استفهام",
+    "punctuation",
+    "spacing"
+  ],
+  "icon": "text",
+  "order": 240,
+  "ready": true,
+  "style": null
+}

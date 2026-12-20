@@ -1,0 +1,20 @@
+{
+  "id": "strip-html",
+  "category": "text",
+  "title": "حذف وسوم HTML",
+  "description": "حوّل شيفرة HTML إلى نص نظيف: أزل الوسوم وفُكّ ترميز الكيانات وحوّل الأسطر إلى فواصل حقيقية.",
+  "keywords": [
+    "html",
+    "وسوم",
+    "تاجات",
+    "شيفرة",
+    "نص",
+    "strip",
+    "tags",
+    "entities"
+  ],
+  "icon": "code",
+  "order": 120,
+  "ready": true,
+  "style": null
+}

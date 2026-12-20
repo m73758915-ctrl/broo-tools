@@ -1,0 +1,10 @@
+{
+  "id": "timestamp",
+  "category": "dev",
+  "title": "محوّل طوابع الوقت",
+  "description": "حوّل طابع Unix إلى تاريخ مقروء والعكس، بالتوقيت المحلي وعالمي، مع الوقت النسبي.",
+  "keywords": ["timestamp", "unix", "تاريخ", "وقت", "epoch", "date", "تحويل"],
+  "icon": "calc",
+  "order": 100,
+  "ready": true
+}

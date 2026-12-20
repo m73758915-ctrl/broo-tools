@@ -1,0 +1,10 @@
+{
+  "id": "url-encode",
+  "category": "dev",
+  "title": "ترميز وفك URL",
+  "description": "رمّز النص ليوضع في رابط، أو فكّ الترميز، مع خيار ترميز الرابط كاملًا أو قيمة واحدة.",
+  "keywords": ["url", "رابط", "ترميز", "فك", "percent", "encode", "decode", "uri"],
+  "icon": "code",
+  "order": 50,
+  "ready": true
+}

@@ -1,0 +1,17 @@
+{
+  "id": "quadratic",
+  "category": "calc",
+  "title": "حل المعادلة التربيعية",
+  "description": "حل معادلة من الدرجة الثانية ax² + bx + c = 0 مع المميز ونوع الجذور.",
+  "keywords": [
+    "معادلة",
+    "تربيعية",
+    "جذور",
+    "مميز",
+    "quadratic",
+    "roots"
+  ],
+  "icon": "calc",
+  "order": 240,
+  "ready": true
+}

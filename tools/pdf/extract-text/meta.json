@@ -1,0 +1,16 @@
+{
+  "id": "extract-text",
+  "category": "pdf",
+  "title": "استخراج النص من PDF",
+  "description": "اسحب النص من ملف PDF إلى ملف نصي قابل للنسخ والتعديل.",
+  "keywords": [
+    "نص",
+    "استخراج",
+    "تحويل",
+    "txt",
+    "text"
+  ],
+  "icon": "text",
+  "order": 70,
+  "ready": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "loan",
+  "category": "calc",
+  "title": "حاسبة القرض والأقساط",
+  "description": "اعرف القسط الشهري وإجمالي ما ستدفعه من فوائد على قرض أو تقسيط.",
+  "keywords": [
+    "قرض",
+    "قسط",
+    "أقساط",
+    "تمويل",
+    "فوائد",
+    "loan",
+    "installment",
+    "mortgage"
+  ],
+  "icon": "calc",
+  "order": 130,
+  "ready": true
+}

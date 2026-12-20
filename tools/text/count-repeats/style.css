@@ -1,0 +1,9 @@
+/* تنسيقات أداة عدّ التكرارات */
+.rep-wrap{max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.18)}
+.rep-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.rep-table th{position:sticky;top:0;background:rgba(18,24,24,.96);color:var(--muted);font-weight:600;text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+.rep-table td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05);color:var(--text)}
+.rep-table tr:last-child td{border-bottom:none}
+.rep-table td.num{color:#a9f4e4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rep-table td.word{font-weight:500;word-break:break-word}
+.rep-bar{height:6px;border-radius:99px;background:linear-gradient(90deg,#35e6c4,#e9c98b);min-width:4px}

@@ -1,0 +1,10 @@
+{
+  "id": "json-to-csv",
+  "category": "dev",
+  "title": "تحويل JSON إلى CSV",
+  "description": "حوّل مصفوفة JSON إلى جدول CSV جاهز لـ Excel، مع اختيار الفاصل وإضافة BOM.",
+  "keywords": ["json", "csv", "تحويل", "جدول", "excel", "convert", "export"],
+  "icon": "layers",
+  "order": 20,
+  "ready": true
+}

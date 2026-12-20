@@ -1,0 +1,17 @@
+{
+  "id": "prime-check",
+  "category": "calc",
+  "title": "فحص العدد الأولي",
+  "description": "اعرف هل العدد أولي أم لا، مع تحليل العدد إلى عوامله الأولية.",
+  "keywords": [
+    "عدد أولي",
+    "أولي",
+    "عوامل",
+    "تحليل",
+    "prime",
+    "factorization"
+  ],
+  "icon": "calc",
+  "order": 220,
+  "ready": true
+}

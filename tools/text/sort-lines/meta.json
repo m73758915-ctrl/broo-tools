@@ -1,0 +1,19 @@
+{
+  "id": "sort-lines",
+  "category": "text",
+  "title": "ترتيب الأسطر",
+  "description": "رتّب أسطر النص أبجديًا تصاعديًا أو تنازليًا، أو حسب الطول، أو اعكس ترتيبها.",
+  "keywords": [
+    "ترتيب",
+    "أسطر",
+    "أبجدي",
+    "فرز",
+    "sort",
+    "lines",
+    "alphabetical"
+  ],
+  "icon": "layers",
+  "order": 60,
+  "ready": true,
+  "style": null
+}

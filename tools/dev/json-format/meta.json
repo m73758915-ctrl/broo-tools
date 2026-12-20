@@ -2,13 +2,9 @@
   "id": "json-format",
   "category": "dev",
   "title": "تنسيق JSON",
-  "description": "رتّب JSON وأصلح أخطاءه واقلبه إلى نص مقروء.",
-  "keywords": [
-    "json",
-    "تنسيق",
-    "ترتيب"
-  ],
+  "description": "رتّب JSON وأصلح أخطاءه الشائعة واقلبه إلى نص مقروء، مع تحديد موضع الخطأ بدقة.",
+  "keywords": ["json", "تنسيق", "ترتيب", "تحقق", "تصغير", "format", "pretty", "minify", "validate", "beautify"],
   "icon": "code",
   "order": 10,
-  "ready": false
+  "ready": true
 }

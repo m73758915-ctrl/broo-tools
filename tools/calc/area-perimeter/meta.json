@@ -1,0 +1,18 @@
+{
+  "id": "area-perimeter",
+  "category": "calc",
+  "title": "المساحة والمحيط",
+  "description": "احسب مساحة ومحيط المربع والمستطيل والدائرة والمثلث وشبه المنحرف.",
+  "keywords": [
+    "مساحة",
+    "محيط",
+    "مربع",
+    "مستطيل",
+    "دائرة",
+    "area",
+    "perimeter"
+  ],
+  "icon": "calc",
+  "order": 250,
+  "ready": true
+}

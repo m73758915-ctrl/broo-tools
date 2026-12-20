@@ -2,12 +2,9 @@
   "id": "compress-image",
   "category": "images",
   "title": "ضغط الصور",
-  "description": "قلّل حجم الصور مع الحفاظ على الجودة.",
-  "keywords": [
-    "ضغط",
-    "صور"
-  ],
+  "description": "قلّل حجم الصور مع الحفاظ على الجودة، وشاهد الحجم قبل وبعد لكل صورة.",
+  "keywords": ["ضغط", "تصغير الحجم", "تقليل حجم الصورة", "compress", "optimize", "reduce size"],
   "icon": "compress",
   "order": 10,
-  "ready": false
+  "ready": true
 }

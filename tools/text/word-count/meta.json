@@ -1,15 +1,23 @@
 {
   "id": "word-count",
   "category": "text",
-  "title": "عدّ الكلمات والأحرف",
-  "description": "احسب عدد الكلمات والأحرف والأسطر في نص.",
+  "title": "عدّاد الكلمات والأحرف",
+  "description": "احسب الكلمات والأحرف والأسطر والجُمل والفقرات ووقت القراءة، مباشرة أثناء الكتابة.",
   "keywords": [
     "عد",
     "كلمات",
     "أحرف",
-    "count"
+    "أسطر",
+    "جمل",
+    "فقرات",
+    "حروف",
+    "word",
+    "count",
+    "characters",
+    "counter"
   ],
   "icon": "text",
   "order": 10,
-  "ready": false
+  "ready": true,
+  "style": null
 }

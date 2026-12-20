@@ -1,0 +1,18 @@
+{
+  "id": "compare-text",
+  "category": "text",
+  "title": "مقارنة نصين",
+  "description": "اعرف الفرق بين نسختين من النص: الأسطر المضافة والمحذوفة والمشتركة ونسبة التشابه.",
+  "keywords": [
+    "مقارنة",
+    "فرق",
+    "اختلاف",
+    "diff",
+    "compare",
+    "text"
+  ],
+  "icon": "search",
+  "order": 170,
+  "ready": true,
+  "style": "style.css"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "add-blank-pages",
+  "category": "pdf",
+  "title": "إضافة صفحات فارغة",
+  "description": "أضف صفحات فارغة في بداية الملف أو نهايته أو بعد صفحة تختارها.",
+  "keywords": [
+    "صفحات",
+    "فارغة",
+    "إضافة",
+    "blank",
+    "insert"
+  ],
+  "icon": "file",
+  "order": 140,
+  "ready": true
+}

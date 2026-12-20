@@ -11,7 +11,9 @@ export async function toolPage({ params }) {
   const cat = categories.find((c) => c.id === tool.category) || { name: 'أدوات', id: tool.category };
   document.title = title(tool.title);
 
-  const others = tools.filter((t) => t.ready && t.id !== tool.id).slice(0, 3);
+  const sameCat = tools.filter((t) => t.ready && t.id !== tool.id && t.category === tool.category);
+  const rest = tools.filter((t) => t.ready && t.id !== tool.id && t.category !== tool.category);
+  const others = sameCat.concat(rest).slice(0, 3);
 
   const view = el(`
   <div class="tool-page">

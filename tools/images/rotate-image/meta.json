@@ -1,0 +1,10 @@
+{
+  "id": "rotate-image",
+  "category": "images",
+  "title": "تدوير وقلب الصور",
+  "description": "دوّر الصورة ٩٠ أو ١٨٠ أو ٢٧٠ درجة، أو اقلبها أفقيًا وعموديًا، مع معاينة مباشرة.",
+  "keywords": ["تدوير", "قلب", "دوران", "مقلوب", "rotate", "flip", "mirror"],
+  "icon": "rotate",
+  "order": 50,
+  "ready": true
+}

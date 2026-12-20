@@ -1,0 +1,10 @@
+{
+  "id": "split-image",
+  "category": "images",
+  "title": "تقسيم الصورة إلى شبكة",
+  "description": "اقسم الصورة إلى أجزاء متساوية (عمودين، ثلاثة، شبكة كاملة) ونزّلها في ملف ZIP.",
+  "keywords": ["تقسيم", "قص", "شبكة", "أجزاء", "split", "grid", "tiles", "slice"],
+  "icon": "imgStack",
+  "order": 130,
+  "ready": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "count-repeats",
+  "category": "text",
+  "title": "عدّ تكرارات الكلمات",
+  "description": "اعرف أكثر الكلمات تكرارًا في النص وعدد مرات كل كلمة ونسبتها من المجموع.",
+  "keywords": [
+    "تكرار",
+    "كلمات",
+    "إحصاء",
+    "أكثر",
+    "frequency",
+    "repeats",
+    "words"
+  ],
+  "icon": "calc",
+  "order": 210,
+  "ready": true,
+  "style": "style.css"
+}

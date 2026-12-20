@@ -1,0 +1,10 @@
+{
+  "id": "minify",
+  "category": "dev",
+  "title": "مصغّر HTML وCSS",
+  "description": "قلّل حجم أكواد HTML وCSS بحذف التعليقات والمسافات الزائدة، مع نسبة التوفير.",
+  "keywords": ["minify", "تصغير", "ضغط", "html", "css", "حجم", "optimize"],
+  "icon": "compress",
+  "order": 170,
+  "ready": true
+}

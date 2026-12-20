@@ -2,15 +2,425 @@
   {
     "id": "percentage",
     "title": "حاسبة النسبة المئوية",
-    "description": "احسب النسبة والمبلغ بعد الخصم بسرعة.",
+    "description": "احسب نسبة من عدد، أو كم يمثّل عدد من عدد آخر، أو قيمة الزيادة والنقصان بنسبة.",
     "keywords": [
       "نسبة",
-      "حاسبة",
-      "خصم"
+      "نسبة مئوية",
+      "مئوية",
+      "بالمئة",
+      "percent",
+      "percentage"
     ],
     "icon": "calc",
     "order": 10,
-    "ready": false,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "percent-change",
+    "title": "نسبة التغيّر",
+    "description": "احسب نسبة الارتفاع أو الانخفاض بين قيمتين، مع مقدار التغيّر.",
+    "keywords": [
+      "نسبة التغيّر",
+      "تغير",
+      "ارتفاع",
+      "انخفاض",
+      "percent change",
+      "increase",
+      "decrease"
+    ],
+    "icon": "calc",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "discount",
+    "title": "حاسبة الخصم",
+    "description": "اعرف السعر بعد الخصم ومقدار ما وفّرته، من سعر وخصم بالنسبة أو بالمبلغ.",
+    "keywords": [
+      "خصم",
+      "تخفيض",
+      "سعر بعد الخصم",
+      "discount",
+      "sale"
+    ],
+    "icon": "calc",
+    "order": 30,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "tip",
+    "title": "حاسبة البقشيش",
+    "description": "احسب قيمة البقشيش والمجموع النهائي، مع تقسيمه على عدد الأشخاص.",
+    "keywords": [
+      "بقشيش",
+      "إكرامية",
+      "خدمة",
+      "tip",
+      "gratuity"
+    ],
+    "icon": "calc",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "tax",
+    "title": "حاسبة الضريبة",
+    "description": "أضف ضريبة القيمة المضافة إلى مبلغ، أو استخرج الضريبة من سعر شامل لها.",
+    "keywords": [
+      "ضريبة",
+      "قيمة مضافة",
+      "VAT",
+      "tax",
+      "ضريبة المبيعات"
+    ],
+    "icon": "calc",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "gpa",
+    "title": "المعدّل التراكمي GPA",
+    "description": "احسب معدلك التراكمي من درجاتك وعدد ساعات كل مادة، بنظام 4.0 أو بالنسبة المئوية.",
+    "keywords": [
+      "معدل",
+      "GPA",
+      "تراكمي",
+      "جامعة",
+      "grade point average"
+    ],
+    "icon": "calc",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "grade-average",
+    "title": "متوسط الدرجات",
+    "description": "احسب متوسط علاماتك، مع إمكانية إعطاء كل مادة وزنًا.",
+    "keywords": [
+      "متوسط",
+      "درجات",
+      "علامات",
+      "average",
+      "grades"
+    ],
+    "icon": "calc",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "age",
+    "title": "حساب العمر",
+    "description": "اعرف عمرك بالسنوات والأشهر والأيام، وكم بقي لعيد ميلادك القادم.",
+    "keywords": [
+      "عمر",
+      "تاريخ الميلاد",
+      "كم عمري",
+      "age",
+      "birthday"
+    ],
+    "icon": "calc",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "date-diff",
+    "title": "الفرق بين تاريخين",
+    "description": "احسب عدد الأيام والأسابيع والأشهر بين تاريخين، مع أو بدون احتساب يوم البداية.",
+    "keywords": [
+      "فرق",
+      "تاريخين",
+      "أيام",
+      "مدة",
+      "date difference",
+      "days between"
+    ],
+    "icon": "calc",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "date-add",
+    "title": "إضافة أيام إلى تاريخ",
+    "description": "أضف أو اطرح أيامًا أو أسابيع أو أشهرًا من تاريخ، واعرف التاريخ الناتج ويومه.",
+    "keywords": [
+      "إضافة أيام",
+      "تاريخ",
+      "بعد كم يوم",
+      "date add",
+      "add days"
+    ],
+    "icon": "calc",
+    "order": 100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "time-duration",
+    "title": "المدة بين وقتين",
+    "description": "احسب الساعات والدقائق بين وقتين، حتى لو كانا في يومين مختلفين.",
+    "keywords": [
+      "مدة",
+      "وقت",
+      "ساعات",
+      "دقائق",
+      "time duration",
+      "hours between"
+    ],
+    "icon": "calc",
+    "order": 110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "unit-converter",
+    "title": "محوّل الوحدات",
+    "description": "حوّل بين وحدات الطول والوزن والحرارة والمساحة والسرعة والحجم.",
+    "keywords": [
+      "تحويل",
+      "وحدات",
+      "طول",
+      "وزن",
+      "حرارة",
+      "مساحة",
+      "unit converter",
+      "length",
+      "weight",
+      "temperature"
+    ],
+    "icon": "layers",
+    "order": 120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "loan",
+    "title": "حاسبة القرض والأقساط",
+    "description": "اعرف القسط الشهري وإجمالي ما ستدفعه من فوائد على قرض أو تقسيط.",
+    "keywords": [
+      "قرض",
+      "قسط",
+      "أقساط",
+      "تمويل",
+      "فوائد",
+      "loan",
+      "installment",
+      "mortgage"
+    ],
+    "icon": "calc",
+    "order": 130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "compound-interest",
+    "title": "الفائدة المركبة",
+    "description": "احسب كيف ينمو مبلغك مع السنوات بالفائدة المركبة والإضافات الشهرية.",
+    "keywords": [
+      "فائدة",
+      "مركبة",
+      "استثمار",
+      "نمو",
+      "compound interest",
+      "savings"
+    ],
+    "icon": "calc",
+    "order": 140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "savings-goal",
+    "title": "هدف الادخار",
+    "description": "اعرف كم تحتاج أن تدّخر كل شهر للوصول إلى مبلغ معيّن في مدة تحددها.",
+    "keywords": [
+      "ادخار",
+      "توفير",
+      "هدف",
+      "savings goal",
+      "save money"
+    ],
+    "icon": "calc",
+    "order": 150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "bmi",
+    "title": "حساب كتلة الجسم BMI",
+    "description": "احسب مؤشر كتلة الجسم من الطول والوزن، واعرف تصنيفه والوزن الصحي لك.",
+    "keywords": [
+      "كتلة الجسم",
+      "BMI",
+      "وزن",
+      "طول",
+      "سمنة",
+      "bmi calculator"
+    ],
+    "icon": "shield",
+    "order": 160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "calories",
+    "title": "حساب السعرات الحرارية",
+    "description": "احسب حاجتك اليومية من السعرات حسب العمر والوزن والطول ومستوى النشاط.",
+    "keywords": [
+      "سعرات",
+      "سعرات حرارية",
+      "تغذية",
+      "دايت",
+      "calories",
+      "BMR",
+      "TDEE"
+    ],
+    "icon": "bolt",
+    "order": 170,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "fuel",
+    "title": "استهلاك الوقود",
+    "description": "احسب استهلاك سيارتك لكل 100 كم، وتكلفة الرحلة، وتكلفة الكيلومتر.",
+    "keywords": [
+      "وقود",
+      "بنزين",
+      "استهلاك",
+      "تكلفة الرحلة",
+      "fuel",
+      "mpg",
+      "consumption"
+    ],
+    "icon": "bolt",
+    "order": 180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "hourly-wage",
+    "title": "الراتب بالساعة",
+    "description": "حوّل راتبك بين الساعة واليوم والأسبوع والشهر والسنة حسب ساعات عملك.",
+    "keywords": [
+      "راتب",
+      "أجر",
+      "ساعة",
+      "شهري",
+      "hourly wage",
+      "salary"
+    ],
+    "icon": "calc",
+    "order": 190,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "number-to-words",
+    "title": "تحويل الرقم إلى كلمات عربية",
+    "description": "اكتب أي رقم بالكلمات العربية، مع الفواصل وآلاف والملايين.",
+    "keywords": [
+      "رقم إلى كلمات",
+      "تفقيط",
+      "كتابة الأرقام",
+      "number to words",
+      "تفقيط المبلغ"
+    ],
+    "icon": "text",
+    "order": 200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "random-number",
+    "title": "مولّد رقم عشوائي",
+    "description": "أنشئ أرقامًا عشوائية بين حدّين، واحدًا أو عدة، مع منع التكرار.",
+    "keywords": [
+      "عشوائي",
+      "مولد أرقام",
+      "قرعة",
+      "random number",
+      "generator"
+    ],
+    "icon": "sparkle",
+    "order": 210,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "prime-check",
+    "title": "فحص العدد الأولي",
+    "description": "اعرف هل العدد أولي أم لا، مع تحليل العدد إلى عوامله الأولية.",
+    "keywords": [
+      "عدد أولي",
+      "أولي",
+      "عوامل",
+      "تحليل",
+      "prime",
+      "factorization"
+    ],
+    "icon": "calc",
+    "order": 220,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "gcd-lcm",
+    "title": "القاسم المشترك الأكبر",
+    "description": "احسب القاسم المشترك الأكبر والمضاعف المشترك الأصغر لعددين أو أكثر.",
+    "keywords": [
+      "قاسم مشترك",
+      "مضاعف مشترك",
+      "GCD",
+      "LCM",
+      "عامل مشترك"
+    ],
+    "icon": "calc",
+    "order": 230,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "quadratic",
+    "title": "حل المعادلة التربيعية",
+    "description": "حل معادلة من الدرجة الثانية ax² + bx + c = 0 مع المميز ونوع الجذور.",
+    "keywords": [
+      "معادلة",
+      "تربيعية",
+      "جذور",
+      "مميز",
+      "quadratic",
+      "roots"
+    ],
+    "icon": "calc",
+    "order": 240,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "area-perimeter",
+    "title": "المساحة والمحيط",
+    "description": "احسب مساحة ومحيط المربع والمستطيل والدائرة والمثلث وشبه المنحرف.",
+    "keywords": [
+      "مساحة",
+      "محيط",
+      "مربع",
+      "مستطيل",
+      "دائرة",
+      "area",
+      "perimeter"
+    ],
+    "icon": "calc",
+    "order": 250,
+    "ready": true,
     "style": null
   }
 ]

@@ -1,0 +1,10 @@
+{
+  "id": "merge-images",
+  "category": "images",
+  "title": "دمج الصور في صورة واحدة",
+  "description": "اجمع عدة صور في شبكة واحدة، بترتيب تختاره، مع مسافات وخلفية.",
+  "keywords": ["دمج", "جمع الصور", "كولاج", "شبكة", "merge", "collage", "grid", "combine"],
+  "icon": "merge",
+  "order": 90,
+  "ready": true
+}

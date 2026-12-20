@@ -1,0 +1,18 @@
+{
+  "id": "remove-tatweel",
+  "category": "text",
+  "title": "حذف التطويل",
+  "description": "أزل حرف التطويل (الكشيدة ـــ) الذي يمدّ الكلمة ويشوّه تنسيقها.",
+  "keywords": [
+    "تطويل",
+    "كشيدة",
+    "ــ",
+    "حذف",
+    "tatweel",
+    "kashida"
+  ],
+  "icon": "text",
+  "order": 110,
+  "ready": true,
+  "style": null
+}

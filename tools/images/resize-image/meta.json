@@ -2,13 +2,9 @@
   "id": "resize-image",
   "category": "images",
   "title": "تغيير مقاس الصورة",
-  "description": "غيّر أبعاد الصورة بالنسبة أو بالبكسل.",
-  "keywords": [
-    "مقاس",
-    "أبعاد",
-    "resize"
-  ],
+  "description": "غيّر أبعاد الصورة بالبكسل أو بالنسبة المئوية مع الحفاظ على تناسبها.",
+  "keywords": ["مقاس", "أبعاد", "تكبير", "تصغير", "resize", "scale", "dimensions"],
   "icon": "imgStack",
   "order": 30,
-  "ready": false
+  "ready": true
 }

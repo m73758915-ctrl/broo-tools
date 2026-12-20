@@ -1,0 +1,16 @@
+{
+  "id": "discount",
+  "category": "calc",
+  "title": "حاسبة الخصم",
+  "description": "اعرف السعر بعد الخصم ومقدار ما وفّرته، من سعر وخصم بالنسبة أو بالمبلغ.",
+  "keywords": [
+    "خصم",
+    "تخفيض",
+    "سعر بعد الخصم",
+    "discount",
+    "sale"
+  ],
+  "icon": "calc",
+  "order": 30,
+  "ready": true
+}

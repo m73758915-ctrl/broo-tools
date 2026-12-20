@@ -1,0 +1,16 @@
+{
+  "id": "grade-average",
+  "category": "calc",
+  "title": "متوسط الدرجات",
+  "description": "احسب متوسط علاماتك، مع إمكانية إعطاء كل مادة وزنًا.",
+  "keywords": [
+    "متوسط",
+    "درجات",
+    "علامات",
+    "average",
+    "grades"
+  ],
+  "icon": "calc",
+  "order": 70,
+  "ready": true
+}

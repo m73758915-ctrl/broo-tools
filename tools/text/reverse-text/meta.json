@@ -1,0 +1,19 @@
+{
+  "id": "reverse-text",
+  "category": "text",
+  "title": "عكس النص",
+  "description": "اعكس ترتيب الأحرف أو الكلمات أو الأسطر في النص.",
+  "keywords": [
+    "عكس",
+    "معكوس",
+    "أحرف",
+    "كلمات",
+    "أسطر",
+    "reverse",
+    "backwards"
+  ],
+  "icon": "text",
+  "order": 80,
+  "ready": true,
+  "style": null
+}

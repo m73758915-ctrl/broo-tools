@@ -1,0 +1,10 @@
+{
+  "id": "favicon-generator",
+  "category": "images",
+  "title": "توليد أيقونة الموقع (favicon)",
+  "description": "من صورة واحدة أنشئ كل مقاسات أيقونة الموقع جاهزة للتنزيل مع كود الربط.",
+  "keywords": ["favicon", "أيقونة الموقع", "شعار", "أيقونة", "icon", "site icon"],
+  "icon": "sparkle",
+  "order": 80,
+  "ready": true
+}

@@ -1,0 +1,19 @@
+{
+  "id": "slug-generator",
+  "category": "text",
+  "title": "مولّد الروابط (slug)",
+  "description": "حوّل عنوانًا أو جملة إلى رابط لاتيني قصير صالح للاستخدام في عناوين الصفحات والملفات.",
+  "keywords": [
+    "slug",
+    "رابط",
+    "عنوان",
+    "url",
+    "تحويل",
+    "لاتيني",
+    "معرّف"
+  ],
+  "icon": "code",
+  "order": 130,
+  "ready": true,
+  "style": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "csv-to-json",
+  "category": "dev",
+  "title": "تحويل CSV إلى JSON",
+  "description": "حوّل جدول CSV أو نصًا مفصولًا بفواصل إلى مصفوفة JSON، مع كشف الفاصل تلقائيًا.",
+  "keywords": ["csv", "json", "تحويل", "جدول", "excel", "convert", "parse"],
+  "icon": "layers",
+  "order": 30,
+  "ready": true
+}

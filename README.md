@@ -14,6 +14,19 @@ npm run dev      # http://localhost:4173
 npm run registry # إعادة بناء الفهرس بعد إضافة أداة
 ```
 
+## الاختبارات
+
+تحتاج Chrome مثبّتًا (المسار الافتراضي `/usr/bin/google-chrome`، أو عيّنه بمتغيّر `CHROME`).
+
+```bash
+npm install          # يثبّت puppeteer-core (اختبارات فقط)
+npm run dev &        # الخادم المحلي على 4173
+npm test             # اختبارات وظيفية لأدوات PDF على ملفات حقيقية
+npm run test:smoke   # يفتح كل أداة جاهزة ويتأكد أنها تعمل بلا أخطاء
+```
+
+ملفات الاختبار في `tests/fixtures/` (PDF وصور صغيرة مرفوعة مع المستودع)، ولقطات الشاشة في `tests/out/` و`tests/smoke-shots/`.
+
 ## النشر على Vercel
 
 المشروع ثابت بالكامل. ملف `vercel.json` يعيد كتابة كل المسارات إلى `index.html` (موجّه History API) ويضبط التخزين المؤقت للأصول. اربط المستودع بـ Vercel وسيُنشر تلقائيًا عند كل دفعة إلى `main`.

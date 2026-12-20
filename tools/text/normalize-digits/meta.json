@@ -1,0 +1,20 @@
+{
+  "id": "normalize-digits",
+  "category": "text",
+  "title": "توحيد الأرقام",
+  "description": "حوّل الأرقام العربية (٠١٢٣) إلى لاتينية (0123) أو العكس، لتصبح الأرقام متسقة في نصك.",
+  "keywords": [
+    "أرقام",
+    "عربية",
+    "لاتينية",
+    "هندية",
+    "توحيد",
+    "digits",
+    "numbers",
+    "arabic"
+  ],
+  "icon": "calc",
+  "order": 230,
+  "ready": true,
+  "style": null
+}

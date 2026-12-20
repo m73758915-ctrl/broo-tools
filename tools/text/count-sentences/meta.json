@@ -1,0 +1,19 @@
+{
+  "id": "count-sentences",
+  "category": "text",
+  "title": "عدّ الجُمل والفقرات",
+  "description": "احسب عدد الجُمل والفقرات ومتوسط الكلمات في الجملة، مع عرض الجُمل مرقّمة.",
+  "keywords": [
+    "جمل",
+    "فقرات",
+    "عد",
+    "متوسط",
+    "sentences",
+    "paragraphs",
+    "count"
+  ],
+  "icon": "text",
+  "order": 140,
+  "ready": true,
+  "style": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rotate-pdf",
+  "category": "pdf",
+  "title": "تدوير PDF",
+  "description": "دوّر كل صفحات الملف دفعة واحدة بزاوية تختارها.",
+  "keywords": [
+    "تدوير",
+    "دوران",
+    "قلب",
+    "rotate"
+  ],
+  "icon": "rotate",
+  "order": 80,
+  "ready": true
+}

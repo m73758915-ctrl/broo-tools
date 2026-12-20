@@ -1,0 +1,10 @@
+{
+  "id": "cron-explain",
+  "category": "dev",
+  "title": "شرح تعبير cron",
+  "description": "اكتب تعبير cron واعرف معناه بالعربية ومواعيد التشغيل الخمسة القادمة بتوقيت جهازك.",
+  "keywords": ["cron", "جدولة", "شرح", "مواعيد", "schedule", "تعبير", "crontab"],
+  "icon": "calc",
+  "order": 200,
+  "ready": true
+}

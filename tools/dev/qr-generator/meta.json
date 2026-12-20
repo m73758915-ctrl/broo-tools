@@ -1,0 +1,10 @@
+{
+  "id": "qr-generator",
+  "category": "dev",
+  "title": "مولّد رمز QR",
+  "description": "أنشئ رمز QR لأي نص أو رابط داخل المتصفح ونزّله صورة PNG أو SVG، بدون أي خدمة خارجية.",
+  "keywords": ["qr", "qr code", "رمز", "باركود", "رابط", "generator", "svg", "png"],
+  "icon": "layers",
+  "order": 210,
+  "ready": true
+}

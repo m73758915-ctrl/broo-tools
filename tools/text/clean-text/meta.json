@@ -2,13 +2,20 @@
   "id": "clean-text",
   "category": "text",
   "title": "تنظيف النص من التنسيق",
-  "description": "أزل الرموز والتنسيق الزائد من النص المنسوخ.",
+  "description": "أزل المحارف الخفية وعلامات الاتجاه والمسافات الغريبة من النص المنسوخ من الويب أو PDF.",
   "keywords": [
     "تنظيف",
     "نص",
-    "تنسيق"
+    "تنسيق",
+    "محارف خفية",
+    "علامات اتجاه",
+    "مسافات غريبة",
+    "clean",
+    "text",
+    "invisible"
   ],
-  "icon": "text",
+  "icon": "sparkle",
   "order": 20,
-  "ready": false
+  "ready": true,
+  "style": null
 }

@@ -1,0 +1,18 @@
+{
+  "id": "pdf-info",
+  "category": "pdf",
+  "title": "معلومات الملف",
+  "description": "عدد الصفحات والمقاسات والبيانات الوصفية للملف في نظرة واحدة.",
+  "keywords": [
+    "معلومات",
+    "تفاصيل",
+    "عدد",
+    "صفحات",
+    "info",
+    "metadata"
+  ],
+  "icon": "file",
+  "order": 130,
+  "style": "style.css",
+  "ready": true
+}

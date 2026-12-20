@@ -1,0 +1,10 @@
+{
+  "id": "regex-tester",
+  "category": "dev",
+  "title": "مختبِر التعبيرات النمطية",
+  "description": "جرّب أي تعبير نمطي على نصك، شاهد المطابقات ملوّنة، واعرف المجموعات ومواضعها.",
+  "keywords": ["regex", "regexp", "تعبير نمطي", "بحث", "مطابقة", "test", "pattern"],
+  "icon": "search",
+  "order": 120,
+  "ready": true
+}

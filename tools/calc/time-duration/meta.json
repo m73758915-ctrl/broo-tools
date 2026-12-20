@@ -1,0 +1,17 @@
+{
+  "id": "time-duration",
+  "category": "calc",
+  "title": "المدة بين وقتين",
+  "description": "احسب الساعات والدقائق بين وقتين، حتى لو كانا في يومين مختلفين.",
+  "keywords": [
+    "مدة",
+    "وقت",
+    "ساعات",
+    "دقائق",
+    "time duration",
+    "hours between"
+  ],
+  "icon": "calc",
+  "order": 110,
+  "ready": true
+}

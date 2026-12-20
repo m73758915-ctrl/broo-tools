@@ -125,9 +125,11 @@ export default {
           const page = await pdfDoc.getPage(list[i]);
           const vp = page.getViewport({ scale });
           const canvas = document.createElement('canvas');
-          canvas.width = Math.floor(vp.width);
+          canvas.dir = 'ltr';
+      canvas.width = Math.floor(vp.width);
           canvas.height = Math.floor(vp.height);
           const ctx = canvas.getContext('2d', { alpha: false });
+          ctx.direction = 'ltr';
           ctx.fillStyle = '#fff';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
           await page.render({ canvasContext: ctx, viewport: vp }).promise;

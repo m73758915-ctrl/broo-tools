@@ -1,0 +1,16 @@
+{
+  "id": "watermark-pdf",
+  "category": "pdf",
+  "title": "علامة مائية",
+  "description": "أضف نصًا مائيًا على كل الصفحات بالعربية وبشفافية تختارها.",
+  "keywords": [
+    "علامة",
+    "مائية",
+    "ختم",
+    "watermark",
+    "stamp"
+  ],
+  "icon": "shield",
+  "order": 100,
+  "ready": true
+}

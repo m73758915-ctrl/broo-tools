@@ -1,0 +1,15 @@
+{
+  "id": "reverse-pdf",
+  "category": "pdf",
+  "title": "عكس ترتيب الصفحات",
+  "description": "اقلب ترتيب صفحات الملف من الأخير إلى الأول.",
+  "keywords": [
+    "عكس",
+    "ترتيب",
+    "قلب",
+    "reverse"
+  ],
+  "icon": "layers",
+  "order": 150,
+  "ready": true
+}

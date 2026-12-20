@@ -1,0 +1,20 @@
+{
+  "id": "dedupe-lines",
+  "category": "text",
+  "title": "حذف الأسطر المكررة",
+  "description": "أبقِ سطرًا واحدًا من كل سطر مكرر، مع خيار تجاهل حالة الأحرف والمسافات الطرفية.",
+  "keywords": [
+    "مكرر",
+    "تكرار",
+    "أسطر",
+    "حذف",
+    "duplicate",
+    "unique",
+    "lines",
+    "dedupe"
+  ],
+  "icon": "layers",
+  "order": 70,
+  "ready": true,
+  "style": null
+}

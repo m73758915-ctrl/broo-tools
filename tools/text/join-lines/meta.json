@@ -1,0 +1,19 @@
+{
+  "id": "join-lines",
+  "category": "text",
+  "title": "دمج الأسطر في فقرة",
+  "description": "اجمع الأسطر المقطّعة إلى فقرة واحدة متصلة، مع خيار الحفاظ على الفقرات وحذف الشرطة في نهاية السطر.",
+  "keywords": [
+    "دمج",
+    "أسطر",
+    "فقرة",
+    "وصل",
+    "join",
+    "lines",
+    "paragraph"
+  ],
+  "icon": "text",
+  "order": 220,
+  "ready": true,
+  "style": null
+}

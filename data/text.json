@@ -1,31 +1,451 @@
 [
   {
     "id": "word-count",
-    "title": "عدّ الكلمات والأحرف",
-    "description": "احسب عدد الكلمات والأحرف والأسطر في نص.",
+    "title": "عدّاد الكلمات والأحرف",
+    "description": "احسب الكلمات والأحرف والأسطر والجُمل والفقرات ووقت القراءة، مباشرة أثناء الكتابة.",
     "keywords": [
       "عد",
       "كلمات",
       "أحرف",
-      "count"
+      "أسطر",
+      "جمل",
+      "فقرات",
+      "حروف",
+      "word",
+      "count",
+      "characters",
+      "counter"
     ],
     "icon": "text",
     "order": 10,
-    "ready": false,
+    "ready": true,
     "style": null
   },
   {
     "id": "clean-text",
     "title": "تنظيف النص من التنسيق",
-    "description": "أزل الرموز والتنسيق الزائد من النص المنسوخ.",
+    "description": "أزل المحارف الخفية وعلامات الاتجاه والمسافات الغريبة من النص المنسوخ من الويب أو PDF.",
     "keywords": [
       "تنظيف",
       "نص",
-      "تنسيق"
+      "تنسيق",
+      "محارف خفية",
+      "علامات اتجاه",
+      "مسافات غريبة",
+      "clean",
+      "text",
+      "invisible"
+    ],
+    "icon": "sparkle",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "case-convert",
+    "title": "تحويل حالة الأحرف",
+    "description": "حوّل النص إلى أحرف كبيرة أو صغيرة أو أول كل كلمة أو صيغة برمجية مثل camelCase وsnake_case.",
+    "keywords": [
+      "حالة",
+      "أحرف",
+      "كبيرة",
+      "صغيرة",
+      "عنوان",
+      "camel",
+      "snake",
+      "kebab",
+      "case",
+      "upper",
+      "lower",
+      "title"
     ],
     "icon": "text",
-    "order": 20,
-    "ready": false,
+    "order": 30,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "trim-spaces",
+    "title": "حذف المسافات الزائدة",
+    "description": "اجعل المسافات منظمة: مسافة واحدة بين الكلمات، ولا مسافات في بداية الأسطر أو نهايتها.",
+    "keywords": [
+      "مسافات",
+      "زائدة",
+      "فراغات",
+      "تنظيف",
+      "spaces",
+      "trim",
+      "whitespace"
+    ],
+    "icon": "text",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-empty-lines",
+    "title": "حذف الأسطر الفارغة",
+    "description": "احذف الأسطر الفارغة أو التي تحتوي مسافات فقط، ليبقى النص متلاصقًا بلا فراغات.",
+    "keywords": [
+      "أسطر",
+      "فارغة",
+      "فراغات",
+      "حذف",
+      "empty",
+      "lines",
+      "blank"
+    ],
+    "icon": "text",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sort-lines",
+    "title": "ترتيب الأسطر",
+    "description": "رتّب أسطر النص أبجديًا تصاعديًا أو تنازليًا، أو حسب الطول، أو اعكس ترتيبها.",
+    "keywords": [
+      "ترتيب",
+      "أسطر",
+      "أبجدي",
+      "فرز",
+      "sort",
+      "lines",
+      "alphabetical"
+    ],
+    "icon": "layers",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "dedupe-lines",
+    "title": "حذف الأسطر المكررة",
+    "description": "أبقِ سطرًا واحدًا من كل سطر مكرر، مع خيار تجاهل حالة الأحرف والمسافات الطرفية.",
+    "keywords": [
+      "مكرر",
+      "تكرار",
+      "أسطر",
+      "حذف",
+      "duplicate",
+      "unique",
+      "lines",
+      "dedupe"
+    ],
+    "icon": "layers",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "reverse-text",
+    "title": "عكس النص",
+    "description": "اعكس ترتيب الأحرف أو الكلمات أو الأسطر في النص.",
+    "keywords": [
+      "عكس",
+      "معكوس",
+      "أحرف",
+      "كلمات",
+      "أسطر",
+      "reverse",
+      "backwards"
+    ],
+    "icon": "text",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "find-replace",
+    "title": "بحث واستبدال",
+    "description": "ابحث عن كلمة أو عبارة واستبدلها بأخرى، مع خيار تجاهل حالة الأحرف والكلمات الكاملة.",
+    "keywords": [
+      "بحث",
+      "استبدال",
+      "تغيير",
+      "كلمة",
+      "find",
+      "replace",
+      "search"
+    ],
+    "icon": "search",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-tashkeel",
+    "title": "حذف التشكيل",
+    "description": "أزل الحركات والعلامات التشكيلية من النص العربي ليبقى الحروف وحدها.",
+    "keywords": [
+      "تشكيل",
+      "حركات",
+      "فتحة",
+      "ضمة",
+      "كسرة",
+      "تنوين",
+      "شدة",
+      "tashkeel",
+      "diacritics",
+      "harakat"
+    ],
+    "icon": "text",
+    "order": 100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-tatweel",
+    "title": "حذف التطويل",
+    "description": "أزل حرف التطويل (الكشيدة ـــ) الذي يمدّ الكلمة ويشوّه تنسيقها.",
+    "keywords": [
+      "تطويل",
+      "كشيدة",
+      "ــ",
+      "حذف",
+      "tatweel",
+      "kashida"
+    ],
+    "icon": "text",
+    "order": 110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "strip-html",
+    "title": "حذف وسوم HTML",
+    "description": "حوّل شيفرة HTML إلى نص نظيف: أزل الوسوم وفُكّ ترميز الكيانات وحوّل الأسطر إلى فواصل حقيقية.",
+    "keywords": [
+      "html",
+      "وسوم",
+      "تاجات",
+      "شيفرة",
+      "نص",
+      "strip",
+      "tags",
+      "entities"
+    ],
+    "icon": "code",
+    "order": 120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "slug-generator",
+    "title": "مولّد الروابط (slug)",
+    "description": "حوّل عنوانًا أو جملة إلى رابط لاتيني قصير صالح للاستخدام في عناوين الصفحات والملفات.",
+    "keywords": [
+      "slug",
+      "رابط",
+      "عنوان",
+      "url",
+      "تحويل",
+      "لاتيني",
+      "معرّف"
+    ],
+    "icon": "code",
+    "order": 130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "count-sentences",
+    "title": "عدّ الجُمل والفقرات",
+    "description": "احسب عدد الجُمل والفقرات ومتوسط الكلمات في الجملة، مع عرض الجُمل مرقّمة.",
+    "keywords": [
+      "جمل",
+      "فقرات",
+      "عد",
+      "متوسط",
+      "sentences",
+      "paragraphs",
+      "count"
+    ],
+    "icon": "text",
+    "order": 140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-contacts",
+    "title": "استخراج الإيميلات والروابط",
+    "description": "اسحب كل عناوين البريد الإلكتروني والروابط من نص طويل، بلا تكرار وبترتيب واضح.",
+    "keywords": [
+      "استخراج",
+      "إيميل",
+      "بريد",
+      "روابط",
+      "url",
+      "email",
+      "extract",
+      "links"
+    ],
+    "icon": "search",
+    "order": 150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "number-lines",
+    "title": "ترقيم الأسطر",
+    "description": "أضف أرقامًا متسلسلة إلى بداية كل سطر، بصيغ متعددة وأرقام لاتينية أو عربية.",
+    "keywords": [
+      "ترقيم",
+      "أرقام",
+      "أسطر",
+      "number",
+      "lines",
+      "list"
+    ],
+    "icon": "layers",
+    "order": 160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "compare-text",
+    "title": "مقارنة نصين",
+    "description": "اعرف الفرق بين نسختين من النص: الأسطر المضافة والمحذوفة والمشتركة ونسبة التشابه.",
+    "keywords": [
+      "مقارنة",
+      "فرق",
+      "اختلاف",
+      "diff",
+      "compare",
+      "text"
+    ],
+    "icon": "search",
+    "order": 170,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "line-breaks",
+    "title": "تحويل فواصل الأسطر",
+    "description": "حوّل فواصل الأسطر بين صيغ ويندوز ولينكس والويب، أو اجعلها مسافات أو وسوم <br>.",
+    "keywords": [
+      "فواصل",
+      "أسطر",
+      "crlf",
+      "lf",
+      "line breaks",
+      "newline"
+    ],
+    "icon": "text",
+    "order": 180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "arabic-lorem",
+    "title": "نص عربي تجريبي",
+    "description": "ولّد نصًا عربيًا تجريبيًا لفقرات جاهزة لاختبار التصاميم والقوالب بدل النص اللاتيني.",
+    "keywords": [
+      "نص",
+      "تجريبي",
+      "لوريم",
+      "فقرات",
+      "مولّد",
+      "lorem",
+      "ipsum",
+      "arabic",
+      "dummy",
+      "placeholder"
+    ],
+    "icon": "sparkle",
+    "order": 190,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-to-list",
+    "title": "تحويل النص إلى قائمة",
+    "description": "حوّل نصًا أو عناصر مفصولة بفواصل إلى قائمة نقطية أو مرقّمة أو شيفرة HTML أو مصفوفة JSON.",
+    "keywords": [
+      "قائمة",
+      "تحويل",
+      "نقطية",
+      "مرقمة",
+      "json",
+      "list",
+      "html"
+    ],
+    "icon": "layers",
+    "order": 200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "count-repeats",
+    "title": "عدّ تكرارات الكلمات",
+    "description": "اعرف أكثر الكلمات تكرارًا في النص وعدد مرات كل كلمة ونسبتها من المجموع.",
+    "keywords": [
+      "تكرار",
+      "كلمات",
+      "إحصاء",
+      "أكثر",
+      "frequency",
+      "repeats",
+      "words"
+    ],
+    "icon": "calc",
+    "order": 210,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "join-lines",
+    "title": "دمج الأسطر في فقرة",
+    "description": "اجمع الأسطر المقطّعة إلى فقرة واحدة متصلة، مع خيار الحفاظ على الفقرات وحذف الشرطة في نهاية السطر.",
+    "keywords": [
+      "دمج",
+      "أسطر",
+      "فقرة",
+      "وصل",
+      "join",
+      "lines",
+      "paragraph"
+    ],
+    "icon": "text",
+    "order": 220,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "normalize-digits",
+    "title": "توحيد الأرقام",
+    "description": "حوّل الأرقام العربية (٠١٢٣) إلى لاتينية (0123) أو العكس، لتصبح الأرقام متسقة في نصك.",
+    "keywords": [
+      "أرقام",
+      "عربية",
+      "لاتينية",
+      "هندية",
+      "توحيد",
+      "digits",
+      "numbers",
+      "arabic"
+    ],
+    "icon": "calc",
+    "order": 230,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "fix-punctuation",
+    "title": "تصحيح المسافات حول الترقيم",
+    "description": "رتّب المسافات حول الفواصل والنقاط وعلامات الاستفهام، وحوّل الترقيم اللاتيني إلى عربي.",
+    "keywords": [
+      "ترقيم",
+      "فواصل",
+      "مسافات",
+      "نقطة",
+      "استفهام",
+      "punctuation",
+      "spacing"
+    ],
+    "icon": "text",
+    "order": 240,
+    "ready": true,
     "style": null
   }
 ]

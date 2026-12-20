@@ -1,0 +1,16 @@
+{
+  "id": "page-numbers",
+  "category": "pdf",
+  "title": "أرقام الصفحات",
+  "description": "أضف ترقيمًا للصفحات في الموضع والحجم الذي تريده.",
+  "keywords": [
+    "ترقيم",
+    "أرقام",
+    "صفحات",
+    "page",
+    "numbers"
+  ],
+  "icon": "file",
+  "order": 90,
+  "ready": true
+}

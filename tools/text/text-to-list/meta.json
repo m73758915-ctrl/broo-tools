@@ -1,0 +1,19 @@
+{
+  "id": "text-to-list",
+  "category": "text",
+  "title": "تحويل النص إلى قائمة",
+  "description": "حوّل نصًا أو عناصر مفصولة بفواصل إلى قائمة نقطية أو مرقّمة أو شيفرة HTML أو مصفوفة JSON.",
+  "keywords": [
+    "قائمة",
+    "تحويل",
+    "نقطية",
+    "مرقمة",
+    "json",
+    "list",
+    "html"
+  ],
+  "icon": "layers",
+  "order": 200,
+  "ready": true,
+  "style": null
+}

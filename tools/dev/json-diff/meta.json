@@ -1,0 +1,10 @@
+{
+  "id": "json-diff",
+  "category": "dev",
+  "title": "مقارن JSON",
+  "description": "قارن كائنين JSON وأظهر كل مفتاح أُضيف أو حُذف أو تغيّرت قيمته مع مساره الكامل.",
+  "keywords": ["json", "مقارنة", "فرق", "diff", "compare", "تغييرات", "تحقق"],
+  "icon": "merge",
+  "order": 220,
+  "ready": true
+}

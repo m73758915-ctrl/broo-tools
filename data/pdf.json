@@ -94,5 +94,164 @@
     "order": 60,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "extract-text",
+    "title": "استخراج النص من PDF",
+    "description": "اسحب النص من ملف PDF إلى ملف نصي قابل للنسخ والتعديل.",
+    "keywords": [
+      "نص",
+      "استخراج",
+      "تحويل",
+      "txt",
+      "text"
+    ],
+    "icon": "text",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "rotate-pdf",
+    "title": "تدوير PDF",
+    "description": "دوّر كل صفحات الملف دفعة واحدة بزاوية تختارها.",
+    "keywords": [
+      "تدوير",
+      "دوران",
+      "قلب",
+      "rotate"
+    ],
+    "icon": "rotate",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "page-numbers",
+    "title": "أرقام الصفحات",
+    "description": "أضف ترقيمًا للصفحات في الموضع والحجم الذي تريده.",
+    "keywords": [
+      "ترقيم",
+      "أرقام",
+      "صفحات",
+      "page",
+      "numbers"
+    ],
+    "icon": "file",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "watermark-pdf",
+    "title": "علامة مائية",
+    "description": "أضف نصًا مائيًا على كل الصفحات بالعربية وبشفافية تختارها.",
+    "keywords": [
+      "علامة",
+      "مائية",
+      "ختم",
+      "watermark",
+      "stamp"
+    ],
+    "icon": "shield",
+    "order": 100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sign-pdf",
+    "title": "توقيع PDF",
+    "description": "ارسم توقيعك أو ارفع صورته وضعه على الصفحة أين تريد.",
+    "keywords": [
+      "توقيع",
+      "امضاء",
+      "إمضاء",
+      "sign",
+      "signature"
+    ],
+    "icon": "check",
+    "order": 110,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "crop-pdf",
+    "title": "قص صفحات PDF",
+    "description": "اسحب مستطيلًا على الصفحة لقص الهوامش الزائدة عن كل الصفحات.",
+    "keywords": [
+      "قص",
+      "هوامش",
+      "قطع",
+      "crop",
+      "trim"
+    ],
+    "icon": "image",
+    "order": 120,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "pdf-info",
+    "title": "معلومات الملف",
+    "description": "عدد الصفحات والمقاسات والبيانات الوصفية للملف في نظرة واحدة.",
+    "keywords": [
+      "معلومات",
+      "تفاصيل",
+      "عدد",
+      "صفحات",
+      "info",
+      "metadata"
+    ],
+    "icon": "file",
+    "order": 130,
+    "ready": true,
+    "style": "style.css"
+  },
+  {
+    "id": "add-blank-pages",
+    "title": "إضافة صفحات فارغة",
+    "description": "أضف صفحات فارغة في بداية الملف أو نهايته أو بعد صفحة تختارها.",
+    "keywords": [
+      "صفحات",
+      "فارغة",
+      "إضافة",
+      "blank",
+      "insert"
+    ],
+    "icon": "file",
+    "order": 140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "reverse-pdf",
+    "title": "عكس ترتيب الصفحات",
+    "description": "اقلب ترتيب صفحات الملف من الأخير إلى الأول.",
+    "keywords": [
+      "عكس",
+      "ترتيب",
+      "قلب",
+      "reverse"
+    ],
+    "icon": "layers",
+    "order": 150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "nup-pdf",
+    "title": "صفحتان أو أربع في ورقة",
+    "description": "اطبع صفحتين أو أربع صفحات في صفحة واحدة لتوفير الورق.",
+    "keywords": [
+      "توفير",
+      "ورق",
+      "طباعة",
+      "صفحتين",
+      "n-up"
+    ],
+    "icon": "layers",
+    "order": 160,
+    "ready": true,
+    "style": null
   }
 ]

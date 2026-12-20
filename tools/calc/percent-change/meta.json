@@ -1,0 +1,18 @@
+{
+  "id": "percent-change",
+  "category": "calc",
+  "title": "نسبة التغيّر",
+  "description": "احسب نسبة الارتفاع أو الانخفاض بين قيمتين، مع مقدار التغيّر.",
+  "keywords": [
+    "نسبة التغيّر",
+    "تغير",
+    "ارتفاع",
+    "انخفاض",
+    "percent change",
+    "increase",
+    "decrease"
+  ],
+  "icon": "calc",
+  "order": 20,
+  "ready": true
+}

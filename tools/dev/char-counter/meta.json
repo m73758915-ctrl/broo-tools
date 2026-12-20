@@ -1,0 +1,10 @@
+{
+  "id": "char-counter",
+  "category": "dev",
+  "title": "عدّاد الأحرف والكلمات",
+  "description": "احسب عدد الأحرف والكلمات والأسطر والبايتات في نصك، بدقة يونيكود مع دعم العربية والإيموجي.",
+  "keywords": ["count", "عد", "أحرف", "كلمات", "بايت", "unicode", "character", "words"],
+  "icon": "text",
+  "order": 150,
+  "ready": true
+}

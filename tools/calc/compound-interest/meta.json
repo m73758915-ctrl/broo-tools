@@ -1,0 +1,17 @@
+{
+  "id": "compound-interest",
+  "category": "calc",
+  "title": "الفائدة المركبة",
+  "description": "احسب كيف ينمو مبلغك مع السنوات بالفائدة المركبة والإضافات الشهرية.",
+  "keywords": [
+    "فائدة",
+    "مركبة",
+    "استثمار",
+    "نمو",
+    "compound interest",
+    "savings"
+  ],
+  "icon": "calc",
+  "order": 140,
+  "ready": true
+}

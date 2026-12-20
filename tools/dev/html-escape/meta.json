@@ -1,0 +1,10 @@
+{
+  "id": "html-escape",
+  "category": "dev",
+  "title": "هروب HTML",
+  "description": "حوّل الرموز الخاصة إلى كيانات HTML آمنة، أو أعدها إلى نصها الأصلي.",
+  "keywords": ["html", "هروب", "كيانات", "escape", "entities", "unescape", "أمان"],
+  "icon": "shield",
+  "order": 60,
+  "ready": true
+}

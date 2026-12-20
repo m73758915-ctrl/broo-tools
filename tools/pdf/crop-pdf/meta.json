@@ -1,0 +1,17 @@
+{
+  "id": "crop-pdf",
+  "category": "pdf",
+  "title": "قص صفحات PDF",
+  "description": "اسحب مستطيلًا على الصفحة لقص الهوامش الزائدة عن كل الصفحات.",
+  "keywords": [
+    "قص",
+    "هوامش",
+    "قطع",
+    "crop",
+    "trim"
+  ],
+  "icon": "image",
+  "order": 120,
+  "ready": true,
+  "style": "style.css"
+}

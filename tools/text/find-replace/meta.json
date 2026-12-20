@@ -1,0 +1,19 @@
+{
+  "id": "find-replace",
+  "category": "text",
+  "title": "بحث واستبدال",
+  "description": "ابحث عن كلمة أو عبارة واستبدلها بأخرى، مع خيار تجاهل حالة الأحرف والكلمات الكاملة.",
+  "keywords": [
+    "بحث",
+    "استبدال",
+    "تغيير",
+    "كلمة",
+    "find",
+    "replace",
+    "search"
+  ],
+  "icon": "search",
+  "order": 90,
+  "ready": true,
+  "style": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "image-to-base64",
+  "category": "images",
+  "title": "صورة إلى Base64 والعكس",
+  "description": "حوّل الصورة إلى نص Base64 جاهز للصق في الكود، أو أعِد نص Base64 إلى صورة.",
+  "keywords": ["base64", "data uri", "ترميز", "نص الصورة", "encode", "decode", "css background"],
+  "icon": "code",
+  "order": 70,
+  "ready": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "grayscale-image",
+  "category": "images",
+  "title": "تحويل الصورة إلى تدرّج رمادي",
+  "description": "اجعل الصور رمادية أو سيبيا أو أبيض وأسود بتباين عالٍ، دفعة واحدة.",
+  "keywords": ["رمادي", "أبيض وأسود", "سيبيا", "grayscale", "black and white", "sepia"],
+  "icon": "layers",
+  "order": 100,
+  "ready": true
+}

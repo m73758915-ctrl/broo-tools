@@ -1,0 +1,16 @@
+{
+  "id": "random-number",
+  "category": "calc",
+  "title": "مولّد رقم عشوائي",
+  "description": "أنشئ أرقامًا عشوائية بين حدّين، واحدًا أو عدة، مع منع التكرار.",
+  "keywords": [
+    "عشوائي",
+    "مولد أرقام",
+    "قرعة",
+    "random number",
+    "generator"
+  ],
+  "icon": "sparkle",
+  "order": 210,
+  "ready": true
+}

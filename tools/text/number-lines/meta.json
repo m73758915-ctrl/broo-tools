@@ -1,0 +1,18 @@
+{
+  "id": "number-lines",
+  "category": "text",
+  "title": "ترقيم الأسطر",
+  "description": "أضف أرقامًا متسلسلة إلى بداية كل سطر، بصيغ متعددة وأرقام لاتينية أو عربية.",
+  "keywords": [
+    "ترقيم",
+    "أرقام",
+    "أسطر",
+    "number",
+    "lines",
+    "list"
+  ],
+  "icon": "layers",
+  "order": 160,
+  "ready": true,
+  "style": null
+}

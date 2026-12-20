@@ -1,0 +1,17 @@
+{
+  "id": "date-diff",
+  "category": "calc",
+  "title": "الفرق بين تاريخين",
+  "description": "احسب عدد الأيام والأسابيع والأشهر بين تاريخين، مع أو بدون احتساب يوم البداية.",
+  "keywords": [
+    "فرق",
+    "تاريخين",
+    "أيام",
+    "مدة",
+    "date difference",
+    "days between"
+  ],
+  "icon": "calc",
+  "order": 90,
+  "ready": true
+}

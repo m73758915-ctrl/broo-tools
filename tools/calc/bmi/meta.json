@@ -1,0 +1,17 @@
+{
+  "id": "bmi",
+  "category": "calc",
+  "title": "حساب كتلة الجسم BMI",
+  "description": "احسب مؤشر كتلة الجسم من الطول والوزن، واعرف تصنيفه والوزن الصحي لك.",
+  "keywords": [
+    "كتلة الجسم",
+    "BMI",
+    "وزن",
+    "طول",
+    "سمنة",
+    "bmi calculator"
+  ],
+  "icon": "shield",
+  "order": 160,
+  "ready": true
+}

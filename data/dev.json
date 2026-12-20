@@ -2,29 +2,372 @@
   {
     "id": "json-format",
     "title": "تنسيق JSON",
-    "description": "رتّب JSON وأصلح أخطاءه واقلبه إلى نص مقروء.",
+    "description": "رتّب JSON وأصلح أخطاءه الشائعة واقلبه إلى نص مقروء، مع تحديد موضع الخطأ بدقة.",
     "keywords": [
       "json",
       "تنسيق",
-      "ترتيب"
+      "ترتيب",
+      "تحقق",
+      "تصغير",
+      "format",
+      "pretty",
+      "minify",
+      "validate",
+      "beautify"
     ],
     "icon": "code",
     "order": 10,
-    "ready": false,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-to-csv",
+    "title": "تحويل JSON إلى CSV",
+    "description": "حوّل مصفوفة JSON إلى جدول CSV جاهز لـ Excel، مع اختيار الفاصل وإضافة BOM.",
+    "keywords": [
+      "json",
+      "csv",
+      "تحويل",
+      "جدول",
+      "excel",
+      "convert",
+      "export"
+    ],
+    "icon": "layers",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "csv-to-json",
+    "title": "تحويل CSV إلى JSON",
+    "description": "حوّل جدول CSV أو نصًا مفصولًا بفواصل إلى مصفوفة JSON، مع كشف الفاصل تلقائيًا.",
+    "keywords": [
+      "csv",
+      "json",
+      "تحويل",
+      "جدول",
+      "excel",
+      "convert",
+      "parse"
+    ],
+    "icon": "layers",
+    "order": 30,
+    "ready": true,
     "style": null
   },
   {
     "id": "base64",
-    "title": "ترميز Base64",
-    "description": "حوّل النص إلى Base64 والعكس.",
+    "title": "ترميز وفك Base64",
+    "description": "حوّل النص إلى Base64 والعكس، مع دعم النص العربي والملفات والنسخة الآمنة للروابط.",
     "keywords": [
       "base64",
       "ترميز",
-      "فك"
+      "فك",
+      "تشفير",
+      "نص",
+      "encode",
+      "decode",
+      "b64"
     ],
     "icon": "code",
-    "order": 20,
-    "ready": false,
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "url-encode",
+    "title": "ترميز وفك URL",
+    "description": "رمّز النص ليوضع في رابط، أو فكّ الترميز، مع خيار ترميز الرابط كاملًا أو قيمة واحدة.",
+    "keywords": [
+      "url",
+      "رابط",
+      "ترميز",
+      "فك",
+      "percent",
+      "encode",
+      "decode",
+      "uri"
+    ],
+    "icon": "code",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "html-escape",
+    "title": "هروب HTML",
+    "description": "حوّل الرموز الخاصة إلى كيانات HTML آمنة، أو أعدها إلى نصها الأصلي.",
+    "keywords": [
+      "html",
+      "هروب",
+      "كيانات",
+      "escape",
+      "entities",
+      "unescape",
+      "أمان"
+    ],
+    "icon": "shield",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "hash",
+    "title": "تجزئة النصوص والملفات",
+    "description": "احسب بصمة MD5 وSHA-1 وSHA-256 وSHA-384 وSHA-512 لأي نص أو ملف، داخل المتصفح.",
+    "keywords": [
+      "hash",
+      "md5",
+      "sha1",
+      "sha256",
+      "تجزئة",
+      "بصمة",
+      "تحقق",
+      "checksum"
+    ],
+    "icon": "shield",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "uuid",
+    "title": "مولّد UUID",
+    "description": "ولّد معرّفات UUID عشوائية آمنة، واحدًا أو دفعة كاملة، مع خيارات التنسيق.",
+    "keywords": [
+      "uuid",
+      "guid",
+      "معرّف",
+      "توليد",
+      "عشوائي",
+      "generator",
+      "id"
+    ],
+    "icon": "sparkle",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "timestamp",
+    "title": "محوّل طوابع الوقت",
+    "description": "حوّل طابع Unix إلى تاريخ مقروء والعكس، بالتوقيت المحلي وعالمي، مع الوقت النسبي.",
+    "keywords": [
+      "timestamp",
+      "unix",
+      "تاريخ",
+      "وقت",
+      "epoch",
+      "date",
+      "تحويل"
+    ],
+    "icon": "calc",
+    "order": 100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "number-base",
+    "title": "تحويل أنظمة الأعداد",
+    "description": "حوّل الأرقام بين الثنائي والثماني والعشري والست عشري وأي أساس حتى 36، بأعداد كبيرة.",
+    "keywords": [
+      "binary",
+      "hex",
+      "octal",
+      "أرقام",
+      "ثنائي",
+      "ست عشري",
+      "أساس",
+      "base"
+    ],
+    "icon": "calc",
+    "order": 110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "regex-tester",
+    "title": "مختبِر التعبيرات النمطية",
+    "description": "جرّب أي تعبير نمطي على نصك، شاهد المطابقات ملوّنة، واعرف المجموعات ومواضعها.",
+    "keywords": [
+      "regex",
+      "regexp",
+      "تعبير نمطي",
+      "بحث",
+      "مطابقة",
+      "test",
+      "pattern"
+    ],
+    "icon": "search",
+    "order": 120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "color-converter",
+    "title": "محوّل الألوان",
+    "description": "حوّل أي لون بين HEX وRGB وHSL، مع معاينة ونسبة تباين مع الأبيض والأسود.",
+    "keywords": [
+      "color",
+      "لون",
+      "hex",
+      "rgb",
+      "hsl",
+      "ألوان",
+      "contrast",
+      "تباين"
+    ],
+    "icon": "image",
+    "order": 130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "jwt-decode",
+    "title": "فك JWT",
+    "description": "اعرض محتوى رمز JWT: الترويسة والبيانات وتواريخ الانتهاء، دون إرسال الرمز لأي مكان.",
+    "keywords": [
+      "jwt",
+      "token",
+      "رمز",
+      "فك",
+      "claims",
+      "decode",
+      "auth",
+      "توكن"
+    ],
+    "icon": "lock",
+    "order": 140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "char-counter",
+    "title": "عدّاد الأحرف والكلمات",
+    "description": "احسب عدد الأحرف والكلمات والأسطر والبايتات في نصك، بدقة يونيكود مع دعم العربية والإيموجي.",
+    "keywords": [
+      "count",
+      "عد",
+      "أحرف",
+      "كلمات",
+      "بايت",
+      "unicode",
+      "character",
+      "words"
+    ],
+    "icon": "text",
+    "order": 150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-binary",
+    "title": "نص إلى ثنائي والعكس",
+    "description": "حوّل النص إلى أصفار وآحاد (UTF-8) أو أعد الثنائي إلى نص، مع خيار الفصل بمسافات.",
+    "keywords": [
+      "binary",
+      "ثنائي",
+      "bits",
+      "نص",
+      "تحويل",
+      "utf8",
+      "encode"
+    ],
+    "icon": "code",
+    "order": 160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "minify",
+    "title": "مصغّر HTML وCSS",
+    "description": "قلّل حجم أكواد HTML وCSS بحذف التعليقات والمسافات الزائدة، مع نسبة التوفير.",
+    "keywords": [
+      "minify",
+      "تصغير",
+      "ضغط",
+      "html",
+      "css",
+      "حجم",
+      "optimize"
+    ],
+    "icon": "compress",
+    "order": 170,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "password-generator",
+    "title": "مولّد كلمة مرور",
+    "description": "ولّد كلمات مرور قوية عشوائيًا داخل متصفحك، مع قياس القوة وخيار استبعاد الحروف المتشابهة.",
+    "keywords": [
+      "password",
+      "كلمة مرور",
+      "توليد",
+      "أمان",
+      "عشوائي",
+      "generator",
+      "strong"
+    ],
+    "icon": "lock",
+    "order": 180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "cron-explain",
+    "title": "شرح تعبير cron",
+    "description": "اكتب تعبير cron واعرف معناه بالعربية ومواعيد التشغيل الخمسة القادمة بتوقيت جهازك.",
+    "keywords": [
+      "cron",
+      "جدولة",
+      "شرح",
+      "مواعيد",
+      "schedule",
+      "تعبير",
+      "crontab"
+    ],
+    "icon": "calc",
+    "order": 200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "qr-generator",
+    "title": "مولّد رمز QR",
+    "description": "أنشئ رمز QR لأي نص أو رابط داخل المتصفح ونزّله صورة PNG أو SVG، بدون أي خدمة خارجية.",
+    "keywords": [
+      "qr",
+      "qr code",
+      "رمز",
+      "باركود",
+      "رابط",
+      "generator",
+      "svg",
+      "png"
+    ],
+    "icon": "layers",
+    "order": 210,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-diff",
+    "title": "مقارن JSON",
+    "description": "قارن كائنين JSON وأظهر كل مفتاح أُضيف أو حُذف أو تغيّرت قيمته مع مساره الكامل.",
+    "keywords": [
+      "json",
+      "مقارنة",
+      "فرق",
+      "diff",
+      "compare",
+      "تغييرات",
+      "تحقق"
+    ],
+    "icon": "merge",
+    "order": 220,
+    "ready": true,
     "style": null
   }
 ]

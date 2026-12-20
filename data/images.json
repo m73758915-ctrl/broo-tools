@@ -2,44 +2,231 @@
   {
     "id": "compress-image",
     "title": "ضغط الصور",
-    "description": "قلّل حجم الصور مع الحفاظ على الجودة.",
+    "description": "قلّل حجم الصور مع الحفاظ على الجودة، وشاهد الحجم قبل وبعد لكل صورة.",
     "keywords": [
       "ضغط",
-      "صور"
+      "تصغير الحجم",
+      "تقليل حجم الصورة",
+      "compress",
+      "optimize",
+      "reduce size"
     ],
     "icon": "compress",
     "order": 10,
-    "ready": false,
+    "ready": true,
     "style": null
   },
   {
     "id": "convert-image",
     "title": "تحويل صيغ الصور",
-    "description": "حوّل بين PNG وJPG وWebP بسرعة.",
+    "description": "حوّل الصور بين PNG وJPG وWebP، صورة أو دفعة كاملة، داخل المتصفح.",
     "keywords": [
       "تحويل",
-      "صيغ",
+      "صيغة",
       "png",
       "jpg",
-      "webp"
+      "jpeg",
+      "webp",
+      "convert",
+      "format"
     ],
     "icon": "image",
     "order": 20,
-    "ready": false,
+    "ready": true,
     "style": null
   },
   {
     "id": "resize-image",
     "title": "تغيير مقاس الصورة",
-    "description": "غيّر أبعاد الصورة بالنسبة أو بالبكسل.",
+    "description": "غيّر أبعاد الصورة بالبكسل أو بالنسبة المئوية مع الحفاظ على تناسبها.",
     "keywords": [
       "مقاس",
       "أبعاد",
-      "resize"
+      "تكبير",
+      "تصغير",
+      "resize",
+      "scale",
+      "dimensions"
     ],
     "icon": "imgStack",
     "order": 30,
-    "ready": false,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "crop-image",
+    "title": "قص الصورة",
+    "description": "حدّد الجزء المطلوب بإطار تسحبه بالماوس أو بالإصبع، أو اكتب الأبعاد بدقة.",
+    "keywords": [
+      "قص",
+      "اقتطاع",
+      "تحديد جزء",
+      "crop",
+      "trim",
+      "aspect ratio"
+    ],
+    "icon": "split",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "rotate-image",
+    "title": "تدوير وقلب الصور",
+    "description": "دوّر الصورة ٩٠ أو ١٨٠ أو ٢٧٠ درجة، أو اقلبها أفقيًا وعموديًا، مع معاينة مباشرة.",
+    "keywords": [
+      "تدوير",
+      "قلب",
+      "دوران",
+      "مقلوب",
+      "rotate",
+      "flip",
+      "mirror"
+    ],
+    "icon": "rotate",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "watermark-image",
+    "title": "إضافة علامة مائية نصية",
+    "description": "اكتب اسمك أو اسم موقعك على الصورة، واختر الحجم واللون والموضع والشفافية.",
+    "keywords": [
+      "علامة مائية",
+      "نص على الصورة",
+      "watermark",
+      "copyright",
+      "اسم على الصورة"
+    ],
+    "icon": "text",
+    "order": 60,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-to-base64",
+    "title": "صورة إلى Base64 والعكس",
+    "description": "حوّل الصورة إلى نص Base64 جاهز للصق في الكود، أو أعِد نص Base64 إلى صورة.",
+    "keywords": [
+      "base64",
+      "data uri",
+      "ترميز",
+      "نص الصورة",
+      "encode",
+      "decode",
+      "css background"
+    ],
+    "icon": "code",
+    "order": 70,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "favicon-generator",
+    "title": "توليد أيقونة الموقع (favicon)",
+    "description": "من صورة واحدة أنشئ كل مقاسات أيقونة الموقع جاهزة للتنزيل مع كود الربط.",
+    "keywords": [
+      "favicon",
+      "أيقونة الموقع",
+      "شعار",
+      "أيقونة",
+      "icon",
+      "site icon"
+    ],
+    "icon": "sparkle",
+    "order": 80,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "merge-images",
+    "title": "دمج الصور في صورة واحدة",
+    "description": "اجمع عدة صور في شبكة واحدة، بترتيب تختاره، مع مسافات وخلفية.",
+    "keywords": [
+      "دمج",
+      "جمع الصور",
+      "كولاج",
+      "شبكة",
+      "merge",
+      "collage",
+      "grid",
+      "combine"
+    ],
+    "icon": "merge",
+    "order": 90,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "grayscale-image",
+    "title": "تحويل الصورة إلى تدرّج رمادي",
+    "description": "اجعل الصور رمادية أو سيبيا أو أبيض وأسود بتباين عالٍ، دفعة واحدة.",
+    "keywords": [
+      "رمادي",
+      "أبيض وأسود",
+      "سيبيا",
+      "grayscale",
+      "black and white",
+      "sepia"
+    ],
+    "icon": "layers",
+    "order": 100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "adjust-image",
+    "title": "تعديل السطوع والتباين والتشبع",
+    "description": "اضبط إضاءة الصورة وتباينها وحرارة ألوانها بمعاينة مباشرة قبل التنزيل.",
+    "keywords": [
+      "سطوع",
+      "تباين",
+      "تشبع",
+      "تعديل الصورة",
+      "brightness",
+      "contrast",
+      "saturation",
+      "filter"
+    ],
+    "icon": "bolt",
+    "order": 110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "blur-image",
+    "title": "تمويه الصورة",
+    "description": "أضف تمويهًا تدريجيًا على الصورة لإخفاء تفاصيل أو لخلفية ناعمة، مع معاينة مباشرة.",
+    "keywords": [
+      "تمويه",
+      "ضبابية",
+      "blur",
+      "تنقية",
+      "إخفاء"
+    ],
+    "icon": "image",
+    "order": 120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "split-image",
+    "title": "تقسيم الصورة إلى شبكة",
+    "description": "اقسم الصورة إلى أجزاء متساوية (عمودين، ثلاثة، شبكة كاملة) ونزّلها في ملف ZIP.",
+    "keywords": [
+      "تقسيم",
+      "قص",
+      "شبكة",
+      "أجزاء",
+      "split",
+      "grid",
+      "tiles",
+      "slice"
+    ],
+    "icon": "imgStack",
+    "order": 130,
+    "ready": true,
     "style": null
   }
 ]

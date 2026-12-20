@@ -1,0 +1,10 @@
+{
+  "id": "uuid",
+  "category": "dev",
+  "title": "مولّد UUID",
+  "description": "ولّد معرّفات UUID عشوائية آمنة، واحدًا أو دفعة كاملة، مع خيارات التنسيق.",
+  "keywords": ["uuid", "guid", "معرّف", "توليد", "عشوائي", "generator", "id"],
+  "icon": "sparkle",
+  "order": 90,
+  "ready": true
+}

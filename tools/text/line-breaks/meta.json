@@ -1,0 +1,18 @@
+{
+  "id": "line-breaks",
+  "category": "text",
+  "title": "تحويل فواصل الأسطر",
+  "description": "حوّل فواصل الأسطر بين صيغ ويندوز ولينكس والويب، أو اجعلها مسافات أو وسوم <br>.",
+  "keywords": [
+    "فواصل",
+    "أسطر",
+    "crlf",
+    "lf",
+    "line breaks",
+    "newline"
+  ],
+  "icon": "text",
+  "order": 180,
+  "ready": true,
+  "style": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "arabic-lorem",
+  "category": "text",
+  "title": "نص عربي تجريبي",
+  "description": "ولّد نصًا عربيًا تجريبيًا لفقرات جاهزة لاختبار التصاميم والقوالب بدل النص اللاتيني.",
+  "keywords": [
+    "نص",
+    "تجريبي",
+    "لوريم",
+    "فقرات",
+    "مولّد",
+    "lorem",
+    "ipsum",
+    "arabic",
+    "dummy",
+    "placeholder"
+  ],
+  "icon": "sparkle",
+  "order": 190,
+  "ready": true,
+  "style": null
+}

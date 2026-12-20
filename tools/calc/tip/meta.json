@@ -1,0 +1,16 @@
+{
+  "id": "tip",
+  "category": "calc",
+  "title": "حاسبة البقشيش",
+  "description": "احسب قيمة البقشيش والمجموع النهائي، مع تقسيمه على عدد الأشخاص.",
+  "keywords": [
+    "بقشيش",
+    "إكرامية",
+    "خدمة",
+    "tip",
+    "gratuity"
+  ],
+  "icon": "calc",
+  "order": 40,
+  "ready": true
+}

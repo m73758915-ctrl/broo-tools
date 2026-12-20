@@ -1,0 +1,10 @@
+{
+  "id": "adjust-image",
+  "category": "images",
+  "title": "تعديل السطوع والتباين والتشبع",
+  "description": "اضبط إضاءة الصورة وتباينها وحرارة ألوانها بمعاينة مباشرة قبل التنزيل.",
+  "keywords": ["سطوع", "تباين", "تشبع", "تعديل الصورة", "brightness", "contrast", "saturation", "filter"],
+  "icon": "bolt",
+  "order": 110,
+  "ready": true
+}

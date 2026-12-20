@@ -100,6 +100,7 @@ export default {
           canvas.width = Math.max(1, Math.floor(vp.width));
           canvas.height = Math.max(1, Math.floor(vp.height));
           const ctx = canvas.getContext('2d', { alpha: false });
+          ctx.direction = 'ltr';
           ctx.fillStyle = '#ffffff';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
           await page.render({ canvasContext: ctx, viewport: vp }).promise;

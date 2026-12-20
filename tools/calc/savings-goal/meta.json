@@ -1,0 +1,16 @@
+{
+  "id": "savings-goal",
+  "category": "calc",
+  "title": "هدف الادخار",
+  "description": "اعرف كم تحتاج أن تدّخر كل شهر للوصول إلى مبلغ معيّن في مدة تحددها.",
+  "keywords": [
+    "ادخار",
+    "توفير",
+    "هدف",
+    "savings goal",
+    "save money"
+  ],
+  "icon": "calc",
+  "order": 150,
+  "ready": true
+}

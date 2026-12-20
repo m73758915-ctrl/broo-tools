@@ -1,0 +1,22 @@
+{
+  "id": "remove-tashkeel",
+  "category": "text",
+  "title": "حذف التشكيل",
+  "description": "أزل الحركات والعلامات التشكيلية من النص العربي ليبقى الحروف وحدها.",
+  "keywords": [
+    "تشكيل",
+    "حركات",
+    "فتحة",
+    "ضمة",
+    "كسرة",
+    "تنوين",
+    "شدة",
+    "tashkeel",
+    "diacritics",
+    "harakat"
+  ],
+  "icon": "text",
+  "order": 100,
+  "ready": true,
+  "style": null
+}

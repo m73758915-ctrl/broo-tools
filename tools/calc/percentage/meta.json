@@ -2,13 +2,16 @@
   "id": "percentage",
   "category": "calc",
   "title": "حاسبة النسبة المئوية",
-  "description": "احسب النسبة والمبلغ بعد الخصم بسرعة.",
+  "description": "احسب نسبة من عدد، أو كم يمثّل عدد من عدد آخر، أو قيمة الزيادة والنقصان بنسبة.",
   "keywords": [
     "نسبة",
-    "حاسبة",
-    "خصم"
+    "نسبة مئوية",
+    "مئوية",
+    "بالمئة",
+    "percent",
+    "percentage"
   ],
   "icon": "calc",
   "order": 10,
-  "ready": false
+  "ready": true
 }

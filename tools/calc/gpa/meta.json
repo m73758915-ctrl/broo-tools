@@ -1,0 +1,16 @@
+{
+  "id": "gpa",
+  "category": "calc",
+  "title": "المعدّل التراكمي GPA",
+  "description": "احسب معدلك التراكمي من درجاتك وعدد ساعات كل مادة، بنظام 4.0 أو بالنسبة المئوية.",
+  "keywords": [
+    "معدل",
+    "GPA",
+    "تراكمي",
+    "جامعة",
+    "grade point average"
+  ],
+  "icon": "calc",
+  "order": 60,
+  "ready": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "crop-image",
+  "category": "images",
+  "title": "قص الصورة",
+  "description": "حدّد الجزء المطلوب بإطار تسحبه بالماوس أو بالإصبع، أو اكتب الأبعاد بدقة.",
+  "keywords": ["قص", "اقتطاع", "تحديد جزء", "crop", "trim", "aspect ratio"],
+  "icon": "split",
+  "order": 40,
+  "ready": true
+}

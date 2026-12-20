@@ -1,0 +1,17 @@
+{
+  "id": "hourly-wage",
+  "category": "calc",
+  "title": "الراتب بالساعة",
+  "description": "حوّل راتبك بين الساعة واليوم والأسبوع والشهر والسنة حسب ساعات عملك.",
+  "keywords": [
+    "راتب",
+    "أجر",
+    "ساعة",
+    "شهري",
+    "hourly wage",
+    "salary"
+  ],
+  "icon": "calc",
+  "order": 190,
+  "ready": true
+}

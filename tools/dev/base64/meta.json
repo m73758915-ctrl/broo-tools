@@ -1,14 +1,10 @@
 {
   "id": "base64",
   "category": "dev",
-  "title": "ترميز Base64",
-  "description": "حوّل النص إلى Base64 والعكس.",
-  "keywords": [
-    "base64",
-    "ترميز",
-    "فك"
-  ],
+  "title": "ترميز وفك Base64",
+  "description": "حوّل النص إلى Base64 والعكس، مع دعم النص العربي والملفات والنسخة الآمنة للروابط.",
+  "keywords": ["base64", "ترميز", "فك", "تشفير", "نص", "encode", "decode", "b64"],
   "icon": "code",
-  "order": 20,
-  "ready": false
+  "order": 40,
+  "ready": true
 }

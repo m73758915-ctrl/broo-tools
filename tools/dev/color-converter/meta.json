@@ -1,0 +1,10 @@
+{
+  "id": "color-converter",
+  "category": "dev",
+  "title": "محوّل الألوان",
+  "description": "حوّل أي لون بين HEX وRGB وHSL، مع معاينة ونسبة تباين مع الأبيض والأسود.",
+  "keywords": ["color", "لون", "hex", "rgb", "hsl", "ألوان", "contrast", "تباين"],
+  "icon": "image",
+  "order": 130,
+  "ready": true
+}

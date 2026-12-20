@@ -1,0 +1,21 @@
+{
+  "id": "unit-converter",
+  "category": "calc",
+  "title": "محوّل الوحدات",
+  "description": "حوّل بين وحدات الطول والوزن والحرارة والمساحة والسرعة والحجم.",
+  "keywords": [
+    "تحويل",
+    "وحدات",
+    "طول",
+    "وزن",
+    "حرارة",
+    "مساحة",
+    "unit converter",
+    "length",
+    "weight",
+    "temperature"
+  ],
+  "icon": "layers",
+  "order": 120,
+  "ready": true
+}

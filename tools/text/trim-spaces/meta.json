@@ -1,0 +1,19 @@
+{
+  "id": "trim-spaces",
+  "category": "text",
+  "title": "حذف المسافات الزائدة",
+  "description": "اجعل المسافات منظمة: مسافة واحدة بين الكلمات، ولا مسافات في بداية الأسطر أو نهايتها.",
+  "keywords": [
+    "مسافات",
+    "زائدة",
+    "فراغات",
+    "تنظيف",
+    "spaces",
+    "trim",
+    "whitespace"
+  ],
+  "icon": "text",
+  "order": 40,
+  "ready": true,
+  "style": null
+}

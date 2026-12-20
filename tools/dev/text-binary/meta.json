@@ -1,0 +1,10 @@
+{
+  "id": "text-binary",
+  "category": "dev",
+  "title": "نص إلى ثنائي والعكس",
+  "description": "حوّل النص إلى أصفار وآحاد (UTF-8) أو أعد الثنائي إلى نص، مع خيار الفصل بمسافات.",
+  "keywords": ["binary", "ثنائي", "bits", "نص", "تحويل", "utf8", "encode"],
+  "icon": "code",
+  "order": 160,
+  "ready": true
+}

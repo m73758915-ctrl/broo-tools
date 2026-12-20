@@ -1,0 +1,19 @@
+{
+  "id": "remove-empty-lines",
+  "category": "text",
+  "title": "حذف الأسطر الفارغة",
+  "description": "احذف الأسطر الفارغة أو التي تحتوي مسافات فقط، ليبقى النص متلاصقًا بلا فراغات.",
+  "keywords": [
+    "أسطر",
+    "فارغة",
+    "فراغات",
+    "حذف",
+    "empty",
+    "lines",
+    "blank"
+  ],
+  "icon": "text",
+  "order": 50,
+  "ready": true,
+  "style": null
+}
