@@ -1,0 +1,15 @@
+{
+  "id": "week-number",
+  "category": "calc",
+  "title": "رقم الأسبوع في السنة",
+  "description": "اعرف رقم الأسبوع (ISO) لأي تاريخ، وبدايته ونهايته.",
+  "keywords": [
+    "أسبوع",
+    "week",
+    "تاريخ",
+    "iso"
+  ],
+  "icon": "calc",
+  "order": 3270,
+  "ready": true
+}

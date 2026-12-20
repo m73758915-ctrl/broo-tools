@@ -1,0 +1,15 @@
+{
+  "id": "sort-paragraphs",
+  "category": "text",
+  "title": "ترتيب الفقرات أبجديًا",
+  "description": "رتّب فقرات نص طويل أبجديًا حسب أول حرف، مع إبقاء كل فقرة كاملة.",
+  "keywords": [
+    "فقرات",
+    "ترتيب",
+    "sort",
+    "paragraphs"
+  ],
+  "icon": "text",
+  "order": 3100,
+  "ready": true
+}

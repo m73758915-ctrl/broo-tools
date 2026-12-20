@@ -1,0 +1,15 @@
+{
+  "id": "break-even",
+  "category": "calc",
+  "title": "نقطة التعادل",
+  "description": "اعرف كم وحدة لازم تبيعها لتغطية التكاليف الثابتة والمتغيرة.",
+  "keywords": [
+    "تعادل",
+    "break even",
+    "مشروع",
+    "تكلفة"
+  ],
+  "icon": "calc",
+  "order": 3220,
+  "ready": true
+}

@@ -151,5 +151,97 @@
     "order": 100,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "passphrase-generator",
+    "title": "مولّد عبارات مرور",
+    "description": "ولّد عبارة مرور من كلمات عربية عشوائية — أسهل للحفظ وأقوى من كلمة قصيرة.",
+    "keywords": [
+      "عبارة مرور",
+      "passphrase",
+      "كلمات",
+      "أمان"
+    ],
+    "icon": "shield",
+    "order": 3490,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "luhn-check",
+    "title": "تحقّق من رقم البطاقة",
+    "description": "تحقّق من صحة رقم بطاقة بنكية بخوارزمية Luhn واعرف نوع البطاقة.",
+    "keywords": [
+      "بطاقة",
+      "luhn",
+      "تحقق",
+      "بنك"
+    ],
+    "icon": "shield",
+    "order": 3500,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "iban-validate",
+    "title": "تحقّق من IBAN",
+    "description": "تحقّق من صحة رقم حساب دولي IBAN بقاعدة mod-97 واعرف بلده.",
+    "keywords": [
+      "iban",
+      "حساب",
+      "بنك",
+      "تحقق"
+    ],
+    "icon": "shield",
+    "order": 3510,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "caesar-cipher",
+    "title": "شفرة قيصر",
+    "description": "شفّر أو فكّ نصًا بشفرة قيصر بإزاحة تختارها (للألعاب والتجارب، ليست أمانًا حقيقيًا).",
+    "keywords": [
+      "قيصر",
+      "caesar",
+      "تشفير",
+      "rot"
+    ],
+    "icon": "lock",
+    "order": 3520,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "url-inspector",
+    "title": "فحص رابط مشبوه",
+    "description": "حلّل رابطًا قبل فتحه: النطاق الحقيقي، عناوين IP، محارف مخادعة، وعلامات الخطر.",
+    "keywords": [
+      "رابط",
+      "تصيّد",
+      "phishing",
+      "أمان",
+      "url"
+    ],
+    "icon": "search",
+    "order": 3530,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "email-header-check",
+    "title": "فحص ترويسات بريد",
+    "description": "الصق ترويسات رسالة مشبوهة واعرف نتيجة SPF وDKIM وDMARC ومن أين أُرسلت فعلًا.",
+    "keywords": [
+      "بريد",
+      "spf",
+      "dkim",
+      "dmarc",
+      "تصيّد"
+    ],
+    "icon": "shield",
+    "order": 3540,
+    "ready": true,
+    "style": null
   }
 ]

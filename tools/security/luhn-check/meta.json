@@ -1,0 +1,15 @@
+{
+  "id": "luhn-check",
+  "category": "security",
+  "title": "تحقّق من رقم البطاقة",
+  "description": "تحقّق من صحة رقم بطاقة بنكية بخوارزمية Luhn واعرف نوع البطاقة.",
+  "keywords": [
+    "بطاقة",
+    "luhn",
+    "تحقق",
+    "بنك"
+  ],
+  "icon": "shield",
+  "order": 3500,
+  "ready": true
+}

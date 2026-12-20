@@ -1,0 +1,14 @@
+{
+  "id": "extract-dates",
+  "category": "text",
+  "title": "استخراج التواريخ من نص",
+  "description": "اسحب كل التواريخ من نص طويل وحوّلها إلى صيغة موحّدة سنة-شهر-يوم.",
+  "keywords": [
+    "تواريخ",
+    "استخراج",
+    "dates"
+  ],
+  "icon": "text",
+  "order": 3600,
+  "ready": true
+}

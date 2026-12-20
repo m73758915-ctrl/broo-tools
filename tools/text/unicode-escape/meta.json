@@ -1,0 +1,15 @@
+{
+  "id": "unicode-escape",
+  "category": "text",
+  "title": "ترميز يونيكود",
+  "description": "حوّل الحروف العربية وغير اللاتينية إلى رموز \\u، أو أعِدها نصًا مقروءًا.",
+  "keywords": [
+    "يونيكود",
+    "unicode",
+    "escape",
+    "ترميز"
+  ],
+  "icon": "code",
+  "order": 3040,
+  "ready": true
+}

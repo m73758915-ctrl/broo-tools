@@ -1,0 +1,15 @@
+{
+  "id": "passphrase-generator",
+  "category": "security",
+  "title": "مولّد عبارات مرور",
+  "description": "ولّد عبارة مرور من كلمات عربية عشوائية — أسهل للحفظ وأقوى من كلمة قصيرة.",
+  "keywords": [
+    "عبارة مرور",
+    "passphrase",
+    "كلمات",
+    "أمان"
+  ],
+  "icon": "shield",
+  "order": 3490,
+  "ready": true
+}

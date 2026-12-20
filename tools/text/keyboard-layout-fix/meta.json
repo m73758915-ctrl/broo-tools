@@ -1,0 +1,16 @@
+{
+  "id": "keyboard-layout-fix",
+  "category": "text",
+  "title": "إصلاح لغة لوحة المفاتيح",
+  "description": "كتبت بالإنجليزي ولوحة المفاتيح عربية (أو العكس)؟ حوّل النص إلى ما كنت تقصده.",
+  "keywords": [
+    "لوحة",
+    "مفاتيح",
+    "keyboard",
+    "layout",
+    "عربي"
+  ],
+  "icon": "text",
+  "order": 3060,
+  "ready": true
+}

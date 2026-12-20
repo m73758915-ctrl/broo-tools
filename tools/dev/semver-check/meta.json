@@ -1,0 +1,15 @@
+{
+  "id": "semver-check",
+  "category": "dev",
+  "title": "مقارنة إصدارات",
+  "description": "قارن رقمي إصدار (semver) واعرف الأحدث، وكم إصدار رئيسي/فرعي يفصل بينهما.",
+  "keywords": [
+    "إصدار",
+    "semver",
+    "version",
+    "مقارنة"
+  ],
+  "icon": "code",
+  "order": 3160,
+  "ready": true
+}

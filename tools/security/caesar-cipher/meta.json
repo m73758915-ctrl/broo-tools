@@ -1,0 +1,15 @@
+{
+  "id": "caesar-cipher",
+  "category": "security",
+  "title": "شفرة قيصر",
+  "description": "شفّر أو فكّ نصًا بشفرة قيصر بإزاحة تختارها (للألعاب والتجارب، ليست أمانًا حقيقيًا).",
+  "keywords": [
+    "قيصر",
+    "caesar",
+    "تشفير",
+    "rot"
+  ],
+  "icon": "lock",
+  "order": 3520,
+  "ready": true
+}

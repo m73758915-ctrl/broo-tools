@@ -1,0 +1,15 @@
+{
+  "id": "html-format",
+  "category": "dev",
+  "title": "تنسيق HTML",
+  "description": "رتّب كود HTML بمسافات بادئة واضحة ليصير قابلًا للقراءة.",
+  "keywords": [
+    "html",
+    "تنسيق",
+    "format",
+    "beautify"
+  ],
+  "icon": "code",
+  "order": 3180,
+  "ready": true
+}

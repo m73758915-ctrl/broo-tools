@@ -1,0 +1,15 @@
+{
+  "id": "ideal-weight",
+  "category": "calc",
+  "title": "الوزن المثالي",
+  "description": "احسب نطاق الوزن الصحي حسب طولك بمعادلات Devine وRobinson وMiller.",
+  "keywords": [
+    "وزن",
+    "مثالي",
+    "طول",
+    "صحة"
+  ],
+  "icon": "calc",
+  "order": 3290,
+  "ready": true
+}

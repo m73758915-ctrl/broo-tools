@@ -1,0 +1,191 @@
+{
+  "extract-dates": "الاجتماع 2026-12-21 والمحاضرة 15/3/2026 والتسليم 3-4-2027",
+  "extract-amounts": "الفاتورة: 250 شيكل للبنزين و 1,200 دولار إيجار و 75.5 دينار",
+  "text-to-columns": "أحمد|30|رام الله\nسارة|25|نابلس",
+  "sort-by-length": "سطر طويل نسبيًا هنا\nقصير\nوسط بينهما",
+  "json-key-sort": "{\"b\":1,\"a\":{\"z\":2,\"y\":[{\"q\":1,\"p\":2}]}}",
+  "url-parts": "https://example.com:8080/path/page?x=1&y=2#top",
+  "html-entities": "<div class=\"a\">نص & رمز</div>",
+  "csv-delimiter": "الاسم;العمر\nأحمد;30",
+  "query-to-json": "https://a.com/?x=1&y=2&tag=a&tag=b",
+  "remove-urls": "زر الموقع https://example.com/page ثم اقرأ www.test.org اليوم.",
+  "extract-urls": "زيارة https://a.com/x و https://a.com/x و www.b.org",
+  "markdown-to-html": "# عنوان\n**عريض** و *مائل*\n- واحد\n- اثنان\n\n[رابط](https://a.com)",
+  "html-to-markdown": "<h2>عنوان</h2><p>نص <b>عريض</b> و<i>مائل</i></p><ul><li>أول</li><li>ثاني</li></ul><a href=\"https://a.com\">رابط</a>",
+  "unicode-escape": "مرحبا",
+  "markdown-table-to-csv": "| الاسم | العمر |\n| --- | --- |\n| أحمد | 30 |\n| سارة | 25 |",
+  "keyboard-layout-fix": "اثممخ",
+  "transliterate-arabic": "محمد سعيد",
+  "remove-numbers": "الدرس 12 من 30 صفحة 5",
+  "mask-sensitive": "راسلني على ahmed.test@gmail.com أو 0599123456",
+  "sort-paragraphs": "ب الفقرة الثانية\nأ الفقرة الأولى\nج الفقرة الثالثة",
+  "json-to-xml": "{\"name\":\"أحمد\",\"tags\":[\"a\",\"b\"],\"nested\":{\"x\":1}}",
+  "ini-to-json": "[app]\nname=adawat\nport=8080\ndebug=true\n\n[db]\nhost=localhost",
+  "json-to-query": "{\"q\":\"أدوات برو\",\"page\":2,\"tags\":[\"a\",\"b\"]}",
+  "json-flatten": "{\"user\":{\"name\":\"أحمد\",\"tags\":[\"x\",\"y\"]}}",
+  "crc32": "adawat broo",
+  "semver-check": "1.4.2 1.5.0",
+  "chmod-calc": "755",
+  "html-format": "<div><p>نص <b>عريض</b></p><ul><li>أ</li></ul></div>",
+  "unicode-lookup": "أب",
+  "ascii-table": "A",
+  "lorem-ipsum-en": "2",
+  "nanoid": "5 21",
+  "regex-explain": "^\\d{3}-[A-Z]+$",
+  "inflation-adjuster": {
+    "amount": "1000",
+    "rate": "5",
+    "years": "10"
+  },
+  "roi-calculator": {
+    "cost": "5000",
+    "value": "6500",
+    "years": "2"
+  },
+  "break-even": {
+    "fixed": "10000",
+    "price": "25",
+    "variable": "15"
+  },
+  "credit-card-payoff": {
+    "balance": "8000",
+    "rate": "24",
+    "pay": "400"
+  },
+  "fraction-calculator": {
+    "a": "1",
+    "b": "2",
+    "c": "1",
+    "d": "3",
+    "op": "+"
+  },
+  "proportion-solver": {
+    "a": "2",
+    "b": "5",
+    "c": "8"
+  },
+  "hijri-date": {
+    "g": "2026-12-21",
+    "hy": "",
+    "hm": "",
+    "hd": ""
+  },
+  "week-number": {
+    "d": "2026-12-21"
+  },
+  "countdown-date": {
+    "d": "2026-12-31",
+    "n": "الامتحان"
+  },
+  "ideal-weight": {
+    "cm": "175",
+    "sex": "ذكر"
+  },
+  "body-fat-navy": {
+    "height": "175",
+    "neck": "38",
+    "waist": "85",
+    "hip": "95",
+    "sex": "ذكر"
+  },
+  "macro-split": {
+    "kcal": "2200",
+    "goal": "ثبات"
+  },
+  "steps-to-distance": {
+    "steps": "8000",
+    "cm": "175",
+    "kg": "70"
+  },
+  "pace-calculator": {
+    "km": "5",
+    "min": "30"
+  },
+  "one-rep-max": {
+    "w": "60",
+    "r": "8"
+  },
+  "unit-price": {
+    "p1": "12",
+    "q1": "500",
+    "p2": "20",
+    "q2": "1000"
+  },
+  "split-bill": {
+    "total": "240",
+    "people": "4",
+    "tip": "10"
+  },
+  "contrast-checker": {
+    "bg": "#0b1a17",
+    "fg": "#35e6c4"
+  },
+  "neumorphism-generator": {
+    "bg": "#e6eaf0",
+    "size": "12",
+    "blur": "24",
+    "radius": "18"
+  },
+  "text-shadow-generator": {
+    "x": "2",
+    "y": "4",
+    "blur": "8",
+    "color": "rgba(0,0,0,0.35)"
+  },
+  "css-triangle": {
+    "size": "24",
+    "dir": "أعلى",
+    "color": "#35e6c4"
+  },
+  "cubic-bezier": {
+    "p1": "0.4",
+    "p2": "0",
+    "p3": "0.2",
+    "p4": "1"
+  },
+  "svg-blob": {
+    "size": "240",
+    "points": "6",
+    "seed": "7",
+    "color": "#16b697"
+  },
+  "css-filter": {
+    "b": "110",
+    "c": "105",
+    "s": "120",
+    "blur": "0",
+    "hue": "15"
+  },
+  "css-pattern": {
+    "type": "خطوط",
+    "size": "18",
+    "c1": "#0b1a17",
+    "c2": "#16b697"
+  },
+  "css-clip-path": {
+    "shape": "سداسي",
+    "inset": "0"
+  },
+  "passphrase-generator": {
+    "n": "4",
+    "sep": "-",
+    "num": "1"
+  },
+  "luhn-check": {
+    "num": "4111111111111111"
+  },
+  "iban-validate": {
+    "iban": "GB82WEST12345698765432"
+  },
+  "caesar-cipher": {
+    "text": "Hello World",
+    "shift": "3",
+    "mode": "تشفير"
+  },
+  "url-inspector": {
+    "url": "http://192.168.1.1:8080/verify-account?email=a@b.com"
+  },
+  "email-header-check": {
+    "h": "Authentication-Results: mx.google.com; spf=fail; dkim=none; dmarc=fail\nFrom: bank@secure-example.tk\nReply-To: other@mail.ru"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "csv-delimiter",
+  "category": "dev",
+  "title": "تغيير فاصل CSV",
+  "description": "بدّل فاصل ملف CSV بين الفاصلة والفاصلة المنقوطة والتاب والأنبوب.",
+  "keywords": [
+    "csv",
+    "فاصل",
+    "delimiter",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 3670,
+  "ready": true
+}

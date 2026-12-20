@@ -1,0 +1,15 @@
+{
+  "id": "inflation-adjuster",
+  "category": "calc",
+  "title": "قيمة المال عبر السنوات",
+  "description": "اعرف كم تساوي قيمة مبلغ اليوم بعد سنوات بسبب التضخم، أو كم كان يساوي قديمًا.",
+  "keywords": [
+    "تضخم",
+    "inflation",
+    "قيمة",
+    "مال"
+  ],
+  "icon": "calc",
+  "order": 3200,
+  "ready": true
+}

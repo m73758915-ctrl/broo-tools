@@ -1,0 +1,16 @@
+{
+  "id": "mask-sensitive",
+  "category": "text",
+  "title": "إخفاء بيانات حساسة",
+  "description": "أخفِ الإيميلات وأرقام الهواتف قبل مشاركة نص أو لقطة شاشة.",
+  "keywords": [
+    "إخفاء",
+    "خصوصية",
+    "mask",
+    "email",
+    "هاتف"
+  ],
+  "icon": "shield",
+  "order": 3090,
+  "ready": true
+}

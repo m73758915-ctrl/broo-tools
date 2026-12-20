@@ -1,0 +1,15 @@
+{
+  "id": "contrast-checker",
+  "category": "design",
+  "title": "فحص تباين الألوان",
+  "description": "تحقّق من نسبة التباين بين لونين ومدى مطابقتها لمعايير WCAG AA وAAA.",
+  "keywords": [
+    "تباين",
+    "contrast",
+    "ألوان",
+    "وصول"
+  ],
+  "icon": "palette",
+  "order": 3400,
+  "ready": true
+}

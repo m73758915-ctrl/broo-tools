@@ -1,0 +1,15 @@
+{
+  "id": "css-pattern",
+  "category": "design",
+  "title": "مولّد أنماط CSS",
+  "description": "ولّد خلفية بنمط متكرر (خطوط، نقاط، شبكة) بلونين وحجم تختاره.",
+  "keywords": [
+    "نمط",
+    "pattern",
+    "خلفية",
+    "css"
+  ],
+  "icon": "palette",
+  "order": 3470,
+  "ready": true
+}

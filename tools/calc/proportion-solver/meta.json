@@ -1,0 +1,15 @@
+{
+  "id": "proportion-solver",
+  "category": "calc",
+  "title": "حل التناسب",
+  "description": "أكمل التناسب: إذا كان أ/ب = ج/س، احسب القيمة الناقصة.",
+  "keywords": [
+    "تناسب",
+    "نسبة",
+    "proportion",
+    "مجهول"
+  ],
+  "icon": "calc",
+  "order": 3250,
+  "ready": true
+}

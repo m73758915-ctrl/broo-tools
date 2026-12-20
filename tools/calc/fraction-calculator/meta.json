@@ -1,0 +1,15 @@
+{
+  "id": "fraction-calculator",
+  "category": "calc",
+  "title": "حاسبة الكسور",
+  "description": "اجمع واطرح واضرب واقسم كسرين، وأخرِج الناتج مختصرًا وكعدد عشري.",
+  "keywords": [
+    "كسر",
+    "كسور",
+    "fraction",
+    "رياضيات"
+  ],
+  "icon": "calc",
+  "order": 3240,
+  "ready": true
+}

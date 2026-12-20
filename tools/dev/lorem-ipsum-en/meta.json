@@ -1,0 +1,14 @@
+{
+  "id": "lorem-ipsum-en",
+  "category": "dev",
+  "title": "نص لاتيني للتجربة",
+  "description": "ولّد نص Lorem Ipsum لاتينيًا للتجربة بتحديد عدد الفقرات.",
+  "keywords": [
+    "lorem",
+    "نص تجريبي",
+    "placeholder"
+  ],
+  "icon": "text",
+  "order": 3210,
+  "ready": true
+}

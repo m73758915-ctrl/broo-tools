@@ -1,0 +1,15 @@
+{
+  "id": "remove-numbers",
+  "category": "text",
+  "title": "حذف الأرقام من النص",
+  "description": "امسح كل الأرقام العربية والإنجليزية من النص، مع تنظيم المسافات.",
+  "keywords": [
+    "أرقام",
+    "حذف",
+    "numbers",
+    "remove"
+  ],
+  "icon": "text",
+  "order": 3080,
+  "ready": true
+}

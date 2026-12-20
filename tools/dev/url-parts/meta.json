@@ -1,0 +1,15 @@
+{
+  "id": "url-parts",
+  "category": "dev",
+  "title": "تفكيك رابط",
+  "description": "فكّك أي رابط إلى بروتوكول ونطاق ومنفذ ومسار ومعاملات، بشكل واضح.",
+  "keywords": [
+    "رابط",
+    "url",
+    "parse",
+    "تفكيك"
+  ],
+  "icon": "search",
+  "order": 3650,
+  "ready": true
+}

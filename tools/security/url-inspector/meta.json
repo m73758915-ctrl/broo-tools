@@ -1,0 +1,16 @@
+{
+  "id": "url-inspector",
+  "category": "security",
+  "title": "فحص رابط مشبوه",
+  "description": "حلّل رابطًا قبل فتحه: النطاق الحقيقي، عناوين IP، محارف مخادعة، وعلامات الخطر.",
+  "keywords": [
+    "رابط",
+    "تصيّد",
+    "phishing",
+    "أمان",
+    "url"
+  ],
+  "icon": "search",
+  "order": 3530,
+  "ready": true
+}

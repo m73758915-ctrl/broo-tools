@@ -1,0 +1,15 @@
+{
+  "id": "countdown-date",
+  "category": "calc",
+  "title": "كم بقي على تاريخ",
+  "description": "اعرف الأيام والأسابيع المتبقية على موعد أو مناسبة، أو كم مضى منها.",
+  "keywords": [
+    "عد تنازلي",
+    "countdown",
+    "موعد",
+    "أيام"
+  ],
+  "icon": "calc",
+  "order": 3280,
+  "ready": true
+}

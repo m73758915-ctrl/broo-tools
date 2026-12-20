@@ -1,0 +1,15 @@
+{
+  "id": "unicode-lookup",
+  "category": "dev",
+  "title": "معلومات محرف",
+  "description": "اعرف رمز يونيكود لكل حرف، وقيمته العشرية، وبايتات UTF-8، وكيانه في HTML.",
+  "keywords": [
+    "unicode",
+    "محرف",
+    "utf8",
+    "char"
+  ],
+  "icon": "code",
+  "order": 3190,
+  "ready": true
+}

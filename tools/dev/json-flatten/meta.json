@@ -1,0 +1,15 @@
+{
+  "id": "json-flatten",
+  "category": "dev",
+  "title": "تسطيح JSON",
+  "description": "حوّل JSON المتداخل إلى مسارات مسطّحة (a.b.0.c) والعكس.",
+  "keywords": [
+    "json",
+    "flatten",
+    "تسطيح",
+    "nested"
+  ],
+  "icon": "code",
+  "order": 3140,
+  "ready": true
+}

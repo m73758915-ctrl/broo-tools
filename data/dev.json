@@ -639,5 +639,271 @@
     "order": 1190,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "json-to-xml",
+    "title": "JSON إلى XML",
+    "description": "حوّل كائن JSON إلى مستند XML مرتب وواضح.",
+    "keywords": [
+      "json",
+      "xml",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 3110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "ini-to-json",
+    "title": "INI إلى JSON",
+    "description": "حوّل ملف إعدادات INI إلى JSON، مع تحويل الأرقام والقيم المنطقية.",
+    "keywords": [
+      "ini",
+      "json",
+      "config",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 3120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-to-query",
+    "title": "JSON إلى رابط استعلام",
+    "description": "حوّل كائن JSON إلى query string جاهزًا للّصق في رابط API.",
+    "keywords": [
+      "query",
+      "string",
+      "url",
+      "json"
+    ],
+    "icon": "code",
+    "order": 3130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-flatten",
+    "title": "تسطيح JSON",
+    "description": "حوّل JSON المتداخل إلى مسارات مسطّحة (a.b.0.c) والعكس.",
+    "keywords": [
+      "json",
+      "flatten",
+      "تسطيح",
+      "nested"
+    ],
+    "icon": "code",
+    "order": 3140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "crc32",
+    "title": "حساب CRC32",
+    "description": "احسب مجموع التحقق CRC32 لأي نص — مفيد للتحقق من سلامة البيانات.",
+    "keywords": [
+      "crc32",
+      "checksum",
+      "تحقق"
+    ],
+    "icon": "code",
+    "order": 3150,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "semver-check",
+    "title": "مقارنة إصدارات",
+    "description": "قارن رقمي إصدار (semver) واعرف الأحدث، وكم إصدار رئيسي/فرعي يفصل بينهما.",
+    "keywords": [
+      "إصدار",
+      "semver",
+      "version",
+      "مقارنة"
+    ],
+    "icon": "code",
+    "order": 3160,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "chmod-calc",
+    "title": "حاسبة صلاحيات الملفات",
+    "description": "حوّل بين 755 و rwxr-xr-x واعرف معنى كل صلاحية للمالك والمجموعة والآخرين.",
+    "keywords": [
+      "chmod",
+      "صلاحيات",
+      "permissions",
+      "linux"
+    ],
+    "icon": "lock",
+    "order": 3170,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "html-format",
+    "title": "تنسيق HTML",
+    "description": "رتّب كود HTML بمسافات بادئة واضحة ليصير قابلًا للقراءة.",
+    "keywords": [
+      "html",
+      "تنسيق",
+      "format",
+      "beautify"
+    ],
+    "icon": "code",
+    "order": 3180,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "unicode-lookup",
+    "title": "معلومات محرف",
+    "description": "اعرف رمز يونيكود لكل حرف، وقيمته العشرية، وبايتات UTF-8، وكيانه في HTML.",
+    "keywords": [
+      "unicode",
+      "محرف",
+      "utf8",
+      "char"
+    ],
+    "icon": "code",
+    "order": 3190,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "ascii-table",
+    "title": "جدول رموز ASCII",
+    "description": "جدول كامل لرموز ASCII من 0 إلى 127 مع الرمز والوصف، للرجوع السريع.",
+    "keywords": [
+      "ascii",
+      "جدول",
+      "رموز",
+      "table"
+    ],
+    "icon": "code",
+    "order": 3200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "lorem-ipsum-en",
+    "title": "نص لاتيني للتجربة",
+    "description": "ولّد نص Lorem Ipsum لاتينيًا للتجربة بتحديد عدد الفقرات.",
+    "keywords": [
+      "lorem",
+      "نص تجريبي",
+      "placeholder"
+    ],
+    "icon": "text",
+    "order": 3210,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "nanoid",
+    "title": "مولّد معرّفات عشوائية",
+    "description": "ولّد معرّفات قصيرة عشوائية آمنة (Nanoid) لاستخدامها في الكود أو قواعد البيانات.",
+    "keywords": [
+      "nanoid",
+      "id",
+      "عشوائي",
+      "مولّد"
+    ],
+    "icon": "bolt",
+    "order": 3220,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "regex-explain",
+    "title": "شرح تعبير نمطي",
+    "description": "فكّك أي regex إلى أجزائه: مجموعات، أصناف محارف، مكمّمات، ومراسٍ، بشرح عربي.",
+    "keywords": [
+      "regex",
+      "تعبير نمطي",
+      "شرح"
+    ],
+    "icon": "code",
+    "order": 3230,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "json-key-sort",
+    "title": "ترتيب مفاتيح JSON",
+    "description": "رتّب مفاتيح JSON أبجديًا (في كل المستويات) لتصبح الملفات قابلة للمقارنة.",
+    "keywords": [
+      "json",
+      "ترتيب",
+      "sort",
+      "keys"
+    ],
+    "icon": "code",
+    "order": 3640,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "url-parts",
+    "title": "تفكيك رابط",
+    "description": "فكّك أي رابط إلى بروتوكول ونطاق ومنفذ ومسار ومعاملات، بشكل واضح.",
+    "keywords": [
+      "رابط",
+      "url",
+      "parse",
+      "تفكيك"
+    ],
+    "icon": "search",
+    "order": 3650,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "html-entities",
+    "title": "ترميز HTML",
+    "description": "حوّل الرموز الخاصة إلى كيانات HTML آمنة، أو أعِدها نصًا عاديًا.",
+    "keywords": [
+      "html",
+      "entities",
+      "ترميز",
+      "escape"
+    ],
+    "icon": "code",
+    "order": 3660,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "csv-delimiter",
+    "title": "تغيير فاصل CSV",
+    "description": "بدّل فاصل ملف CSV بين الفاصلة والفاصلة المنقوطة والتاب والأنبوب.",
+    "keywords": [
+      "csv",
+      "فاصل",
+      "delimiter",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 3670,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "query-to-json",
+    "title": "معاملات الرابط إلى JSON",
+    "description": "حوّل معاملات رابط (query string) إلى كائن JSON مرتب.",
+    "keywords": [
+      "query",
+      "json",
+      "رابط",
+      "params"
+    ],
+    "icon": "code",
+    "order": 3680,
+    "ready": true,
+    "style": null
   }
 ]

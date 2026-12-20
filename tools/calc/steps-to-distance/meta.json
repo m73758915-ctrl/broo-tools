@@ -1,0 +1,15 @@
+{
+  "id": "steps-to-distance",
+  "category": "calc",
+  "title": "الخطوات إلى مسافة",
+  "description": "حوّل عدد خطواتك إلى كيلومترات وسعرات تقريبية حسب طولك.",
+  "keywords": [
+    "خطوات",
+    "مشي",
+    "مسافة",
+    "steps"
+  ],
+  "icon": "calc",
+  "order": 3320,
+  "ready": true
+}

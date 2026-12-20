@@ -1,0 +1,14 @@
+{
+  "id": "json-to-xml",
+  "category": "dev",
+  "title": "JSON إلى XML",
+  "description": "حوّل كائن JSON إلى مستند XML مرتب وواضح.",
+  "keywords": [
+    "json",
+    "xml",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 3110,
+  "ready": true
+}

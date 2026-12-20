@@ -1,0 +1,15 @@
+{
+  "id": "css-clip-path",
+  "category": "design",
+  "title": "قصّ العناصر CSS",
+  "description": "ولّد clip-path لأشكال جاهزة: سداسي، سهم، نجمة، دائرة أو مضلع مخصص.",
+  "keywords": [
+    "clip-path",
+    "قص",
+    "شكل",
+    "css"
+  ],
+  "icon": "palette",
+  "order": 3480,
+  "ready": true
+}

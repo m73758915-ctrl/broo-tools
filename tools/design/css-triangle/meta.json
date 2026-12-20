@@ -1,0 +1,15 @@
+{
+  "id": "css-triangle",
+  "category": "design",
+  "title": "مثلث CSS",
+  "description": "ولّد مثلثًا بـ CSS لأي اتجاه وحجم ولون، جاهزًا للنسخ.",
+  "keywords": [
+    "مثلث",
+    "css",
+    "سهم",
+    "triangle"
+  ],
+  "icon": "palette",
+  "order": 3430,
+  "ready": true
+}

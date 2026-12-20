@@ -1,0 +1,14 @@
+{
+  "id": "crc32",
+  "category": "dev",
+  "title": "حساب CRC32",
+  "description": "احسب مجموع التحقق CRC32 لأي نص — مفيد للتحقق من سلامة البيانات.",
+  "keywords": [
+    "crc32",
+    "checksum",
+    "تحقق"
+  ],
+  "icon": "code",
+  "order": 3150,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ascii-table",
+  "category": "dev",
+  "title": "جدول رموز ASCII",
+  "description": "جدول كامل لرموز ASCII من 0 إلى 127 مع الرمز والوصف، للرجوع السريع.",
+  "keywords": [
+    "ascii",
+    "جدول",
+    "رموز",
+    "table"
+  ],
+  "icon": "code",
+  "order": 3200,
+  "ready": true
+}

@@ -785,5 +785,261 @@
     "order": 1190,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "inflation-adjuster",
+    "title": "قيمة المال عبر السنوات",
+    "description": "اعرف كم تساوي قيمة مبلغ اليوم بعد سنوات بسبب التضخم، أو كم كان يساوي قديمًا.",
+    "keywords": [
+      "تضخم",
+      "inflation",
+      "قيمة",
+      "مال"
+    ],
+    "icon": "calc",
+    "order": 3200,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "roi-calculator",
+    "title": "حاسبة العائد على الاستثمار",
+    "description": "احسب الربح ونسبة العائد ROI وسنوية العائد على أي استثمار.",
+    "keywords": [
+      "عائد",
+      "roi",
+      "استثمار",
+      "ربح"
+    ],
+    "icon": "calc",
+    "order": 3210,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "break-even",
+    "title": "نقطة التعادل",
+    "description": "اعرف كم وحدة لازم تبيعها لتغطية التكاليف الثابتة والمتغيرة.",
+    "keywords": [
+      "تعادل",
+      "break even",
+      "مشروع",
+      "تكلفة"
+    ],
+    "icon": "calc",
+    "order": 3220,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "credit-card-payoff",
+    "title": "سداد بطاقة الائتمان",
+    "description": "اعرف كم شهرًا تحتاج لسداد رصيد البطاقة وكم فائدة ستدفع.",
+    "keywords": [
+      "بطاقة",
+      "ائتمان",
+      "سداد",
+      "فائدة"
+    ],
+    "icon": "calc",
+    "order": 3230,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "fraction-calculator",
+    "title": "حاسبة الكسور",
+    "description": "اجمع واطرح واضرب واقسم كسرين، وأخرِج الناتج مختصرًا وكعدد عشري.",
+    "keywords": [
+      "كسر",
+      "كسور",
+      "fraction",
+      "رياضيات"
+    ],
+    "icon": "calc",
+    "order": 3240,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "proportion-solver",
+    "title": "حل التناسب",
+    "description": "أكمل التناسب: إذا كان أ/ب = ج/س، احسب القيمة الناقصة.",
+    "keywords": [
+      "تناسب",
+      "نسبة",
+      "proportion",
+      "مجهول"
+    ],
+    "icon": "calc",
+    "order": 3250,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "hijri-date",
+    "title": "تحويل التاريخ الهجري",
+    "description": "حوّل بين التاريخ الميلادي والهجري (أم القرى) باليوم والشهر والسنة.",
+    "keywords": [
+      "هجري",
+      "ميلادي",
+      "تاريخ",
+      "hijri",
+      "أم القرى"
+    ],
+    "icon": "calc",
+    "order": 3260,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "week-number",
+    "title": "رقم الأسبوع في السنة",
+    "description": "اعرف رقم الأسبوع (ISO) لأي تاريخ، وبدايته ونهايته.",
+    "keywords": [
+      "أسبوع",
+      "week",
+      "تاريخ",
+      "iso"
+    ],
+    "icon": "calc",
+    "order": 3270,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "countdown-date",
+    "title": "كم بقي على تاريخ",
+    "description": "اعرف الأيام والأسابيع المتبقية على موعد أو مناسبة، أو كم مضى منها.",
+    "keywords": [
+      "عد تنازلي",
+      "countdown",
+      "موعد",
+      "أيام"
+    ],
+    "icon": "calc",
+    "order": 3280,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "ideal-weight",
+    "title": "الوزن المثالي",
+    "description": "احسب نطاق الوزن الصحي حسب طولك بمعادلات Devine وRobinson وMiller.",
+    "keywords": [
+      "وزن",
+      "مثالي",
+      "طول",
+      "صحة"
+    ],
+    "icon": "calc",
+    "order": 3290,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "body-fat-navy",
+    "title": "نسبة دهون الجسم",
+    "description": "احسب نسبة الدهون بمعادلة البحرية الأمريكية من محيط الخصر والرقبة والطول.",
+    "keywords": [
+      "دهون",
+      "جسم",
+      "body fat",
+      "لياقة"
+    ],
+    "icon": "calc",
+    "order": 3300,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "macro-split",
+    "title": "توزيع الماكروز",
+    "description": "وزّع سعراتك اليومية على البروتين والكارب والدهون حسب هدفك.",
+    "keywords": [
+      "ماكروز",
+      "بروتين",
+      "كارب",
+      "سعرات"
+    ],
+    "icon": "calc",
+    "order": 3310,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "steps-to-distance",
+    "title": "الخطوات إلى مسافة",
+    "description": "حوّل عدد خطواتك إلى كيلومترات وسعرات تقريبية حسب طولك.",
+    "keywords": [
+      "خطوات",
+      "مشي",
+      "مسافة",
+      "steps"
+    ],
+    "icon": "calc",
+    "order": 3320,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "pace-calculator",
+    "title": "حاسبة سرعة الجري",
+    "description": "احسب سرعتك أو وتيرتك لكل كيلومتر من المسافة والزمن.",
+    "keywords": [
+      "جري",
+      "سرعة",
+      "وتيرة",
+      "pace"
+    ],
+    "icon": "calc",
+    "order": 3330,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "one-rep-max",
+    "title": "أقصى رفعة (1RM)",
+    "description": "قدّر أقصى وزن ترفعه مرة واحدة من وزن وعدد تكرارات.",
+    "keywords": [
+      "رياضة",
+      "حديد",
+      "1rm",
+      "قوة"
+    ],
+    "icon": "calc",
+    "order": 3340,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "unit-price",
+    "title": "مقارنة سعر الوحدة",
+    "description": "أيّ عرض أوفر؟ قارن سعر كل 100 غرام أو كل لتر بين منتجين.",
+    "keywords": [
+      "سعر",
+      "وحدة",
+      "مقارنة",
+      "توفير"
+    ],
+    "icon": "calc",
+    "order": 3350,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "split-bill",
+    "title": "تقسيم الفاتورة",
+    "description": "اقسم فاتورة على عدد الأشخاص مع البقشيش، واعرف نصيب كل واحد.",
+    "keywords": [
+      "فاتورة",
+      "تقسيم",
+      "بقشيش",
+      "bill"
+    ],
+    "icon": "calc",
+    "order": 3360,
+    "ready": true,
+    "style": null
   }
 ]

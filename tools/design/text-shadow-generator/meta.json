@@ -1,0 +1,15 @@
+{
+  "id": "text-shadow-generator",
+  "category": "design",
+  "title": "مولّد ظل النص",
+  "description": "اصنع ظلًا أنيقًا للنص واضبط الإزاحة والتمويه واللون، وانسخ كود CSS.",
+  "keywords": [
+    "ظل",
+    "نص",
+    "css",
+    "text shadow"
+  ],
+  "icon": "palette",
+  "order": 3420,
+  "ready": true
+}

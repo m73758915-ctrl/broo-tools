@@ -1,0 +1,15 @@
+{
+  "id": "html-entities",
+  "category": "dev",
+  "title": "ترميز HTML",
+  "description": "حوّل الرموز الخاصة إلى كيانات HTML آمنة، أو أعِدها نصًا عاديًا.",
+  "keywords": [
+    "html",
+    "entities",
+    "ترميز",
+    "escape"
+  ],
+  "icon": "code",
+  "order": 3660,
+  "ready": true
+}

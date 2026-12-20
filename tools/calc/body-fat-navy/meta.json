@@ -1,0 +1,15 @@
+{
+  "id": "body-fat-navy",
+  "category": "calc",
+  "title": "نسبة دهون الجسم",
+  "description": "احسب نسبة الدهون بمعادلة البحرية الأمريكية من محيط الخصر والرقبة والطول.",
+  "keywords": [
+    "دهون",
+    "جسم",
+    "body fat",
+    "لياقة"
+  ],
+  "icon": "calc",
+  "order": 3300,
+  "ready": true
+}

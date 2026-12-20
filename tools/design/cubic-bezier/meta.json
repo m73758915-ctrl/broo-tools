@@ -1,0 +1,15 @@
+{
+  "id": "cubic-bezier",
+  "category": "design",
+  "title": "منحنى الحركة",
+  "description": "اصنع منحنى تسارع (cubic-bezier) لحركة ناعمة، مع وصف طبيعتها.",
+  "keywords": [
+    "حركة",
+    "animation",
+    "bezier",
+    "easing"
+  ],
+  "icon": "sparkle",
+  "order": 3440,
+  "ready": true
+}

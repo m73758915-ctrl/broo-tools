@@ -899,5 +899,231 @@
     "order": 1240,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "remove-urls",
+    "title": "حذف الروابط من النص",
+    "description": "امسح كل الروابط من النص ليبقى الكلام نظيفًا جاهزًا للنشر.",
+    "keywords": [
+      "روابط",
+      "حذف",
+      "url",
+      "links"
+    ],
+    "icon": "text",
+    "order": 3000,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-urls",
+    "title": "استخراج الروابط",
+    "description": "اجمع كل الروابط الموجودة في نص طويل، بدون تكرار، في قائمة واحدة.",
+    "keywords": [
+      "روابط",
+      "استخراج",
+      "url",
+      "extract"
+    ],
+    "icon": "text",
+    "order": 3010,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "markdown-to-html",
+    "title": "ماركداون إلى HTML",
+    "description": "حوّل نص ماركداون (عناوين، قوائم، عريض، روابط) إلى HTML جاهز للّصق.",
+    "keywords": [
+      "ماركداون",
+      "html",
+      "markdown",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 3020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "html-to-markdown",
+    "title": "HTML إلى ماركداون",
+    "description": "حوّل صفحة HTML إلى نص ماركداون مرتب: عناوين، قوائم، روابط وتنسيق.",
+    "keywords": [
+      "html",
+      "ماركداون",
+      "markdown",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 3030,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "unicode-escape",
+    "title": "ترميز يونيكود",
+    "description": "حوّل الحروف العربية وغير اللاتينية إلى رموز \\u، أو أعِدها نصًا مقروءًا.",
+    "keywords": [
+      "يونيكود",
+      "unicode",
+      "escape",
+      "ترميز"
+    ],
+    "icon": "code",
+    "order": 3040,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "markdown-table-to-csv",
+    "title": "جدول ماركداون إلى CSV",
+    "description": "خذ جدول ماركداون وأخرجه CSV جاهزًا لإكسل أو Google Sheets.",
+    "keywords": [
+      "جدول",
+      "csv",
+      "markdown",
+      "ماركداون"
+    ],
+    "icon": "text",
+    "order": 3050,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "keyboard-layout-fix",
+    "title": "إصلاح لغة لوحة المفاتيح",
+    "description": "كتبت بالإنجليزي ولوحة المفاتيح عربية (أو العكس)؟ حوّل النص إلى ما كنت تقصده.",
+    "keywords": [
+      "لوحة",
+      "مفاتيح",
+      "keyboard",
+      "layout",
+      "عربي"
+    ],
+    "icon": "text",
+    "order": 3060,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "transliterate-arabic",
+    "title": "نقل العربية بحروف لاتينية",
+    "description": "اكتب الأسماء العربية بحروف لاتينية (نقل صوتي) للأوراق والتأشيرات والحجوزات.",
+    "keywords": [
+      "نقل",
+      "transliterate",
+      "أسماء",
+      "لاتيني"
+    ],
+    "icon": "text",
+    "order": 3070,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-numbers",
+    "title": "حذف الأرقام من النص",
+    "description": "امسح كل الأرقام العربية والإنجليزية من النص، مع تنظيم المسافات.",
+    "keywords": [
+      "أرقام",
+      "حذف",
+      "numbers",
+      "remove"
+    ],
+    "icon": "text",
+    "order": 3080,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "mask-sensitive",
+    "title": "إخفاء بيانات حساسة",
+    "description": "أخفِ الإيميلات وأرقام الهواتف قبل مشاركة نص أو لقطة شاشة.",
+    "keywords": [
+      "إخفاء",
+      "خصوصية",
+      "mask",
+      "email",
+      "هاتف"
+    ],
+    "icon": "shield",
+    "order": 3090,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sort-paragraphs",
+    "title": "ترتيب الفقرات أبجديًا",
+    "description": "رتّب فقرات نص طويل أبجديًا حسب أول حرف، مع إبقاء كل فقرة كاملة.",
+    "keywords": [
+      "فقرات",
+      "ترتيب",
+      "sort",
+      "paragraphs"
+    ],
+    "icon": "text",
+    "order": 3100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-dates",
+    "title": "استخراج التواريخ من نص",
+    "description": "اسحب كل التواريخ من نص طويل وحوّلها إلى صيغة موحّدة سنة-شهر-يوم.",
+    "keywords": [
+      "تواريخ",
+      "استخراج",
+      "dates"
+    ],
+    "icon": "text",
+    "order": 3600,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "extract-amounts",
+    "title": "استخراج المبالغ",
+    "description": "اجمع كل المبالغ المالية من نص أو فاتورة، مع العملة إن ذُكرت.",
+    "keywords": [
+      "مبالغ",
+      "أرقام",
+      "مال",
+      "فاتورة"
+    ],
+    "icon": "text",
+    "order": 3610,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-to-columns",
+    "title": "تقسيم النص إلى أعمدة",
+    "description": "قسّم كل سطر إلى أعمدة بفاصل تختاره، وأخرجه جاهزًا للّصق في جدول.",
+    "keywords": [
+      "أعمدة",
+      "تقسيم",
+      "columns",
+      "csv"
+    ],
+    "icon": "text",
+    "order": 3620,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sort-by-length",
+    "title": "ترتيب الأسطر حسب الطول",
+    "description": "رتّب أسطر النص من الأقصر إلى الأطول أو العكس — مفيد لتنظيف القوائم.",
+    "keywords": [
+      "ترتيب",
+      "طول",
+      "أسطر",
+      "sort"
+    ],
+    "icon": "text",
+    "order": 3630,
+    "ready": true,
+    "style": null
   }
 ]

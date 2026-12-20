@@ -1,0 +1,15 @@
+{
+  "id": "css-filter",
+  "category": "design",
+  "title": "مولّد فلاتر CSS",
+  "description": "اصنع فلترًا للصور بـ CSS: سطوع، تباين، تشبّع، تمويه وتدوير لون.",
+  "keywords": [
+    "فلتر",
+    "filter",
+    "css",
+    "صور"
+  ],
+  "icon": "palette",
+  "order": 3460,
+  "ready": true
+}

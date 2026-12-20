@@ -1,0 +1,15 @@
+{
+  "id": "svg-blob",
+  "category": "design",
+  "title": "مولّد أشكال SVG",
+  "description": "ولّد شكلًا عضويًا (Blob) بصيغة SVG لاستخدامه خلفية أو زخرفة.",
+  "keywords": [
+    "svg",
+    "شكل",
+    "blob",
+    "زخرفة"
+  ],
+  "icon": "palette",
+  "order": 3450,
+  "ready": true
+}

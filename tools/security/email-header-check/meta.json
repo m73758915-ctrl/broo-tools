@@ -1,0 +1,16 @@
+{
+  "id": "email-header-check",
+  "category": "security",
+  "title": "فحص ترويسات بريد",
+  "description": "الصق ترويسات رسالة مشبوهة واعرف نتيجة SPF وDKIM وDMARC ومن أين أُرسلت فعلًا.",
+  "keywords": [
+    "بريد",
+    "spf",
+    "dkim",
+    "dmarc",
+    "تصيّد"
+  ],
+  "icon": "shield",
+  "order": 3540,
+  "ready": true
+}

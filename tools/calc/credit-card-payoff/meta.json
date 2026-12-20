@@ -1,0 +1,15 @@
+{
+  "id": "credit-card-payoff",
+  "category": "calc",
+  "title": "سداد بطاقة الائتمان",
+  "description": "اعرف كم شهرًا تحتاج لسداد رصيد البطاقة وكم فائدة ستدفع.",
+  "keywords": [
+    "بطاقة",
+    "ائتمان",
+    "سداد",
+    "فائدة"
+  ],
+  "icon": "calc",
+  "order": 3230,
+  "ready": true
+}

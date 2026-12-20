@@ -1,0 +1,15 @@
+{
+  "id": "json-key-sort",
+  "category": "dev",
+  "title": "ترتيب مفاتيح JSON",
+  "description": "رتّب مفاتيح JSON أبجديًا (في كل المستويات) لتصبح الملفات قابلة للمقارنة.",
+  "keywords": [
+    "json",
+    "ترتيب",
+    "sort",
+    "keys"
+  ],
+  "icon": "code",
+  "order": 3640,
+  "ready": true
+}

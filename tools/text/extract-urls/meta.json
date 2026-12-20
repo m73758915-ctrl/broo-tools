@@ -1,0 +1,15 @@
+{
+  "id": "extract-urls",
+  "category": "text",
+  "title": "استخراج الروابط",
+  "description": "اجمع كل الروابط الموجودة في نص طويل، بدون تكرار، في قائمة واحدة.",
+  "keywords": [
+    "روابط",
+    "استخراج",
+    "url",
+    "extract"
+  ],
+  "icon": "text",
+  "order": 3010,
+  "ready": true
+}

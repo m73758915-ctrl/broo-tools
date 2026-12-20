@@ -1,0 +1,15 @@
+{
+  "id": "transliterate-arabic",
+  "category": "text",
+  "title": "نقل العربية بحروف لاتينية",
+  "description": "اكتب الأسماء العربية بحروف لاتينية (نقل صوتي) للأوراق والتأشيرات والحجوزات.",
+  "keywords": [
+    "نقل",
+    "transliterate",
+    "أسماء",
+    "لاتيني"
+  ],
+  "icon": "text",
+  "order": 3070,
+  "ready": true
+}

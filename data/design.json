@@ -134,5 +134,140 @@
     "order": 100,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "contrast-checker",
+    "title": "فحص تباين الألوان",
+    "description": "تحقّق من نسبة التباين بين لونين ومدى مطابقتها لمعايير WCAG AA وAAA.",
+    "keywords": [
+      "تباين",
+      "contrast",
+      "ألوان",
+      "وصول"
+    ],
+    "icon": "palette",
+    "order": 3400,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "neumorphism-generator",
+    "title": "مولّد نيومورفيزم",
+    "description": "ولّد كود CSS لتأثير الأزرار البارزة والغائرة بنعومة (Neumorphism).",
+    "keywords": [
+      "نيومورفيزم",
+      "css",
+      "ظل",
+      "neumorphism"
+    ],
+    "icon": "palette",
+    "order": 3410,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-shadow-generator",
+    "title": "مولّد ظل النص",
+    "description": "اصنع ظلًا أنيقًا للنص واضبط الإزاحة والتمويه واللون، وانسخ كود CSS.",
+    "keywords": [
+      "ظل",
+      "نص",
+      "css",
+      "text shadow"
+    ],
+    "icon": "palette",
+    "order": 3420,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-triangle",
+    "title": "مثلث CSS",
+    "description": "ولّد مثلثًا بـ CSS لأي اتجاه وحجم ولون، جاهزًا للنسخ.",
+    "keywords": [
+      "مثلث",
+      "css",
+      "سهم",
+      "triangle"
+    ],
+    "icon": "palette",
+    "order": 3430,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "cubic-bezier",
+    "title": "منحنى الحركة",
+    "description": "اصنع منحنى تسارع (cubic-bezier) لحركة ناعمة، مع وصف طبيعتها.",
+    "keywords": [
+      "حركة",
+      "animation",
+      "bezier",
+      "easing"
+    ],
+    "icon": "sparkle",
+    "order": 3440,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "svg-blob",
+    "title": "مولّد أشكال SVG",
+    "description": "ولّد شكلًا عضويًا (Blob) بصيغة SVG لاستخدامه خلفية أو زخرفة.",
+    "keywords": [
+      "svg",
+      "شكل",
+      "blob",
+      "زخرفة"
+    ],
+    "icon": "palette",
+    "order": 3450,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-filter",
+    "title": "مولّد فلاتر CSS",
+    "description": "اصنع فلترًا للصور بـ CSS: سطوع، تباين، تشبّع، تمويه وتدوير لون.",
+    "keywords": [
+      "فلتر",
+      "filter",
+      "css",
+      "صور"
+    ],
+    "icon": "palette",
+    "order": 3460,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-pattern",
+    "title": "مولّد أنماط CSS",
+    "description": "ولّد خلفية بنمط متكرر (خطوط، نقاط، شبكة) بلونين وحجم تختاره.",
+    "keywords": [
+      "نمط",
+      "pattern",
+      "خلفية",
+      "css"
+    ],
+    "icon": "palette",
+    "order": 3470,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-clip-path",
+    "title": "قصّ العناصر CSS",
+    "description": "ولّد clip-path لأشكال جاهزة: سداسي، سهم، نجمة، دائرة أو مضلع مخصص.",
+    "keywords": [
+      "clip-path",
+      "قص",
+      "شكل",
+      "css"
+    ],
+    "icon": "palette",
+    "order": 3480,
+    "ready": true,
+    "style": null
   }
 ]

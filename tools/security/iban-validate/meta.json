@@ -1,0 +1,15 @@
+{
+  "id": "iban-validate",
+  "category": "security",
+  "title": "تحقّق من IBAN",
+  "description": "تحقّق من صحة رقم حساب دولي IBAN بقاعدة mod-97 واعرف بلده.",
+  "keywords": [
+    "iban",
+    "حساب",
+    "بنك",
+    "تحقق"
+  ],
+  "icon": "shield",
+  "order": 3510,
+  "ready": true
+}

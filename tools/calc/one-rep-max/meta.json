@@ -1,0 +1,15 @@
+{
+  "id": "one-rep-max",
+  "category": "calc",
+  "title": "أقصى رفعة (1RM)",
+  "description": "قدّر أقصى وزن ترفعه مرة واحدة من وزن وعدد تكرارات.",
+  "keywords": [
+    "رياضة",
+    "حديد",
+    "1rm",
+    "قوة"
+  ],
+  "icon": "calc",
+  "order": 3340,
+  "ready": true
+}

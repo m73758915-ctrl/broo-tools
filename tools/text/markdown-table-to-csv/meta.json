@@ -1,0 +1,15 @@
+{
+  "id": "markdown-table-to-csv",
+  "category": "text",
+  "title": "جدول ماركداون إلى CSV",
+  "description": "خذ جدول ماركداون وأخرجه CSV جاهزًا لإكسل أو Google Sheets.",
+  "keywords": [
+    "جدول",
+    "csv",
+    "markdown",
+    "ماركداون"
+  ],
+  "icon": "text",
+  "order": 3050,
+  "ready": true
+}

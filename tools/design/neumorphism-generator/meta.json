@@ -1,0 +1,15 @@
+{
+  "id": "neumorphism-generator",
+  "category": "design",
+  "title": "مولّد نيومورفيزم",
+  "description": "ولّد كود CSS لتأثير الأزرار البارزة والغائرة بنعومة (Neumorphism).",
+  "keywords": [
+    "نيومورفيزم",
+    "css",
+    "ظل",
+    "neumorphism"
+  ],
+  "icon": "palette",
+  "order": 3410,
+  "ready": true
+}

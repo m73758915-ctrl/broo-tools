@@ -1,0 +1,15 @@
+{
+  "id": "pace-calculator",
+  "category": "calc",
+  "title": "حاسبة سرعة الجري",
+  "description": "احسب سرعتك أو وتيرتك لكل كيلومتر من المسافة والزمن.",
+  "keywords": [
+    "جري",
+    "سرعة",
+    "وتيرة",
+    "pace"
+  ],
+  "icon": "calc",
+  "order": 3330,
+  "ready": true
+}

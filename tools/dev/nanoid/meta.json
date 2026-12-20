@@ -1,0 +1,15 @@
+{
+  "id": "nanoid",
+  "category": "dev",
+  "title": "مولّد معرّفات عشوائية",
+  "description": "ولّد معرّفات قصيرة عشوائية آمنة (Nanoid) لاستخدامها في الكود أو قواعد البيانات.",
+  "keywords": [
+    "nanoid",
+    "id",
+    "عشوائي",
+    "مولّد"
+  ],
+  "icon": "bolt",
+  "order": 3220,
+  "ready": true
+}

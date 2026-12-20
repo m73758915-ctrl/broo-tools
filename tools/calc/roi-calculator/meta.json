@@ -1,0 +1,15 @@
+{
+  "id": "roi-calculator",
+  "category": "calc",
+  "title": "حاسبة العائد على الاستثمار",
+  "description": "احسب الربح ونسبة العائد ROI وسنوية العائد على أي استثمار.",
+  "keywords": [
+    "عائد",
+    "roi",
+    "استثمار",
+    "ربح"
+  ],
+  "icon": "calc",
+  "order": 3210,
+  "ready": true
+}

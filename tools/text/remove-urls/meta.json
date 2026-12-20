@@ -1,0 +1,15 @@
+{
+  "id": "remove-urls",
+  "category": "text",
+  "title": "حذف الروابط من النص",
+  "description": "امسح كل الروابط من النص ليبقى الكلام نظيفًا جاهزًا للنشر.",
+  "keywords": [
+    "روابط",
+    "حذف",
+    "url",
+    "links"
+  ],
+  "icon": "text",
+  "order": 3000,
+  "ready": true
+}

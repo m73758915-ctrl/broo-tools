@@ -1,0 +1,15 @@
+{
+  "id": "query-to-json",
+  "category": "dev",
+  "title": "معاملات الرابط إلى JSON",
+  "description": "حوّل معاملات رابط (query string) إلى كائن JSON مرتب.",
+  "keywords": [
+    "query",
+    "json",
+    "رابط",
+    "params"
+  ],
+  "icon": "code",
+  "order": 3680,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "html-to-markdown",
+  "category": "text",
+  "title": "HTML إلى ماركداون",
+  "description": "حوّل صفحة HTML إلى نص ماركداون مرتب: عناوين، قوائم، روابط وتنسيق.",
+  "keywords": [
+    "html",
+    "ماركداون",
+    "markdown",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 3030,
+  "ready": true
+}

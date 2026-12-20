@@ -1,0 +1,15 @@
+{
+  "id": "json-to-query",
+  "category": "dev",
+  "title": "JSON إلى رابط استعلام",
+  "description": "حوّل كائن JSON إلى query string جاهزًا للّصق في رابط API.",
+  "keywords": [
+    "query",
+    "string",
+    "url",
+    "json"
+  ],
+  "icon": "code",
+  "order": 3130,
+  "ready": true
+}

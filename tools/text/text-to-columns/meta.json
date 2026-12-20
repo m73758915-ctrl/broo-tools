@@ -1,0 +1,15 @@
+{
+  "id": "text-to-columns",
+  "category": "text",
+  "title": "تقسيم النص إلى أعمدة",
+  "description": "قسّم كل سطر إلى أعمدة بفاصل تختاره، وأخرجه جاهزًا للّصق في جدول.",
+  "keywords": [
+    "أعمدة",
+    "تقسيم",
+    "columns",
+    "csv"
+  ],
+  "icon": "text",
+  "order": 3620,
+  "ready": true
+}

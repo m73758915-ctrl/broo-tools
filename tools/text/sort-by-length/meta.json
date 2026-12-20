@@ -1,0 +1,15 @@
+{
+  "id": "sort-by-length",
+  "category": "text",
+  "title": "ترتيب الأسطر حسب الطول",
+  "description": "رتّب أسطر النص من الأقصر إلى الأطول أو العكس — مفيد لتنظيف القوائم.",
+  "keywords": [
+    "ترتيب",
+    "طول",
+    "أسطر",
+    "sort"
+  ],
+  "icon": "text",
+  "order": 3630,
+  "ready": true
+}

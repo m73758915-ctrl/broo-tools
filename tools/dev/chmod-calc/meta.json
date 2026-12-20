@@ -1,0 +1,15 @@
+{
+  "id": "chmod-calc",
+  "category": "dev",
+  "title": "حاسبة صلاحيات الملفات",
+  "description": "حوّل بين 755 و rwxr-xr-x واعرف معنى كل صلاحية للمالك والمجموعة والآخرين.",
+  "keywords": [
+    "chmod",
+    "صلاحيات",
+    "permissions",
+    "linux"
+  ],
+  "icon": "lock",
+  "order": 3170,
+  "ready": true
+}

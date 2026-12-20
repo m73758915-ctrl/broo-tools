@@ -1,0 +1,15 @@
+{
+  "id": "split-bill",
+  "category": "calc",
+  "title": "تقسيم الفاتورة",
+  "description": "اقسم فاتورة على عدد الأشخاص مع البقشيش، واعرف نصيب كل واحد.",
+  "keywords": [
+    "فاتورة",
+    "تقسيم",
+    "بقشيش",
+    "bill"
+  ],
+  "icon": "calc",
+  "order": 3360,
+  "ready": true
+}

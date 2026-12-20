@@ -1,0 +1,15 @@
+{
+  "id": "ini-to-json",
+  "category": "dev",
+  "title": "INI إلى JSON",
+  "description": "حوّل ملف إعدادات INI إلى JSON، مع تحويل الأرقام والقيم المنطقية.",
+  "keywords": [
+    "ini",
+    "json",
+    "config",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 3120,
+  "ready": true
+}

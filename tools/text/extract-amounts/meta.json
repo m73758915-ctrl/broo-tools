@@ -1,0 +1,15 @@
+{
+  "id": "extract-amounts",
+  "category": "text",
+  "title": "استخراج المبالغ",
+  "description": "اجمع كل المبالغ المالية من نص أو فاتورة، مع العملة إن ذُكرت.",
+  "keywords": [
+    "مبالغ",
+    "أرقام",
+    "مال",
+    "فاتورة"
+  ],
+  "icon": "text",
+  "order": 3610,
+  "ready": true
+}

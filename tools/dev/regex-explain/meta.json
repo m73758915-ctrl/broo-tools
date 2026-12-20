@@ -1,0 +1,14 @@
+{
+  "id": "regex-explain",
+  "category": "dev",
+  "title": "شرح تعبير نمطي",
+  "description": "فكّك أي regex إلى أجزائه: مجموعات، أصناف محارف، مكمّمات، ومراسٍ، بشرح عربي.",
+  "keywords": [
+    "regex",
+    "تعبير نمطي",
+    "شرح"
+  ],
+  "icon": "code",
+  "order": 3230,
+  "ready": true
+}
