@@ -1,0 +1,15 @@
+{
+  "id": "multi-shadow",
+  "category": "design",
+  "title": "ظل متعدد الطبقات",
+  "description": "ابنِ ظلًا واقعيًا من عدة طبقات (box-shadow) بدل طبقة واحدة.",
+  "keywords": [
+    "ظل",
+    "طبقات",
+    "shadow",
+    "عمق"
+  ],
+  "icon": "palette",
+  "order": 3930,
+  "ready": true
+}

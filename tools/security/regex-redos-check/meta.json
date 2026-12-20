@@ -1,0 +1,16 @@
+{
+  "id": "regex-redos-check",
+  "category": "security",
+  "title": "فحص تعبير نمطي خطِر",
+  "description": "اكتشف الأنماط التي قد تسبب تعليقًا (ReDoS) مثل التداخل والتكرار المفتوح.",
+  "keywords": [
+    "regex",
+    "redos",
+    "أداء",
+    "أمان"
+  ],
+  "icon": "shield",
+  "order": 4060,
+  "ready": true,
+  "out": "list"
+}

@@ -187,5 +187,157 @@
   },
   "email-header-check": {
     "h": "Authentication-Results: mx.google.com; spf=fail; dkim=none; dmarc=fail\nFrom: bank@secure-example.tk\nReply-To: other@mail.ru"
-  }
+  },
+  "installment-plan": {
+    "amount": "12000",
+    "rate": "6",
+    "months": "24"
+  },
+  "attendance-percent": {
+    "total": "48",
+    "absent": "5",
+    "limit": "25"
+  },
+  "thermal-load": {
+    "l": "5",
+    "w": "4",
+    "h": "3",
+    "sun": "2",
+    "people": "2"
+  },
+  "bedtime-calculator": {
+    "wake": "07:00",
+    "fall": "15"
+  },
+  "paint-calculator": {
+    "l": "5",
+    "w": "4",
+    "h": "3",
+    "coats": "2",
+    "doors": "1"
+  },
+  "tiles-calculator": {
+    "area": "24",
+    "tw": "60",
+    "th": "60",
+    "waste": "10"
+  },
+  "concrete-volume": {
+    "l": "6",
+    "w": "5",
+    "t": "15"
+  },
+  "salary-raise": {
+    "salary": "3000",
+    "raise": "10",
+    "inflation": "4"
+  },
+  "loan-affordability": {
+    "income": "4000",
+    "debts": "500",
+    "ratio": "35",
+    "rate": "5",
+    "years": "10"
+  },
+  "invoice-total": {
+    "amount": "1000",
+    "vat": "17",
+    "discount": "5"
+  },
+  "heart-rate-zones": {
+    "age": "22",
+    "rest": "65"
+  },
+  "calorie-burn": {
+    "kg": "70",
+    "min": "45",
+    "act": "مشي"
+  },
+  "gradient-text": {
+    "c1": "#35e6c4",
+    "c2": "#e9c98b",
+    "angle": "90"
+  },
+  "multi-shadow": {
+    "color": "rgba(0,0,0,.25)",
+    "layers": "3",
+    "offset": "4"
+  },
+  "type-scale": {
+    "base": "16",
+    "ratio": "1.25",
+    "steps": "6"
+  },
+  "mesh-gradient": {
+    "c1": "#16b697",
+    "c2": "#0b1a17",
+    "c3": "#e9c98b",
+    "seed": "3"
+  },
+  "css-transform": {
+    "scale": "1.1",
+    "rotate": "5",
+    "x": "10",
+    "y": "-4",
+    "skew": "0"
+  },
+  "flex-playground": {
+    "dir": "row",
+    "justify": "center",
+    "align": "center",
+    "gap": "12",
+    "wrap": "1"
+  },
+  "keyframes-generator": {
+    "kind": "ظهور",
+    "dur": "600"
+  },
+  "svg-icon": {
+    "shape": "دائرة",
+    "size": "32",
+    "color": "#35e6c4",
+    "stroke": "2"
+  },
+  "divider-wave": {
+    "width": "1440",
+    "height": "80",
+    "waves": "3",
+    "color": "#0b1a17"
+  },
+  "api-key-generator": {
+    "len": "32",
+    "prefix": "sk_",
+    "count": "3"
+  },
+  "hmac-generator": {
+    "msg": "{\"event\":\"paid\"}",
+    "key": "secret"
+  },
+  "toml-to-json": "[package]\nname = \"adawat\"\nversion = \"1.0.0\"\n\n[deps]\nserde = \"1\"",
+  "base32": "JBSWY3DP",
+  "uuid-v7": "3",
+  "yaml-to-csv": "- name: أحمد\n  age: 30\n- name: سارة\n  age: 25",
+  "html-to-jsx": "<div class=\"card\"><label for=\"x\">اسم</label><img src=\"a.png\"><input type=\"text\"></div>",
+  "glob-test": "src/**/*.js\nsrc/app/main.js",
+  "add-bullets": "أول بند\nثاني بند\nثالث بند",
+  "remove-bullets": "1. أول بند\n- ثاني بند\n• ثالث بند",
+  "split-by-keyword": "أحمد - 30\nسارة - 25\n---\nجبل - 40",
+  "arabic-numerals": "1234567",
+  "text-to-html-list": "أول عنصر\nثاني عنصر",
+  "line-numbers-reset": "أول سطر\nثاني سطر\nثالث سطر",
+  "totp-generator": {
+    "secret": "JBSWY3DPEHPK3PXP"
+  },
+  "passphrase-strength": {
+    "p": "بحر-قمر-مفتاح-91"
+  },
+  "savings-compare": {
+    "m1": "500",
+    "r1": "3",
+    "m2": "400",
+    "r2": "6",
+    "years": "10"
+  },
+  "sql-risk-scan": "SELECT * FROM users WHERE id = ' + id + '",
+  "regex-redos-check": "(a+)+$"
 }

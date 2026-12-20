@@ -1,0 +1,16 @@
+{
+  "id": "remove-bullets",
+  "category": "text",
+  "title": "حذف نقاط القائمة",
+  "description": "احذف النقاط والأرقام والرموز من بداية كل سطر ليبقى النص خامًا.",
+  "keywords": [
+    "نقاط",
+    "حذف",
+    "bullets",
+    "تنظيف"
+  ],
+  "icon": "text",
+  "order": 4100,
+  "ready": true,
+  "out": "list"
+}

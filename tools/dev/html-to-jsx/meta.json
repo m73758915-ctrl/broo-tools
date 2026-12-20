@@ -1,0 +1,16 @@
+{
+  "id": "html-to-jsx",
+  "category": "dev",
+  "title": "HTML إلى JSX",
+  "description": "حوّل كود HTML إلى JSX لمشاريع React: class→className، وإغلاق الوسوم.",
+  "keywords": [
+    "html",
+    "jsx",
+    "react",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 4070,
+  "ready": true,
+  "out": "code"
+}

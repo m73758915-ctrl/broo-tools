@@ -1,0 +1,16 @@
+{
+  "id": "uuid-v7",
+  "category": "dev",
+  "title": "مولّد UUID v7",
+  "description": "ولّد معرّفات UUIDv7 مرتبة زمنيًا (الأحدث للإنتاج وقواعد البيانات).",
+  "keywords": [
+    "uuid",
+    "v7",
+    "معرّف",
+    "مولّد"
+  ],
+  "icon": "bolt",
+  "order": 4050,
+  "ready": true,
+  "out": "value"
+}

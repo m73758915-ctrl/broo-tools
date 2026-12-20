@@ -1,0 +1,15 @@
+{
+  "id": "concrete-volume",
+  "category": "calc",
+  "title": "كمية الخرسانة",
+  "description": "احسب حجم الخرسانة اللازمة لصب سقف أو أعمدة وعدد أكياس الإسمنت.",
+  "keywords": [
+    "خرسانة",
+    "إسمنت",
+    "صب",
+    "بناء"
+  ],
+  "icon": "calc",
+  "order": 3860,
+  "ready": true
+}

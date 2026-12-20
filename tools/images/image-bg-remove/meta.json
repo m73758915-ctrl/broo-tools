@@ -1,0 +1,15 @@
+{
+  "id": "image-bg-remove",
+  "category": "images",
+  "title": "إزالة خلفية بلون",
+  "description": "اجعل لون الخلفية شفافًا: اختر اللون والسماحية، وأخرِج PNG شفافًا.",
+  "keywords": [
+    "خلفية",
+    "شفاف",
+    "إزالة",
+    "background"
+  ],
+  "icon": "image",
+  "order": 2150,
+  "ready": true
+}

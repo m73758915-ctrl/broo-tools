@@ -1,0 +1,16 @@
+{
+  "id": "text-to-html-list",
+  "category": "text",
+  "title": "الأسطر إلى قائمة HTML",
+  "description": "حوّل كل سطر إلى عنصر <li> داخل قائمة HTML جاهزة للّصق.",
+  "keywords": [
+    "html",
+    "قائمة",
+    "list",
+    "تحويل"
+  ],
+  "icon": "code",
+  "order": 4130,
+  "ready": true,
+  "out": "code"
+}

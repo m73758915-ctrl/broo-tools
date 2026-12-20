@@ -1,0 +1,15 @@
+{
+  "id": "bedtime-calculator",
+  "category": "calc",
+  "title": "حاسبة وقت النوم",
+  "description": "اعرف أفضل وقت للنوم الليلة بحيث تصحى بين دورات نوم كاملة (٩٠ دقيقة).",
+  "keywords": [
+    "نوم",
+    "وقت",
+    "sleep",
+    "استيقاظ"
+  ],
+  "icon": "calc",
+  "order": 3830,
+  "ready": true
+}

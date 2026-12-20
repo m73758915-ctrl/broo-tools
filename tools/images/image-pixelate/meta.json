@@ -1,0 +1,15 @@
+{
+  "id": "image-pixelate",
+  "category": "images",
+  "title": "تبكسل الصورة",
+  "description": "حوّل الصورة إلى مربعات بكسل كبيرة لإخفاء التفاصيل أو لصنع تأثير ريترو.",
+  "keywords": [
+    "بكسل",
+    "pixelate",
+    "تأثير",
+    "إخفاء"
+  ],
+  "icon": "image",
+  "order": 2120,
+  "ready": true
+}

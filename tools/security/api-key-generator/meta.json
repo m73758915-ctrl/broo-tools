@@ -1,0 +1,15 @@
+{
+  "id": "api-key-generator",
+  "category": "security",
+  "title": "مولّد مفاتيح API",
+  "description": "ولّد مفاتيح API عشوائية آمنة بأطوال وبادئات مختلفة للتطوير والاختبار.",
+  "keywords": [
+    "api",
+    "مفتاح",
+    "token",
+    "مولّد"
+  ],
+  "icon": "shield",
+  "order": 4010,
+  "ready": true
+}

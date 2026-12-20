@@ -12,5 +12,6 @@
   ],
   "icon": "shield",
   "order": 3090,
-  "ready": true
+  "ready": true,
+  "out": "list"
 }

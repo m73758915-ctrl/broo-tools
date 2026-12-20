@@ -1,0 +1,15 @@
+{
+  "id": "image-rotate-free",
+  "category": "images",
+  "title": "تدوير الصورة بزاوية",
+  "description": "دوّر الصورة بأي زاوية تريد (١٥°، ٤٥°، أو أي رقم) مع خلفية شفافة.",
+  "keywords": [
+    "تدوير",
+    "زاوية",
+    "rotate",
+    "ميل"
+  ],
+  "icon": "rotate",
+  "order": 2140,
+  "ready": true
+}

@@ -228,5 +228,111 @@
     "order": 130,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "palette-from-image",
+    "title": "لوحة ألوان من صورة",
+    "description": "اسحب صورة واستخرج منها أهم الألوان مع أكواد HEX وRGB جاهزة للنسخ.",
+    "keywords": [
+      "ألوان",
+      "لوحة",
+      "palette",
+      "صورة",
+      "hex"
+    ],
+    "icon": "palette",
+    "order": 2000,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-invert",
+    "title": "عكس ألوان الصورة",
+    "description": "اعكس ألوان الصورة (نيجاتيف) بضغطة واحدة، مع الحفاظ على الشفافية.",
+    "keywords": [
+      "عكس",
+      "نيجاتيف",
+      "invert",
+      "ألوان"
+    ],
+    "icon": "image",
+    "order": 2100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-posterize",
+    "title": "تبسيط ألوان الصورة",
+    "description": "قلّل عدد درجات الألوان لتحصل على تأثير فني مسطّح (Posterize).",
+    "keywords": [
+      "posterize",
+      "ألوان",
+      "فني",
+      "تأثير"
+    ],
+    "icon": "image",
+    "order": 2110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-pixelate",
+    "title": "تبكسل الصورة",
+    "description": "حوّل الصورة إلى مربعات بكسل كبيرة لإخفاء التفاصيل أو لصنع تأثير ريترو.",
+    "keywords": [
+      "بكسل",
+      "pixelate",
+      "تأثير",
+      "إخفاء"
+    ],
+    "icon": "image",
+    "order": 2120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-frame",
+    "title": "إضافة إطار للصورة",
+    "description": "أضف إطارًا بلون وسماكة تختارهما حول الصورة، جاهزًا للنشر.",
+    "keywords": [
+      "إطار",
+      "frame",
+      "حدود",
+      "صورة"
+    ],
+    "icon": "image",
+    "order": 2130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-rotate-free",
+    "title": "تدوير الصورة بزاوية",
+    "description": "دوّر الصورة بأي زاوية تريد (١٥°، ٤٥°، أو أي رقم) مع خلفية شفافة.",
+    "keywords": [
+      "تدوير",
+      "زاوية",
+      "rotate",
+      "ميل"
+    ],
+    "icon": "rotate",
+    "order": 2140,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "image-bg-remove",
+    "title": "إزالة خلفية بلون",
+    "description": "اجعل لون الخلفية شفافًا: اختر اللون والسماحية، وأخرِج PNG شفافًا.",
+    "keywords": [
+      "خلفية",
+      "شفاف",
+      "إزالة",
+      "background"
+    ],
+    "icon": "image",
+    "order": 2150,
+    "ready": true,
+    "style": null
   }
 ]

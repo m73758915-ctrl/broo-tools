@@ -1,13 +1,13 @@
 import { SITE } from '../config.js';
-import { el, icon } from '../core/ui.js';
+import { el, esc, icon } from '../core/ui.js';
 import { loadRegistry } from '../core/registry.js';
 
 function toolCard(t) {
   return `
     <a class="tool-card reveal" href="/t/${t.id}" data-link>
       <span class="tc-icon">${icon(t.icon, 22)}</span>
-      <span class="tc-name">${t.title}</span>
-      <span class="tc-desc">${t.description}</span>
+      <span class="tc-name">${esc(t.title)}</span>
+      <span class="tc-desc">${esc(t.description)}</span>
       <span class="tc-foot"><span class="badge live">جاهزة</span><span class="tc-arrow">${icon('arrowLeft', 17)}</span></span>
     </a>`;
 }
@@ -81,8 +81,8 @@ export async function home() {
           ${building.map((c) => `
             <div class="tool-card is-soon reveal">
               <span class="tc-icon">${icon(c.icon, 22)}</span>
-              <span class="tc-name">${c.name}</span>
-              <span class="tc-desc">${c.description}</span>
+              <span class="tc-name">${esc(c.name)}</span>
+              <span class="tc-desc">${esc(c.description)}</span>
               <span class="tc-foot"><span class="badge">قريبًا</span><span class="dim">${c.planned.map((p) => p.title).join(' · ')}</span></span>
             </div>`).join('')}
         </div>

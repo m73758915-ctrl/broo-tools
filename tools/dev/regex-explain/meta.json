@@ -10,5 +10,6 @@
   ],
   "icon": "code",
   "order": 3230,
-  "ready": true
+  "ready": true,
+  "out": "code"
 }

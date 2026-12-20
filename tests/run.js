@@ -28,15 +28,10 @@ function bad(name, detail) { failures++; results.push({ name, pass: false, detai
 
 
 /** لقطة كاملة لكن بسقف آمن: Chrome يفشل فوق ~16384px، والصفحة تطول مع كل أداة جديدة. */
-async function shot(page, file, full) {
-  if (!full) { await page.screenshot({ path: file }); return; }
-  const h = await page.evaluate(() => Math.max(document.body.scrollHeight, document.documentElement.scrollHeight));
-  const w = page.viewport().width;
-  if (h > 12000) {
-    await page.screenshot({ path: file, clip: { x: 0, y: 0, width: w, height: 12000 } });
-  } else {
-    await page.screenshot({ path: file, fullPage: true });
-  }
+/** لقطة من الشاشة الأولى فقط: الصفحات صارت أطول من حد Chrome بعد ٢٩١ أداة. */
+async function shot(page, file) {
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: file });
 }
 
 function w0(boxes) {
@@ -178,7 +173,7 @@ async function upload(page, files) {
       await page.waitForSelector('.result', { timeout: 60000 });
       const stats = await page.$eval('.r-stats', (n) => n.textContent.replace(/\s+/g, ' ').trim());
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-merge.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-merge.png'), true);
       await page.$eval('#dl', (el) => el.click());
       const file = await waitDownload(dir);
       const pages = pdfPages(file);
@@ -236,7 +231,7 @@ async function upload(page, files) {
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 180000 });
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-compress.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-compress.png'), true);
       await page.$eval('#dl', (el) => el.click());
       const file = await waitDownload(dir);
       const after = fs.statSync(file).size;
@@ -258,7 +253,7 @@ async function upload(page, files) {
       await page.waitForSelector('.thumb canvas', { timeout: 40000 });
       await sleep(400);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-organize.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-organize.png'), true);
       // دوّر الصفحة الأولى واحذف الثانية
       await page.click('.thumb:nth-child(1) [data-act="rot"]');
       await page.click('.thumb:nth-child(2) [data-act="del"]');
@@ -289,7 +284,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.waitForSelector('#go:not([disabled])', { timeout: 30000 });
       await sleep(300);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-images-to-pdf.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-images-to-pdf.png'), true);
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
       await page.$eval('#dl', (el) => el.click());
@@ -330,7 +325,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-extract-text.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-extract-text.png'), true);
       await page.$eval('#dl', (el) => el.click());
       const file = await waitDownload(dir);
       const txt = fs.readFileSync(file, 'utf8');
@@ -374,7 +369,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-page-numbers.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-page-numbers.png'), true);
       await page.$eval('#dl', (el) => el.click());
       const file = await waitDownload(dir);
       const txt = pdfText(file);
@@ -395,7 +390,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.waitForSelector('#go:not([disabled])', { timeout: 30000 });
       await page.type('#text', 'مسودة');
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-watermark.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-watermark.png'), true);
       const before = fs.statSync(path.join(T, 'single-1p.pdf')).size;
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
@@ -434,7 +429,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.mouse.click(cb.x + cb.width * 0.6, cb.y + cb.height * 0.85);
       await sleep(400);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-sign.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-sign.png'), true);
       const before = fs.statSync(path.join(T, 'report-3p.pdf')).size;
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
@@ -468,7 +463,7 @@ print(len(re.findall(r'/Rotate 90', d)))`, '/tmp/rot-check.pdf'], { encoding: 'u
       await page.mouse.up();
       await sleep(400);
       await settle(page);
-      await page.screenshot({ path: path.join(SHOTS, 'tool-crop.png'), fullPage: true });
+      await shot(page, path.join(SHOTS, 'tool-crop.png'), true);
       await page.click('#go');
       await page.waitForSelector('.result', { timeout: 60000 });
       await page.$eval('#dl', (el) => el.click());

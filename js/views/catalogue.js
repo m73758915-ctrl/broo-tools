@@ -15,8 +15,8 @@ function card(t) {
     <div class="tool-card is-soon reveal" data-soon="1" data-cat="${t.category}"
          data-hay="${esc(norm([t.title, t.description, (t.keywords || []).join(' ')].join(' ')))}">
       <span class="tc-icon">${icon(t.icon, 22)}</span>
-      <span class="tc-name">${t.title}</span>
-      <span class="tc-desc">${t.description}</span>
+      <span class="tc-name">${esc(t.title)}</span>
+      <span class="tc-desc">${esc(t.description)}</span>
       <span class="tc-foot"><span class="badge">قريبًا</span></span>
     </div>`;
   }
@@ -24,8 +24,8 @@ function card(t) {
     <a class="tool-card reveal" href="/t/${t.id}" data-link data-tool="${t.id}" data-cat="${t.category}"
        data-hay="${esc(norm([t.title, t.description, (t.keywords || []).join(' ')].join(' ')))}">
       <span class="tc-icon">${icon(t.icon, 22)}</span>
-      <span class="tc-name">${t.title}</span>
-      <span class="tc-desc">${t.description}</span>
+      <span class="tc-name">${esc(t.title)}</span>
+      <span class="tc-desc">${esc(t.description)}</span>
       <span class="tc-foot"><span class="badge live">جاهزة</span><span class="tc-arrow">${icon('arrowLeft', 17)}</span></span>
     </a>`;
 }

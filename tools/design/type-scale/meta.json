@@ -1,0 +1,15 @@
+{
+  "id": "type-scale",
+  "category": "design",
+  "title": "مقياس الخطوط",
+  "description": "ولّد مقياس أحجام خطوط متناسق (Type Scale) لموقعك من حجم أساس ونسبة.",
+  "keywords": [
+    "خطوط",
+    "مقياس",
+    "typography",
+    "type scale"
+  ],
+  "icon": "palette",
+  "order": 3940,
+  "ready": true
+}

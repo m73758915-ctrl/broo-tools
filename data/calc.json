@@ -1041,5 +1041,200 @@
     "order": 3360,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "installment-plan",
+    "title": "حاسبة التقسيط",
+    "description": "احسب القسط الشهري لأي تقسيط أو مرابحة، مع إجمالي الفوائد والمبلغ النهائي.",
+    "keywords": [
+      "تقسيط",
+      "قسط",
+      "مرابحة",
+      "installment"
+    ],
+    "icon": "calc",
+    "order": 3800,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "attendance-percent",
+    "title": "نسبة الحضور",
+    "description": "اعرف نسبة حضورك وكم محاضرة تغيبها قبل الحرمان.",
+    "keywords": [
+      "حضور",
+      "غياب",
+      "جامعة",
+      "attendance"
+    ],
+    "icon": "calc",
+    "order": 3810,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "thermal-load",
+    "title": "الحمل الحراري للمكيّف",
+    "description": "قدّر سعة التكييف (BTU/طن تبريد) المناسبة لغرفتك بمساحتها وتعرّضها للشمس.",
+    "keywords": [
+      "تكييف",
+      "btu",
+      "حمل حراري",
+      "تبريد"
+    ],
+    "icon": "calc",
+    "order": 3820,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "bedtime-calculator",
+    "title": "حاسبة وقت النوم",
+    "description": "اعرف أفضل وقت للنوم الليلة بحيث تصحى بين دورات نوم كاملة (٩٠ دقيقة).",
+    "keywords": [
+      "نوم",
+      "وقت",
+      "sleep",
+      "استيقاظ"
+    ],
+    "icon": "calc",
+    "order": 3830,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "paint-calculator",
+    "title": "كمية الدهان",
+    "description": "احسب كمية الدهان باللتر لغرفة أو شقة، مع عدد الجرعات.",
+    "keywords": [
+      "دهان",
+      "طلاء",
+      "لتر",
+      "غرفة"
+    ],
+    "icon": "calc",
+    "order": 3840,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "tiles-calculator",
+    "title": "عدد البلاط",
+    "description": "احسب عدد البلاط أو السيراميك اللازم لأرضية، مع نسبة الهدر.",
+    "keywords": [
+      "بلاط",
+      "سيراميك",
+      "أرضية",
+      "tiles"
+    ],
+    "icon": "calc",
+    "order": 3850,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "concrete-volume",
+    "title": "كمية الخرسانة",
+    "description": "احسب حجم الخرسانة اللازمة لصب سقف أو أعمدة وعدد أكياس الإسمنت.",
+    "keywords": [
+      "خرسانة",
+      "إسمنت",
+      "صب",
+      "بناء"
+    ],
+    "icon": "calc",
+    "order": 3860,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "salary-raise",
+    "title": "أثر زيادة الراتب",
+    "description": "اعرف راتبك الجديد وقيمته الحقيقية بعد الزيادة والتضخم.",
+    "keywords": [
+      "راتب",
+      "زيادة",
+      "raise",
+      "تضخم"
+    ],
+    "icon": "calc",
+    "order": 3870,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "loan-affordability",
+    "title": "كم قرض أتحمّل؟",
+    "description": "اعرف الحد الأعلى للقرض أو القسط الشهري بناءً على دخلك والتزاماتك.",
+    "keywords": [
+      "قرض",
+      "دخل",
+      "قسط",
+      "affordability"
+    ],
+    "icon": "calc",
+    "order": 3880,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "invoice-total",
+    "title": "إجمالي فاتورة",
+    "description": "احسب إجمالي فاتورة مع الضريبة والخصم، بالتفصيل سطرًا بسطر.",
+    "keywords": [
+      "فاتورة",
+      "ضريبة",
+      "خصم",
+      "invoice"
+    ],
+    "icon": "calc",
+    "order": 3890,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "heart-rate-zones",
+    "title": "مناطق نبض القلب",
+    "description": "احسب نبضك الأقصى ومناطق التدريب الخمس للحرق والتحمّل.",
+    "keywords": [
+      "نبض",
+      "قلب",
+      "رياضة",
+      "cardio"
+    ],
+    "icon": "calc",
+    "order": 3900,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "calorie-burn",
+    "title": "السعرات المحروقة",
+    "description": "قدّر السعرات التي تحرقها في نشاط معيّن حسب وزنك ومدته.",
+    "keywords": [
+      "سعرات",
+      "حرق",
+      "رياضة",
+      "calories"
+    ],
+    "icon": "calc",
+    "order": 3910,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "savings-compare",
+    "title": "مقارنة خطتي ادخار",
+    "description": "قارن خطتي ادخار شهريتين بنسبتي فائدة مختلفتين واعرف الأفضل.",
+    "keywords": [
+      "ادخار",
+      "مقارنة",
+      "فائدة",
+      "توفير"
+    ],
+    "icon": "calc",
+    "order": 4040,
+    "ready": true,
+    "style": null
   }
 ]

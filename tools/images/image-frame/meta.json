@@ -1,0 +1,15 @@
+{
+  "id": "image-frame",
+  "category": "images",
+  "title": "إضافة إطار للصورة",
+  "description": "أضف إطارًا بلون وسماكة تختارهما حول الصورة، جاهزًا للنشر.",
+  "keywords": [
+    "إطار",
+    "frame",
+    "حدود",
+    "صورة"
+  ],
+  "icon": "image",
+  "order": 2130,
+  "ready": true
+}

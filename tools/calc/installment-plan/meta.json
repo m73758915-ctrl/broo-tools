@@ -1,0 +1,15 @@
+{
+  "id": "installment-plan",
+  "category": "calc",
+  "title": "حاسبة التقسيط",
+  "description": "احسب القسط الشهري لأي تقسيط أو مرابحة، مع إجمالي الفوائد والمبلغ النهائي.",
+  "keywords": [
+    "تقسيط",
+    "قسط",
+    "مرابحة",
+    "installment"
+  ],
+  "icon": "calc",
+  "order": 3800,
+  "ready": true
+}

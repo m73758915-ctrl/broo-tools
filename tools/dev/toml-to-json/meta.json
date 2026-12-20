@@ -1,0 +1,16 @@
+{
+  "id": "toml-to-json",
+  "category": "dev",
+  "title": "TOML إلى JSON",
+  "description": "حوّل ملف إعدادات TOML (مثل Cargo.toml) إلى JSON مرتب.",
+  "keywords": [
+    "toml",
+    "json",
+    "تحويل",
+    "config"
+  ],
+  "icon": "code",
+  "order": 4030,
+  "ready": true,
+  "out": "code"
+}

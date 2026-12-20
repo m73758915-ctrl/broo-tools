@@ -1,0 +1,15 @@
+{
+  "id": "loan-affordability",
+  "category": "calc",
+  "title": "كم قرض أتحمّل؟",
+  "description": "اعرف الحد الأعلى للقرض أو القسط الشهري بناءً على دخلك والتزاماتك.",
+  "keywords": [
+    "قرض",
+    "دخل",
+    "قسط",
+    "affordability"
+  ],
+  "icon": "calc",
+  "order": 3880,
+  "ready": true
+}

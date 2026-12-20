@@ -1,0 +1,15 @@
+{
+  "id": "image-posterize",
+  "category": "images",
+  "title": "تبسيط ألوان الصورة",
+  "description": "قلّل عدد درجات الألوان لتحصل على تأثير فني مسطّح (Posterize).",
+  "keywords": [
+    "posterize",
+    "ألوان",
+    "فني",
+    "تأثير"
+  ],
+  "icon": "image",
+  "order": 2110,
+  "ready": true
+}

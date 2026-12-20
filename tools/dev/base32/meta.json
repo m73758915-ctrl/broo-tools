@@ -1,0 +1,16 @@
+{
+  "id": "base32",
+  "category": "dev",
+  "title": "ترميز Base32",
+  "description": "رمّز نصًا إلى Base32 أو فكّ ترميزه — الصيغة المستخدمة في مفاتيح المصادقة.",
+  "keywords": [
+    "base32",
+    "ترميز",
+    "2fa",
+    "totp"
+  ],
+  "icon": "code",
+  "order": 4040,
+  "ready": true,
+  "out": "value"
+}

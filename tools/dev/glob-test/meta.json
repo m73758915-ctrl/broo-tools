@@ -1,0 +1,16 @@
+{
+  "id": "glob-test",
+  "category": "dev",
+  "title": "اختبار أنماط glob",
+  "description": "اكتب نمط glob (مثل src/**/*.js) ومسارًا، واعرف إن كان يطابقه.",
+  "keywords": [
+    "glob",
+    "نمط",
+    "مسار",
+    "regex"
+  ],
+  "icon": "code",
+  "order": 4080,
+  "ready": true,
+  "out": "list"
+}

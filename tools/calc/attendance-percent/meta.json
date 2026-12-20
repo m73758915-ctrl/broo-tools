@@ -1,0 +1,15 @@
+{
+  "id": "attendance-percent",
+  "category": "calc",
+  "title": "نسبة الحضور",
+  "description": "اعرف نسبة حضورك وكم محاضرة تغيبها قبل الحرمان.",
+  "keywords": [
+    "حضور",
+    "غياب",
+    "جامعة",
+    "attendance"
+  ],
+  "icon": "calc",
+  "order": 3810,
+  "ready": true
+}

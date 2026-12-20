@@ -14,6 +14,7 @@ const FN = (s) => {
       return JSON.stringify(sort(o), null, 2);
     };
 const OUT_NAME = "sorted.json";
+const OUT_KIND = "code";
 
 function copyText(text) {
   if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
@@ -26,7 +27,7 @@ function copyText(text) {
 }
 
 export default {
-  mount(ws) {
+  mount(ws, ctx) {
     ws.appendChild(el(`
       <section class="panel">
         <div class="panel-title"><span class="step">١</span> JSON</div>
@@ -53,7 +54,7 @@ export default {
         <div class="result">
           <div class="r-head">${icon('check', 17)} JSON مرتب</div>
           <textarea id="res" rows="10" dir="auto" readonly spellcheck="false"></textarea>
-          <div class="r-stats"><span>الأحرف: ${r.length}</span><span>الأسطر: ${r.split('\n').length}</span></div>
+          <div class="r-stats">${OUT_KIND === 'value' ? '' : OUT_KIND === 'list' ? '<span>عدد النتائج: ' + r.split('\n').filter((l) => l.trim()).length + '</span>' : OUT_KIND === 'code' ? '<span>الأسطر: ' + r.split('\n').length + '</span>' : '<span>الأحرف: ' + r.length + '</span><span>الأسطر: ' + r.split('\n').length + '</span>'}</div>
           <div class="actions" style="margin-top:12px">
             <button class="btn btn-ghost" id="cp">${icon('file', 16)} نسخ</button>
             <button class="btn btn-ghost" id="dl">${icon('download', 16)} تنزيل ملف</button>

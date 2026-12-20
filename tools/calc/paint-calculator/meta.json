@@ -1,0 +1,15 @@
+{
+  "id": "paint-calculator",
+  "category": "calc",
+  "title": "كمية الدهان",
+  "description": "احسب كمية الدهان باللتر لغرفة أو شقة، مع عدد الجرعات.",
+  "keywords": [
+    "دهان",
+    "طلاء",
+    "لتر",
+    "غرفة"
+  ],
+  "icon": "calc",
+  "order": 3840,
+  "ready": true
+}

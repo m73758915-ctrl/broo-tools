@@ -1,0 +1,15 @@
+{
+  "id": "image-invert",
+  "category": "images",
+  "title": "عكس ألوان الصورة",
+  "description": "اعكس ألوان الصورة (نيجاتيف) بضغطة واحدة، مع الحفاظ على الشفافية.",
+  "keywords": [
+    "عكس",
+    "نيجاتيف",
+    "invert",
+    "ألوان"
+  ],
+  "icon": "image",
+  "order": 2100,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mesh-gradient",
+  "category": "design",
+  "title": "تدرّج شبكي",
+  "description": "ولّد خلفية بتدرّج شبكي ناعم (Mesh Gradient) بعدة بؤر لونية.",
+  "keywords": [
+    "تدرج",
+    "شبكة",
+    "mesh",
+    "خلفية"
+  ],
+  "icon": "palette",
+  "order": 3950,
+  "ready": true
+}

@@ -11,5 +11,6 @@
   ],
   "icon": "search",
   "order": 3650,
-  "ready": true
+  "ready": true,
+  "out": "list"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "hmac-generator",
+  "category": "security",
+  "title": "توقيع HMAC",
+  "description": "احسب توقيع HMAC-SHA256 لنص ومفتاح — للتحقق من الـ webhooks والتكاملات.",
+  "keywords": [
+    "hmac",
+    "توقيع",
+    "sha256",
+    "webhook"
+  ],
+  "icon": "shield",
+  "order": 4020,
+  "ready": true
+}

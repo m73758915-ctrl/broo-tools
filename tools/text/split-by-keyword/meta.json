@@ -1,0 +1,16 @@
+{
+  "id": "split-by-keyword",
+  "category": "text",
+  "title": "تقسيم النص بكلمة",
+  "description": "قسّم نصًا إلى فقرات عند كل ظهور لكلمة أو رمز تحدده.",
+  "keywords": [
+    "تقسيم",
+    "كلمة",
+    "split",
+    "فقرات"
+  ],
+  "icon": "text",
+  "order": 4110,
+  "ready": true,
+  "out": "list"
+}

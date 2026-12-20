@@ -1,0 +1,15 @@
+{
+  "id": "invoice-total",
+  "category": "calc",
+  "title": "إجمالي فاتورة",
+  "description": "احسب إجمالي فاتورة مع الضريبة والخصم، بالتفصيل سطرًا بسطر.",
+  "keywords": [
+    "فاتورة",
+    "ضريبة",
+    "خصم",
+    "invoice"
+  ],
+  "icon": "calc",
+  "order": 3890,
+  "ready": true
+}

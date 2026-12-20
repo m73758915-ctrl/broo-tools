@@ -905,5 +905,95 @@
     "order": 3680,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "toml-to-json",
+    "title": "TOML إلى JSON",
+    "description": "حوّل ملف إعدادات TOML (مثل Cargo.toml) إلى JSON مرتب.",
+    "keywords": [
+      "toml",
+      "json",
+      "تحويل",
+      "config"
+    ],
+    "icon": "code",
+    "order": 4030,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "base32",
+    "title": "ترميز Base32",
+    "description": "رمّز نصًا إلى Base32 أو فكّ ترميزه — الصيغة المستخدمة في مفاتيح المصادقة.",
+    "keywords": [
+      "base32",
+      "ترميز",
+      "2fa",
+      "totp"
+    ],
+    "icon": "code",
+    "order": 4040,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "uuid-v7",
+    "title": "مولّد UUID v7",
+    "description": "ولّد معرّفات UUIDv7 مرتبة زمنيًا (الأحدث للإنتاج وقواعد البيانات).",
+    "keywords": [
+      "uuid",
+      "v7",
+      "معرّف",
+      "مولّد"
+    ],
+    "icon": "bolt",
+    "order": 4050,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "yaml-to-csv",
+    "title": "YAML إلى CSV",
+    "description": "حوّل قائمة كائنات YAML (بسيطة) إلى جدول CSV جاهز لإكسل.",
+    "keywords": [
+      "yaml",
+      "csv",
+      "تحويل",
+      "جدول"
+    ],
+    "icon": "code",
+    "order": 4060,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "html-to-jsx",
+    "title": "HTML إلى JSX",
+    "description": "حوّل كود HTML إلى JSX لمشاريع React: class→className، وإغلاق الوسوم.",
+    "keywords": [
+      "html",
+      "jsx",
+      "react",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 4070,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "glob-test",
+    "title": "اختبار أنماط glob",
+    "description": "اكتب نمط glob (مثل src/**/*.js) ومسارًا، واعرف إن كان يطابقه.",
+    "keywords": [
+      "glob",
+      "نمط",
+      "مسار",
+      "regex"
+    ],
+    "icon": "code",
+    "order": 4080,
+    "ready": true,
+    "style": null
   }
 ]

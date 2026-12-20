@@ -1,0 +1,15 @@
+{
+  "id": "heart-rate-zones",
+  "category": "calc",
+  "title": "مناطق نبض القلب",
+  "description": "احسب نبضك الأقصى ومناطق التدريب الخمس للحرق والتحمّل.",
+  "keywords": [
+    "نبض",
+    "قلب",
+    "رياضة",
+    "cardio"
+  ],
+  "icon": "calc",
+  "order": 3900,
+  "ready": true
+}

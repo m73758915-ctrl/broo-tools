@@ -11,5 +11,6 @@
   ],
   "icon": "text",
   "order": 3010,
-  "ready": true
+  "ready": true,
+  "out": "list"
 }

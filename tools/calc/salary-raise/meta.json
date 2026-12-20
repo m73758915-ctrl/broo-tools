@@ -1,0 +1,15 @@
+{
+  "id": "salary-raise",
+  "category": "calc",
+  "title": "أثر زيادة الراتب",
+  "description": "اعرف راتبك الجديد وقيمته الحقيقية بعد الزيادة والتضخم.",
+  "keywords": [
+    "راتب",
+    "زيادة",
+    "raise",
+    "تضخم"
+  ],
+  "icon": "calc",
+  "order": 3870,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "css-transform",
+  "category": "design",
+  "title": "تحويلات CSS",
+  "description": "ركّب transform جاهزًا: تكبير، تدوير، إزاحة، وميل بضغطة.",
+  "keywords": [
+    "transform",
+    "تحويل",
+    "تكبير",
+    "تدوير"
+  ],
+  "icon": "palette",
+  "order": 3960,
+  "ready": true
+}

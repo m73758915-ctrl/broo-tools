@@ -1,0 +1,16 @@
+{
+  "id": "yaml-to-csv",
+  "category": "dev",
+  "title": "YAML إلى CSV",
+  "description": "حوّل قائمة كائنات YAML (بسيطة) إلى جدول CSV جاهز لإكسل.",
+  "keywords": [
+    "yaml",
+    "csv",
+    "تحويل",
+    "جدول"
+  ],
+  "icon": "code",
+  "order": 4060,
+  "ready": true,
+  "out": "list"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "extract-images",
+  "category": "pdf",
+  "title": "استخراج الصور من PDF",
+  "description": "اسحب الصور المدمجة داخل ملف PDF واحفظها كملفات PNG منفصلة.",
+  "keywords": ["صور", "استخراج", "pdf", "extract", "images"],
+  "icon": "imgStack",
+  "order": 2000,
+  "ready": true
+}

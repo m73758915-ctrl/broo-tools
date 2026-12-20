@@ -1,0 +1,15 @@
+{
+  "id": "flex-playground",
+  "category": "design",
+  "title": "مولّد Flexbox",
+  "description": "اضبط خصائص Flexbox واحصل على كود الحاوية والعناصر جاهزًا.",
+  "keywords": [
+    "flex",
+    "flexbox",
+    "تخطيط",
+    "css"
+  ],
+  "icon": "palette",
+  "order": 3970,
+  "ready": true
+}

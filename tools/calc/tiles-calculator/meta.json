@@ -1,0 +1,15 @@
+{
+  "id": "tiles-calculator",
+  "category": "calc",
+  "title": "عدد البلاط",
+  "description": "احسب عدد البلاط أو السيراميك اللازم لأرضية، مع نسبة الهدر.",
+  "keywords": [
+    "بلاط",
+    "سيراميك",
+    "أرضية",
+    "tiles"
+  ],
+  "icon": "calc",
+  "order": 3850,
+  "ready": true
+}

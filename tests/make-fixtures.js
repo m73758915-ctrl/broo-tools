@@ -99,6 +99,7 @@ async function ensureFixtures(force) {
     return [35, 230, 196];
   }));
   fs.writeFileSync(path.join(DIR, 'image2.png'), makePng(1400, 900, (x) => (Math.floor(x / 100) % 2 ? [15, 30, 35] : [20, 40, 46])));
+  fs.writeFileSync(path.join(DIR, 'icon.svg'), '<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80"><rect width="120" height="80" fill="#16b697"/><circle cx="60" cy="40" r="25" fill="#e9c98b"/></svg>');
   await scannedPdf(path.join(DIR, 'scanned.pdf'));
   if (!fs.existsSync(path.join(DIR, 'test-cert.pem'))) {
     require('child_process').execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-days', '3650',

@@ -1,0 +1,16 @@
+{
+  "id": "add-bullets",
+  "category": "text",
+  "title": "تحويل الأسطر إلى نقاط",
+  "description": "أضف نقطة أو رقمًا أو مربعًا لكل سطر في النص بضغطة.",
+  "keywords": [
+    "نقاط",
+    "قائمة",
+    "bullets",
+    "تنسيق"
+  ],
+  "icon": "text",
+  "order": 4090,
+  "ready": true,
+  "out": "list"
+}

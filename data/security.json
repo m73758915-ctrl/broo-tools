@@ -243,5 +243,110 @@
     "order": 3540,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "totp-generator",
+    "title": "أكواد المصادقة TOTP",
+    "description": "ولّد رمز التحقق بخطوتين (6 أرقام) من مفتاح Base32، مع العدّ التنازلي.",
+    "keywords": [
+      "totp",
+      "2fa",
+      "مصادقة",
+      "رمز"
+    ],
+    "icon": "lock",
+    "order": 4010,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "api-key-generator",
+    "title": "مولّد مفاتيح API",
+    "description": "ولّد مفاتيح API عشوائية آمنة بأطوال وبادئات مختلفة للتطوير والاختبار.",
+    "keywords": [
+      "api",
+      "مفتاح",
+      "token",
+      "مولّد"
+    ],
+    "icon": "shield",
+    "order": 4010,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "cert-expiry",
+    "title": "تاريخ انتهاء شهادة",
+    "description": "الصق شهادة SSL (PEM) واعرف تاريخ بدايتها وانتهائها وكم يومًا بقي.",
+    "keywords": [
+      "شهادة",
+      "ssl",
+      "انتهاء",
+      "certificate"
+    ],
+    "icon": "shield",
+    "order": 4020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "hmac-generator",
+    "title": "توقيع HMAC",
+    "description": "احسب توقيع HMAC-SHA256 لنص ومفتاح — للتحقق من الـ webhooks والتكاملات.",
+    "keywords": [
+      "hmac",
+      "توقيع",
+      "sha256",
+      "webhook"
+    ],
+    "icon": "shield",
+    "order": 4020,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "passphrase-strength",
+    "title": "قوة عبارة المرور",
+    "description": "قيّم عبارة مرور مقابل قائمة كلمات شائعة محلية وقدّر زمن التخمين.",
+    "keywords": [
+      "عبارة",
+      "قوة",
+      "passphrase",
+      "تخمين"
+    ],
+    "icon": "lock",
+    "order": 4030,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "sql-risk-scan",
+    "title": "فحص مخاطر SQL",
+    "description": "افحص استعلام SQL بحثًا عن أنماط خطرة: DROP، DELETE بلا شرط، ومتغيرات ملتصقة.",
+    "keywords": [
+      "sql",
+      "حقن",
+      "مخاطر",
+      "فحص"
+    ],
+    "icon": "shield",
+    "order": 4050,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "regex-redos-check",
+    "title": "فحص تعبير نمطي خطِر",
+    "description": "اكتشف الأنماط التي قد تسبب تعليقًا (ReDoS) مثل التداخل والتكرار المفتوح.",
+    "keywords": [
+      "regex",
+      "redos",
+      "أداء",
+      "أمان"
+    ],
+    "icon": "shield",
+    "order": 4060,
+    "ready": true,
+    "style": null
   }
 ]

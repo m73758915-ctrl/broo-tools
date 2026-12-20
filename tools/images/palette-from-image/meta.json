@@ -1,0 +1,10 @@
+{
+  "id": "palette-from-image",
+  "category": "images",
+  "title": "لوحة ألوان من صورة",
+  "description": "اسحب صورة واستخرج منها أهم الألوان مع أكواد HEX وRGB جاهزة للنسخ.",
+  "keywords": ["ألوان", "لوحة", "palette", "صورة", "hex"],
+  "icon": "palette",
+  "order": 2000,
+  "ready": true
+}

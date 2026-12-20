@@ -1,0 +1,15 @@
+{
+  "id": "divider-wave",
+  "category": "design",
+  "title": "فاصل موجي SVG",
+  "description": "ولّد فاصلًا موجيًا بين الأقسام بصيغة SVG مع الكود الجاهز.",
+  "keywords": [
+    "موج",
+    "فاصل",
+    "divider",
+    "svg"
+  ],
+  "icon": "palette",
+  "order": 4000,
+  "ready": true
+}

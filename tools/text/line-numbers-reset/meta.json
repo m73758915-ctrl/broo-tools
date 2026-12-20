@@ -1,0 +1,15 @@
+{
+  "id": "line-numbers-reset",
+  "category": "text",
+  "title": "ترقيم الأسطر من جديد",
+  "description": "أعد ترقيم الأسطر بأي بداية وبأي صيغة (١. أو 1) أو خطوة.",
+  "keywords": [
+    "ترقيم",
+    "أسطر",
+    "numbering"
+  ],
+  "icon": "text",
+  "order": 4140,
+  "ready": true,
+  "out": "list"
+}

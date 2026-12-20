@@ -1,0 +1,15 @@
+{
+  "id": "cert-expiry",
+  "category": "security",
+  "title": "تاريخ انتهاء شهادة",
+  "description": "الصق شهادة SSL (PEM) واعرف تاريخ بدايتها وانتهائها وكم يومًا بقي.",
+  "keywords": [
+    "شهادة",
+    "ssl",
+    "انتهاء",
+    "certificate"
+  ],
+  "icon": "shield",
+  "order": 4020,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "gradient-text",
+  "category": "design",
+  "title": "تدرّج على النص",
+  "description": "ولّد نصًا بتدرّج لوني (Gradient Text) مع الكود الجاهز.",
+  "keywords": [
+    "تدرج",
+    "نص",
+    "gradient",
+    "css"
+  ],
+  "icon": "palette",
+  "order": 3920,
+  "ready": true
+}

@@ -269,5 +269,140 @@
     "order": 3480,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "gradient-text",
+    "title": "تدرّج على النص",
+    "description": "ولّد نصًا بتدرّج لوني (Gradient Text) مع الكود الجاهز.",
+    "keywords": [
+      "تدرج",
+      "نص",
+      "gradient",
+      "css"
+    ],
+    "icon": "palette",
+    "order": 3920,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "multi-shadow",
+    "title": "ظل متعدد الطبقات",
+    "description": "ابنِ ظلًا واقعيًا من عدة طبقات (box-shadow) بدل طبقة واحدة.",
+    "keywords": [
+      "ظل",
+      "طبقات",
+      "shadow",
+      "عمق"
+    ],
+    "icon": "palette",
+    "order": 3930,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "type-scale",
+    "title": "مقياس الخطوط",
+    "description": "ولّد مقياس أحجام خطوط متناسق (Type Scale) لموقعك من حجم أساس ونسبة.",
+    "keywords": [
+      "خطوط",
+      "مقياس",
+      "typography",
+      "type scale"
+    ],
+    "icon": "palette",
+    "order": 3940,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "mesh-gradient",
+    "title": "تدرّج شبكي",
+    "description": "ولّد خلفية بتدرّج شبكي ناعم (Mesh Gradient) بعدة بؤر لونية.",
+    "keywords": [
+      "تدرج",
+      "شبكة",
+      "mesh",
+      "خلفية"
+    ],
+    "icon": "palette",
+    "order": 3950,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "css-transform",
+    "title": "تحويلات CSS",
+    "description": "ركّب transform جاهزًا: تكبير، تدوير، إزاحة، وميل بضغطة.",
+    "keywords": [
+      "transform",
+      "تحويل",
+      "تكبير",
+      "تدوير"
+    ],
+    "icon": "palette",
+    "order": 3960,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "flex-playground",
+    "title": "مولّد Flexbox",
+    "description": "اضبط خصائص Flexbox واحصل على كود الحاوية والعناصر جاهزًا.",
+    "keywords": [
+      "flex",
+      "flexbox",
+      "تخطيط",
+      "css"
+    ],
+    "icon": "palette",
+    "order": 3970,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "keyframes-generator",
+    "title": "مولّد حركة keyframes",
+    "description": "ولّد كود @keyframes لحركة دخول أو نبض أو دوران، بمدة وتكرار.",
+    "keywords": [
+      "keyframes",
+      "animation",
+      "حركة",
+      "css"
+    ],
+    "icon": "sparkle",
+    "order": 3980,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "svg-icon",
+    "title": "أيقونة SVG بسيطة",
+    "description": "ولّد أيقونة SVG هندسية (دائرة، مربع، مثلث، سداسي) بمقاس ولون وحدود.",
+    "keywords": [
+      "svg",
+      "أيقونة",
+      "icon",
+      "شكل"
+    ],
+    "icon": "sparkle",
+    "order": 3990,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "divider-wave",
+    "title": "فاصل موجي SVG",
+    "description": "ولّد فاصلًا موجيًا بين الأقسام بصيغة SVG مع الكود الجاهز.",
+    "keywords": [
+      "موج",
+      "فاصل",
+      "divider",
+      "svg"
+    ],
+    "icon": "palette",
+    "order": 4000,
+    "ready": true,
+    "style": null
   }
 ]

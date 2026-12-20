@@ -1,0 +1,15 @@
+{
+  "id": "calorie-burn",
+  "category": "calc",
+  "title": "السعرات المحروقة",
+  "description": "قدّر السعرات التي تحرقها في نشاط معيّن حسب وزنك ومدته.",
+  "keywords": [
+    "سعرات",
+    "حرق",
+    "رياضة",
+    "calories"
+  ],
+  "icon": "calc",
+  "order": 3910,
+  "ready": true
+}

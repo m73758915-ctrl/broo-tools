@@ -1125,5 +1125,94 @@
     "order": 3630,
     "ready": true,
     "style": null
+  },
+  {
+    "id": "add-bullets",
+    "title": "تحويل الأسطر إلى نقاط",
+    "description": "أضف نقطة أو رقمًا أو مربعًا لكل سطر في النص بضغطة.",
+    "keywords": [
+      "نقاط",
+      "قائمة",
+      "bullets",
+      "تنسيق"
+    ],
+    "icon": "text",
+    "order": 4090,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "remove-bullets",
+    "title": "حذف نقاط القائمة",
+    "description": "احذف النقاط والأرقام والرموز من بداية كل سطر ليبقى النص خامًا.",
+    "keywords": [
+      "نقاط",
+      "حذف",
+      "bullets",
+      "تنظيف"
+    ],
+    "icon": "text",
+    "order": 4100,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "split-by-keyword",
+    "title": "تقسيم النص بكلمة",
+    "description": "قسّم نصًا إلى فقرات عند كل ظهور لكلمة أو رمز تحدده.",
+    "keywords": [
+      "تقسيم",
+      "كلمة",
+      "split",
+      "فقرات"
+    ],
+    "icon": "text",
+    "order": 4110,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "arabic-numerals",
+    "title": "الأرقام العربية والهندية",
+    "description": "حوّل الأرقام بين ١٢٣ العربية الهندية و123 اللاتينية، مع صيغة منسّقة بفواصل.",
+    "keywords": [
+      "أرقام",
+      "عربية",
+      "هندية",
+      "تحويل"
+    ],
+    "icon": "text",
+    "order": 4120,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "text-to-html-list",
+    "title": "الأسطر إلى قائمة HTML",
+    "description": "حوّل كل سطر إلى عنصر <li> داخل قائمة HTML جاهزة للّصق.",
+    "keywords": [
+      "html",
+      "قائمة",
+      "list",
+      "تحويل"
+    ],
+    "icon": "code",
+    "order": 4130,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "line-numbers-reset",
+    "title": "ترقيم الأسطر من جديد",
+    "description": "أعد ترقيم الأسطر بأي بداية وبأي صيغة (١. أو 1) أو خطوة.",
+    "keywords": [
+      "ترقيم",
+      "أسطر",
+      "numbering"
+    ],
+    "icon": "text",
+    "order": 4140,
+    "ready": true,
+    "style": null
   }
 ]

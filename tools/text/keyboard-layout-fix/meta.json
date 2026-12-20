@@ -12,5 +12,6 @@
   ],
   "icon": "text",
   "order": 3060,
-  "ready": true
+  "ready": true,
+  "out": "value"
 }

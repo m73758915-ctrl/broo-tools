@@ -1,0 +1,15 @@
+{
+  "id": "passphrase-strength",
+  "category": "security",
+  "title": "قوة عبارة المرور",
+  "description": "قيّم عبارة مرور مقابل قائمة كلمات شائعة محلية وقدّر زمن التخمين.",
+  "keywords": [
+    "عبارة",
+    "قوة",
+    "passphrase",
+    "تخمين"
+  ],
+  "icon": "lock",
+  "order": 4030,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "svg-icon",
+  "category": "design",
+  "title": "أيقونة SVG بسيطة",
+  "description": "ولّد أيقونة SVG هندسية (دائرة، مربع، مثلث، سداسي) بمقاس ولون وحدود.",
+  "keywords": [
+    "svg",
+    "أيقونة",
+    "icon",
+    "شكل"
+  ],
+  "icon": "sparkle",
+  "order": 3990,
+  "ready": true
+}

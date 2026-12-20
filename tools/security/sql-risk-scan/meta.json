@@ -1,0 +1,16 @@
+{
+  "id": "sql-risk-scan",
+  "category": "security",
+  "title": "فحص مخاطر SQL",
+  "description": "افحص استعلام SQL بحثًا عن أنماط خطرة: DROP، DELETE بلا شرط، ومتغيرات ملتصقة.",
+  "keywords": [
+    "sql",
+    "حقن",
+    "مخاطر",
+    "فحص"
+  ],
+  "icon": "shield",
+  "order": 4050,
+  "ready": true,
+  "out": "list"
+}

@@ -28,8 +28,11 @@ fs.mkdirSync(OUT, { recursive: true });
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
 
+  const START = Number(process.env.SM_START || 0);
+  const COUNT = Number(process.env.SM_COUNT || 0);
+  const list = ready.slice(START, COUNT ? START + COUNT : undefined);
   const problems = [];
-  for (const t of ready) {
+  for (const t of list) {
     errors.length = 0;
     try {
       await page.goto(BASE + '/t/' + t.id, { waitUntil: 'domcontentloaded', timeout: 20000 });
@@ -57,10 +60,15 @@ fs.mkdirSync(OUT, { recursive: true });
     });
   };
 
+  async function safeShot(file) {
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.screenshot({ path: file });
+  }
+
   await page.goto(BASE + '/tools', { waitUntil: 'networkidle2' });
   await sleep(600);
   await settle();
-  await page.screenshot({ path: path.join(OUT, 'catalogue.png'), fullPage: true });
+  await safeShot(path.join(OUT, 'catalogue.png'));
 
   for (const c of cats) {
     const t = ready.find((x) => x.category === c.id);
@@ -68,7 +76,7 @@ fs.mkdirSync(OUT, { recursive: true });
     await page.goto(BASE + '/t/' + t.id, { waitUntil: 'networkidle2' });
     await sleep(500);
     await settle();
-    await page.screenshot({ path: path.join(OUT, 'cat-' + c.id + '.png'), fullPage: true });
+    await safeShot(path.join(OUT, 'cat-' + c.id + '.png'));
   }
 
   await browser.close();

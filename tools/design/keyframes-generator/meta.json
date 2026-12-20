@@ -1,0 +1,15 @@
+{
+  "id": "keyframes-generator",
+  "category": "design",
+  "title": "مولّد حركة keyframes",
+  "description": "ولّد كود @keyframes لحركة دخول أو نبض أو دوران، بمدة وتكرار.",
+  "keywords": [
+    "keyframes",
+    "animation",
+    "حركة",
+    "css"
+  ],
+  "icon": "sparkle",
+  "order": 3980,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "totp-generator",
+  "category": "security",
+  "title": "أكواد المصادقة TOTP",
+  "description": "ولّد رمز التحقق بخطوتين (6 أرقام) من مفتاح Base32، مع العدّ التنازلي.",
+  "keywords": [
+    "totp",
+    "2fa",
+    "مصادقة",
+    "رمز"
+  ],
+  "icon": "lock",
+  "order": 4010,
+  "ready": true
+}
