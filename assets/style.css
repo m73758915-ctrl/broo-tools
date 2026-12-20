@@ -474,7 +474,11 @@ select{appearance:none;cursor:pointer;padding-inline-start:36px;
   .orb{width:min(260px,62vw)}
 }
 @media (max-width:760px){
-  .nav{display:none}
+  /* على الجوال نُبقي التنقل ظاهرًا بحجم أصغر بدل إخفائه */
+  .nav{display:flex;gap:2px;margin-inline-start:auto}
+  .nav a{padding:7px 9px;font-size:12.5px}
+  .brand-text{display:none}
+  .header-cta{display:none}
   .header-inner{height:60px;gap:12px}
   .hero{padding:44px 0 18px}
   .section{padding:32px 0}
