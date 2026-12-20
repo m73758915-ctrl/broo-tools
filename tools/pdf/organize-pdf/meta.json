@@ -1,0 +1,17 @@
+{
+  "id": "organize-pdf",
+  "category": "pdf",
+  "title": "ترتيب وتدوير الصفحات",
+  "description": "أعد ترتيب الصفحات، احذف أو دوّر ما تريد، ثم صدّر ملفًا جديدًا.",
+  "keywords": [
+    "ترتيب",
+    "تدوير",
+    "حذف",
+    "صفحات",
+    "rotate",
+    "organize"
+  ],
+  "icon": "layers",
+  "order": 40,
+  "ready": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "word-count",
+  "category": "text",
+  "title": "عدّ الكلمات والأحرف",
+  "description": "احسب عدد الكلمات والأحرف والأسطر في نص.",
+  "keywords": [
+    "عد",
+    "كلمات",
+    "أحرف",
+    "count"
+  ],
+  "icon": "text",
+  "order": 10,
+  "ready": false
+}

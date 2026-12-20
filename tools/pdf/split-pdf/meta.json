@@ -1,0 +1,16 @@
+{
+  "id": "split-pdf",
+  "category": "pdf",
+  "title": "تقسيم PDF",
+  "description": "استخرج صفحات محددة، أو قسّم الملف إلى عدة ملفات.",
+  "keywords": [
+    "تقسيم",
+    "فصل",
+    "استخراج",
+    "split",
+    "extract"
+  ],
+  "icon": "split",
+  "order": 20,
+  "ready": true
+}

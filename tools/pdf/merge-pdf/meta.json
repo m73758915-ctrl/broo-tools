@@ -1,0 +1,16 @@
+{
+  "id": "merge-pdf",
+  "category": "pdf",
+  "title": "دمج ملفات PDF",
+  "description": "اجمع عدة ملفات في ملف واحد، بالترتيب الذي تحدده.",
+  "keywords": [
+    "دمج",
+    "ضم",
+    "تجميع",
+    "merge",
+    "combine"
+  ],
+  "icon": "merge",
+  "order": 10,
+  "ready": true
+}

@@ -1,0 +1,14 @@
+{
+  "id": "clean-text",
+  "category": "text",
+  "title": "تنظيف النص من التنسيق",
+  "description": "أزل الرموز والتنسيق الزائد من النص المنسوخ.",
+  "keywords": [
+    "تنظيف",
+    "نص",
+    "تنسيق"
+  ],
+  "icon": "text",
+  "order": 20,
+  "ready": false
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "percentage",
+    "title": "حاسبة النسبة المئوية",
+    "description": "احسب النسبة والمبلغ بعد الخصم بسرعة.",
+    "keywords": [
+      "نسبة",
+      "حاسبة",
+      "خصم"
+    ],
+    "icon": "calc",
+    "order": 10,
+    "ready": false,
+    "style": null
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "compress-image",
+  "category": "images",
+  "title": "ضغط الصور",
+  "description": "قلّل حجم الصور مع الحفاظ على الجودة.",
+  "keywords": [
+    "ضغط",
+    "صور"
+  ],
+  "icon": "compress",
+  "order": 10,
+  "ready": false
+}

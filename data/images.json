@@ -1,0 +1,45 @@
+[
+  {
+    "id": "compress-image",
+    "title": "ضغط الصور",
+    "description": "قلّل حجم الصور مع الحفاظ على الجودة.",
+    "keywords": [
+      "ضغط",
+      "صور"
+    ],
+    "icon": "compress",
+    "order": 10,
+    "ready": false,
+    "style": null
+  },
+  {
+    "id": "convert-image",
+    "title": "تحويل صيغ الصور",
+    "description": "حوّل بين PNG وJPG وWebP بسرعة.",
+    "keywords": [
+      "تحويل",
+      "صيغ",
+      "png",
+      "jpg",
+      "webp"
+    ],
+    "icon": "image",
+    "order": 20,
+    "ready": false,
+    "style": null
+  },
+  {
+    "id": "resize-image",
+    "title": "تغيير مقاس الصورة",
+    "description": "غيّر أبعاد الصورة بالنسبة أو بالبكسل.",
+    "keywords": [
+      "مقاس",
+      "أبعاد",
+      "resize"
+    ],
+    "icon": "imgStack",
+    "order": 30,
+    "ready": false,
+    "style": null
+  }
+]

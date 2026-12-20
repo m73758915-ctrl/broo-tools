@@ -1,0 +1,16 @@
+{
+  "id": "convert-image",
+  "category": "images",
+  "title": "تحويل صيغ الصور",
+  "description": "حوّل بين PNG وJPG وWebP بسرعة.",
+  "keywords": [
+    "تحويل",
+    "صيغ",
+    "png",
+    "jpg",
+    "webp"
+  ],
+  "icon": "image",
+  "order": 20,
+  "ready": false
+}

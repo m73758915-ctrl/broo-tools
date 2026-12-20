@@ -1,0 +1,14 @@
+{
+  "id": "json-format",
+  "category": "dev",
+  "title": "تنسيق JSON",
+  "description": "رتّب JSON وأصلح أخطاءه واقلبه إلى نص مقروء.",
+  "keywords": [
+    "json",
+    "تنسيق",
+    "ترتيب"
+  ],
+  "icon": "code",
+  "order": 10,
+  "ready": false
+}

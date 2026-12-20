@@ -1,0 +1,98 @@
+[
+  {
+    "id": "merge-pdf",
+    "title": "دمج ملفات PDF",
+    "description": "اجمع عدة ملفات في ملف واحد، بالترتيب الذي تحدده.",
+    "keywords": [
+      "دمج",
+      "ضم",
+      "تجميع",
+      "merge",
+      "combine"
+    ],
+    "icon": "merge",
+    "order": 10,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "split-pdf",
+    "title": "تقسيم PDF",
+    "description": "استخرج صفحات محددة، أو قسّم الملف إلى عدة ملفات.",
+    "keywords": [
+      "تقسيم",
+      "فصل",
+      "استخراج",
+      "split",
+      "extract"
+    ],
+    "icon": "split",
+    "order": 20,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "compress-pdf",
+    "title": "ضغط PDF",
+    "description": "قلّل حجم الملف بتحويل صفحاته إلى صور بجودة تختارها.",
+    "keywords": [
+      "ضغط",
+      "تصغير",
+      "حجم",
+      "compress"
+    ],
+    "icon": "compress",
+    "order": 30,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "organize-pdf",
+    "title": "ترتيب وتدوير الصفحات",
+    "description": "أعد ترتيب الصفحات، احذف أو دوّر ما تريد، ثم صدّر ملفًا جديدًا.",
+    "keywords": [
+      "ترتيب",
+      "تدوير",
+      "حذف",
+      "صفحات",
+      "rotate",
+      "organize"
+    ],
+    "icon": "layers",
+    "order": 40,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "images-to-pdf",
+    "title": "صور إلى PDF",
+    "description": "حوّل مجموعة صور إلى ملف PDF واحد بترتيبك.",
+    "keywords": [
+      "صور",
+      "تحويل",
+      "jpg",
+      "png",
+      "images"
+    ],
+    "icon": "imgStack",
+    "order": 50,
+    "ready": true,
+    "style": null
+  },
+  {
+    "id": "pdf-to-images",
+    "title": "PDF إلى صور",
+    "description": "حوّل كل صفحة إلى صورة PNG أو JPG بجودة تختارها.",
+    "keywords": [
+      "صور",
+      "استخراج",
+      "png",
+      "jpg",
+      "pdf"
+    ],
+    "icon": "image",
+    "order": 60,
+    "ready": true,
+    "style": null
+  }
+]

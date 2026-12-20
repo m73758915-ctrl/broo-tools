@@ -1,0 +1,31 @@
+[
+  {
+    "id": "word-count",
+    "title": "عدّ الكلمات والأحرف",
+    "description": "احسب عدد الكلمات والأحرف والأسطر في نص.",
+    "keywords": [
+      "عد",
+      "كلمات",
+      "أحرف",
+      "count"
+    ],
+    "icon": "text",
+    "order": 10,
+    "ready": false,
+    "style": null
+  },
+  {
+    "id": "clean-text",
+    "title": "تنظيف النص من التنسيق",
+    "description": "أزل الرموز والتنسيق الزائد من النص المنسوخ.",
+    "keywords": [
+      "تنظيف",
+      "نص",
+      "تنسيق"
+    ],
+    "icon": "text",
+    "order": 20,
+    "ready": false,
+    "style": null
+  }
+]

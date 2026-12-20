@@ -1,0 +1,15 @@
+{
+  "id": "compress-pdf",
+  "category": "pdf",
+  "title": "ضغط PDF",
+  "description": "قلّل حجم الملف بتحويل صفحاته إلى صور بجودة تختارها.",
+  "keywords": [
+    "ضغط",
+    "تصغير",
+    "حجم",
+    "compress"
+  ],
+  "icon": "compress",
+  "order": 30,
+  "ready": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "images-to-pdf",
+  "category": "pdf",
+  "title": "صور إلى PDF",
+  "description": "حوّل مجموعة صور إلى ملف PDF واحد بترتيبك.",
+  "keywords": [
+    "صور",
+    "تحويل",
+    "jpg",
+    "png",
+    "images"
+  ],
+  "icon": "imgStack",
+  "order": 50,
+  "ready": true
+}

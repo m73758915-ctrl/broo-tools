@@ -1,0 +1,16 @@
+{
+  "id": "pdf-to-images",
+  "category": "pdf",
+  "title": "PDF إلى صور",
+  "description": "حوّل كل صفحة إلى صورة PNG أو JPG بجودة تختارها.",
+  "keywords": [
+    "صور",
+    "استخراج",
+    "png",
+    "jpg",
+    "pdf"
+  ],
+  "icon": "image",
+  "order": 60,
+  "ready": true
+}

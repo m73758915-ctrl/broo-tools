@@ -1,0 +1,30 @@
+[
+  {
+    "id": "json-format",
+    "title": "تنسيق JSON",
+    "description": "رتّب JSON وأصلح أخطاءه واقلبه إلى نص مقروء.",
+    "keywords": [
+      "json",
+      "تنسيق",
+      "ترتيب"
+    ],
+    "icon": "code",
+    "order": 10,
+    "ready": false,
+    "style": null
+  },
+  {
+    "id": "base64",
+    "title": "ترميز Base64",
+    "description": "حوّل النص إلى Base64 والعكس.",
+    "keywords": [
+      "base64",
+      "ترميز",
+      "فك"
+    ],
+    "icon": "code",
+    "order": 20,
+    "ready": false,
+    "style": null
+  }
+]
