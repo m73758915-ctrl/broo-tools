@@ -1,0 +1,41 @@
+{
+  "id": "/",
+  "name": "أدوات برو — أدوات ملفات داخل المتصفح",
+  "short_name": "أدوات برو",
+  "description": "أدوات ملفات تعمل بالكامل داخل متصفحك: دمج وتقسيم وضغط PDF، تحويل الصور، وغيرها. ملفاتك لا تُرفع إلى أي سيرفر.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#04080a",
+  "theme_color": "#04080a",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "دمج PDF",
+      "short_name": "دمج PDF",
+      "url": "/t/merge-pdf",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "ضغط صورة",
+      "short_name": "ضغط صورة",
+      "url": "/t/compress-image",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "كل الأدوات",
+      "short_name": "الأدوات",
+      "url": "/tools",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

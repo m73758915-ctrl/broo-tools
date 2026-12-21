@@ -8,7 +8,9 @@
     "test": "node tests/run.js",
     "registry": "node scripts/build-registry.js",
     "test:smoke": "node tests/smoke.js",
-    "test:security": "node tests/security.js"
+    "test:security": "node tests/security.js",
+    "test:pwa": "node tests/pwa.js",
+    "icons": "node scripts/make-icons.js"
   },
   "devDependencies": {
     "puppeteer-core": "^23.11.1"

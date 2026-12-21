@@ -2,6 +2,9 @@ import { title } from '../config.js';
 import { el, icon, esc } from '../core/ui.js';
 import { loadRegistry } from '../core/registry.js';
 
+/* مستمع لوحة مفاتيح واحد فقط للفهرس، يُستبدل عند كل زيارة */
+let keyHandler = null;
+
 const norm = (s) =>
   String(s).toLowerCase()
     .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
@@ -42,7 +45,7 @@ export async function catalogue({ query }) {
     <div class="wrap">
       <div class="page-head reveal">
         <h1>كل الأدوات</h1>
-        <p>${readyCount} أداة جاهزة للاستخدام الآن، و${tools.length - readyCount} قيد البناء. كلها تعمل على جهازك.</p>
+        <p>${readyCount} أداة جاهزة للاستخدام الآن${tools.length > readyCount ? `، و${tools.length - readyCount} قيد البناء` : ''}. كلها تعمل على جهازك.</p>
       </div>
 
       <div class="cat-bar" role="tablist" aria-label="الأقسام">
@@ -57,6 +60,7 @@ export async function catalogue({ query }) {
         <div class="search">
           ${icon('search', 18)}
           <input type="search" id="tool-search" placeholder="ابحث عن أداة… (دمج، ضغط، صور)" autocomplete="off" value="${esc(q)}" aria-label="بحث في الأدوات">
+          <span class="kbd" aria-hidden="true">/</span>
         </div>
         <div class="result-count" id="result-count"></div>
       </div>
@@ -65,6 +69,7 @@ export async function catalogue({ query }) {
       <div class="empty" id="empty" hidden>
         <strong>لا توجد أداة بهذا الاسم</strong>
         جرّب كلمة أبسط مثل «دمج» أو «ضغط»، أو اختر قسمًا آخر.
+        <div class="empty-actions"><button class="btn btn-ghost btn-sm" id="empty-reset">امسح البحث وأظهر كل الأدوات</button></div>
       </div>
     </div>
   </div>`);
@@ -100,6 +105,37 @@ export async function catalogue({ query }) {
 
   search.addEventListener('input', () => { term = norm(search.value); apply(); });
   catBtns.forEach((b) => b.addEventListener('click', () => { activeCat = b.dataset.catBtn; apply(); }));
+
+  /* مسح البحث من حالة الفراغ */
+  view.querySelector('#empty-reset').addEventListener('click', () => {
+    search.value = '';
+    term = '';
+    activeCat = 'all';
+    apply();
+    search.focus();
+  });
+
+  /* اختصار «/» للبحث و«Esc» للمسح — كما في أدوات سطح المكتب */
+  if (keyHandler) document.removeEventListener('keydown', keyHandler);
+  keyHandler = (e) => {
+    if (!document.body.contains(search)) {
+      document.removeEventListener('keydown', keyHandler);
+      keyHandler = null;
+      return;
+    }
+    const typing = /^(input|textarea|select)$/i.test((e.target.tagName || '')) || e.target.isContentEditable;
+    if (e.key === '/' && !typing) {
+      e.preventDefault();
+      search.focus();
+      search.select();
+    } else if (e.key === 'Escape' && document.activeElement === search && search.value) {
+      search.value = '';
+      term = '';
+      apply();
+    }
+  };
+  document.addEventListener('keydown', keyHandler);
+
   apply();
 
   return view;

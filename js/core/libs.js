@@ -45,6 +45,11 @@ export function loadZip() {
 export function humanError(err) {
   const name = (err && err.name) || '';
   const msg = (err && err.message) || '';
+  /* أداة لم تُخزَّن على الجهاز بعد (أول فتح وأنت بلا إنترنت) */
+  if (/dynamically imported module|Failed to fetch|NetworkError|networkerror|Load failed/i.test(msg) ||
+      (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+    return 'هذه الأداة لم تُنزَّل على جهازك بعد. افتحها مرة واحدة وأنت متصل بالإنترنت، وستعمل بعدها بلا اتصال.';
+  }
   if (name === 'PasswordException' || /password/i.test(msg)) {
     return 'الملف محمي بكلمة سر. أزل الحماية أولًا ثم أعد المحاولة.';
   }
