@@ -309,19 +309,10 @@ html[data-theme="glass"] .empty{
   background:radial-gradient(600px 200px at 50% 0%,rgba(63,240,205,.08),transparent 70%),rgba(255,255,255,.02);
   padding:64px 24px;
 }
-/* البطاقة الأولى: مقعد الصدارة */
-html[data-theme="glass"] .tool-card:first-child{
-  grid-column:span 2;
-  padding:clamp(28px,3vw,38px);
-  background:
-    radial-gradient(720px 240px at 100% 0%,rgba(63,240,205,.18),transparent 66%),
-    radial-gradient(520px 220px at 0% 100%,rgba(240,217,168,.12),transparent 70%),
-    linear-gradient(158deg,rgba(255,255,255,.10),rgba(255,255,255,.022) 50%),
-    rgba(5,22,19,.8);
-}
-html[data-theme="glass"] .tool-card:first-child .tc-name{font-size:clamp(22px,2.2vw,28px);line-height:1.3}
-html[data-theme="glass"] .tool-card:first-child .tc-desc{font-size:15px;max-width:52ch}
-html[data-theme="glass"] .tool-card:first-child .tc-icon{width:58px;height:58px;border-radius:18px}
+/* الشبكة: عمود واحد على الجوال، عمودان على التابلت، ثلاثة على الشاشات الكبيرة */
+html[data-theme="glass"] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1024px){ html[data-theme="glass"] .grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:760px){ html[data-theme="glass"] .grid{grid-template-columns:minmax(0,1fr)} }
 
 /* ---------- صفحة الأداة: إحساس تطبيق لا صفحة ويب ---------- */
 html[data-theme="glass"] .tool-page{padding:clamp(20px,3vw,36px) 0 clamp(56px,7vw,96px)}
@@ -477,7 +468,6 @@ html[data-theme="glass"] .hero-art{animation:heroArt 1.2s var(--p-ease) both}
   html[data-theme="glass"] .chip-float.c2{inset-inline-start:-2%}
   html[data-theme="glass"] .chip-float.c3{inset-inline-end:6%}
   html[data-theme="glass"] .tool-card{padding:20px;border-radius:20px}
-  html[data-theme="glass"] .tool-card:first-child{padding:24px}
   html[data-theme="glass"] .tool-side{grid-template-columns:1fr}
   html[data-theme="glass"] .tool-head .th-icon{width:52px;height:52px;border-radius:16px}
   html[data-theme="glass"] .panel{border-radius:20px;padding:18px}
