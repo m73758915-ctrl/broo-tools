@@ -7,6 +7,7 @@ import { about } from './views/about.js';
 import { notFound } from './views/notfound.js';
 import { reveal } from './core/motion.js';
 import { registerServiceWorker } from './pwa.js';
+import { initPremium } from './core/premium.js';
 
 // اسم الموقع من مكان واحد
 document.querySelectorAll('[data-brand="ar"]').forEach((n) => { n.textContent = SITE.name; });
@@ -38,3 +39,4 @@ onBeforeRender((path) => {
 
 start();
 registerServiceWorker();
+initPremium();

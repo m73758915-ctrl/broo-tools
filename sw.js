@@ -3,7 +3,7 @@
    الهدف: بعد أول زيارة يعمل الموقع كاملًا بلا إنترنت (الغلاف، الفهرس، الخطوط).
    عند كل إصدار جديد غيّر VERSION فقط؛ الكاش القديم يُحذف تلقائيًا عند التنشيط.
    ========================================================================== */
-const VERSION = '2026-12-21.1';
+const VERSION = '2026-12-21.2';
 const SHELL_CACHE = 'broo-shell-' + VERSION;
 const RUNTIME_CACHE = 'broo-runtime-' + VERSION;
 const SHELL_URL = '/index.html';
@@ -37,6 +37,7 @@ const SHELL = [
   '/manifest.webmanifest',
   '/assets/style.css',
   '/assets/themes.css',
+  '/assets/premium.css',
   '/assets/fonts.css',
   '/assets/favicon.svg',
   '/assets/icons/icon-192.png',
@@ -50,6 +51,7 @@ const SHELL = [
   '/js/core/files.js',
   '/js/core/libs.js',
   '/js/core/motion.js',
+  '/js/core/premium.js',
   '/js/core/registry.js',
   '/js/core/ui.js',
   '/js/views/home.js',
