@@ -313,6 +313,13 @@ html[data-theme="glass"] .empty{
 html[data-theme="glass"] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1024px){ html[data-theme="glass"] .grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:760px){ html[data-theme="glass"] .grid{grid-template-columns:minmax(0,1fr)} }
+/* شريط الفلاتر على الجوال: الحافة تُذاب لتبدو قابلة للسحب لا مقطوعة */
+@media (max-width:760px){
+  html[data-theme="glass"] .cat-bar{
+    -webkit-mask-image:linear-gradient(to left,#000 86%,transparent 100%);
+    mask-image:linear-gradient(to left,#000 86%,transparent 100%);
+  }
+}
 
 /* ---------- صفحة الأداة: إحساس تطبيق لا صفحة ويب ---------- */
 html[data-theme="glass"] .tool-page{padding:clamp(20px,3vw,36px) 0 clamp(56px,7vw,96px)}
